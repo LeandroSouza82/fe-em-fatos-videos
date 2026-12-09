@@ -1,0 +1,66 @@
+{
+ "headline": "POR QUE ELA\\NVIROU SAL?",
+ "text": "Ela estava a poucos passos de escapar, e virou uma estátua de sal. A mulher de Ló não tem nome na Bíblia e não diz uma única palavra. Os anjos mandaram a família fugir de Sodoma sem olhar para trás. Ela olhou. Mas o texto de Gênesis traz um detalhe curioso: ela vinha atrás do marido, ficando para trás. Olhar, ali, era mais do que virar o rosto. Era o coração preso à cidade que estava sendo destruída. Tanto que, séculos depois, Jesus disse uma frase curta: lembrai-vos da mulher de Ló. Ele usou a história dela como aviso para quem não consegue largar o que precisa ficar para trás. A história completa está no canal. Inscreva-se no Fé em Fatos.",
+ "shots": [
+  {
+   "img": "ep01-mulher-de-lo/img/ia08.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia01.jpg",
+   "motion": "pan_r",
+   "focus": 0.6
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia03.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia04.jpg",
+   "motion": "pan_l",
+   "focus": 0.4
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia01.jpg",
+   "motion": "zoom",
+   "focus": 0.55
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia08.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia03.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia01.jpg",
+   "motion": "pan_l",
+   "focus": 0.6
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia10.jpg",
+   "motion": "zoom",
+   "focus": 0.3
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia10.jpg",
+   "motion": "pan_r",
+   "focus": 0.45
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia11.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep01-mulher-de-lo/img/ia08.jpg",
+   "motion": "pan_l",
+   "focus": 0.4
+  }
+ ]
+}

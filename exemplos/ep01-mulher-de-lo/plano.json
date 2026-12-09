@@ -1,0 +1,16 @@
+{
+ "1": ["ia01", "01a"],
+ "2": ["02b", "02a"],
+ "3": ["ia03"],
+ "4": ["ia04"],
+ "5": ["ia05", "05a"],
+ "6": ["06a", "07b"],
+ "7": ["01b", "08a"],
+ "8": [{"text": "\"E a mulher de Ló olhou para trás e ficou convertida numa estátua de sal.\"", "sub": "Gênesis 19:26", "bg": "ia08"}, "ia08"],
+ "9": ["13a", {"text": "Não foi uma espiada rápida. Foi um olhar fixo, de quem contempla.", "sub": "O detalhe no hebraico", "bg": "ia08"}],
+ "10": [{"text": "\"Lembrai-vos da mulher de Ló.\"", "sub": "Lucas 17:32", "bg": "ia10"}, "ia10"],
+ "11": ["ia11", {"text": "Na tradição judaica, ela ganhou um nome: Edite.", "sub": "Tradição, não texto bíblico", "bg": "ia11"}],
+ "12": ["12a", "12b"],
+ "13": ["ia01", "14a"],
+ "14": ["02a"]
+}

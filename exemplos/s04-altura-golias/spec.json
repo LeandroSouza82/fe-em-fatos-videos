@@ -1,0 +1,66 @@
+{
+ "headline": "GOLIAS:\\N2 OU 3 METROS?",
+ "text": "A Bíblia tem duas alturas diferentes para Golias. No texto hebraico tradicional, que está na maioria das Bíblias, ele media seis côvados e um palmo. Quase três metros. Mas em manuscritos mais antigos, como um dos Manuscritos do Mar Morto e a tradução grega Septuaginta, ele media quatro côvados e um palmo. Pouco mais de dois metros. Ainda assim, um gigante para a época. E repara na armadura: a couraça pesava cinco mil siclos de bronze, cerca de cinquenta e sete quilos. Davi não enfrentou um homem comum. Enfrentou o maior guerreiro dos filisteus, com uma funda e cinco pedras. Qual altura você acha que é a certa? Inscreva-se no Fé em Fatos.",
+ "shots": [
+  {
+   "img": "ep04-altura-golias/img/ia1.jpg",
+   "motion": "zoom",
+   "focus": 0.27
+  },
+  {
+   "img": "ep04-altura-golias/img/ia1.jpg",
+   "motion": "pan_r",
+   "focus": 0.27
+  },
+  {
+   "img": "ep04-altura-golias/img/ia2.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep04-altura-golias/img/ia4.jpg",
+   "motion": "pan_l",
+   "focus": 0.4
+  },
+  {
+   "img": "ep04-altura-golias/img/ia5.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep04-altura-golias/img/ia5.jpg",
+   "motion": "pan_r",
+   "focus": 0.6
+  },
+  {
+   "img": "ep04-altura-golias/img/ia1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.27
+  },
+  {
+   "img": "ep04-altura-golias/img/ia3.jpg",
+   "motion": "pan_l",
+   "focus": 0.47
+  },
+  {
+   "img": "ep04-altura-golias/img/ia3.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep04-altura-golias/img/ia7.jpg",
+   "motion": "pan_r",
+   "focus": 0.3
+  },
+  {
+   "img": "ep04-altura-golias/img/ia8.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep04-altura-golias/img/ia8.jpg",
+   "motion": "pan_l",
+   "focus": 0.65
+  }
+ ]
+}

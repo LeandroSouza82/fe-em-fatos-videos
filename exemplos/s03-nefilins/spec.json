@@ -1,0 +1,66 @@
+{
+ "headline": "GIGANTES ANTES\\NDO DILÚVIO?",
+ "text": "A Bíblia fala de gigantes que viveram antes do dilúvio. Em Gênesis seis, os filhos de Deus se unem às filhas dos homens, e naqueles dias havia nefilins na terra, os valentes, homens de fama. Mas quem eram os filhos de Deus? Uma tradição muito antiga, registrada no livro de Enoque, diz que eram anjos que desceram do céu. Outra diz que eram descendentes de Sete, a linhagem fiel. E o mistério não acaba no dilúvio. Em Números treze, os espias de Moisés voltam de Canaã dizendo que viram nefilins, e que pareciam gafanhotos perto deles. Qual explicação você acha mais forte? Comenta aí. Inscreva-se no Fé em Fatos.",
+ "shots": [
+  {
+   "img": "ep03-nefilins/img/ia1.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep03-nefilins/img/ia1.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep03-nefilins/img/ia2.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep03-nefilins/img/ia3.jpg",
+   "motion": "pan_l",
+   "focus": 0.4
+  },
+  {
+   "img": "ep03-nefilins/img/ia4.jpg",
+   "motion": "zoom",
+   "focus": 0.55
+  },
+  {
+   "img": "ep03-nefilins/img/ia4.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep03-nefilins/img/ia5.jpg",
+   "motion": "zoom_out",
+   "focus": 0.4
+  },
+  {
+   "img": "ep03-nefilins/img/ia6.jpg",
+   "motion": "pan_l",
+   "focus": 0.35
+  },
+  {
+   "img": "ep03-nefilins/img/ia7.jpg",
+   "motion": "zoom",
+   "focus": 0.35
+  },
+  {
+   "img": "ep03-nefilins/img/ia7.jpg",
+   "motion": "pan_r",
+   "focus": 0.6
+  },
+  {
+   "img": "ep03-nefilins/img/ia1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.45
+  },
+  {
+   "img": "ep03-nefilins/img/ia2.jpg",
+   "motion": "pan_l",
+   "focus": 0.5
+  }
+ ]
+}

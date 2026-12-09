@@ -1,0 +1,78 @@
+# Fé em Fatos: como produzir e agendar os vídeos
+
+Canal: Fé em Fatos, @feemfatos-br, id UCiJSllQhjklOnVJm_OXfLZQ. A conta do Google é biblicashistorias54@gmail.com.
+Formato: imagens com movimento (Ken Burns), narração em pt-BR, legendas, vinheta, inscreva-se animado e trilha original. Shorts e Reels são verticais.
+
+Este branch (`pipeline`) guarda o código e os assets. O branch `main` serve só de hospedagem temporária para os uploads e deve ficar só com o README.
+
+## Preparar o ambiente
+```
+git clone -b pipeline https://github.com/LeandroSouza82/fe-em-fatos-videos /home/claude/fe-em-fatos-src
+mkdir -p /home/claude/fe-em-fatos && cp -r /home/claude/fe-em-fatos-src/{pipeline,brand,uso_voz.json} /home/claude/fe-em-fatos/
+pip install --break-system-packages pillow numpy   # se faltar
+```
+- Chave da voz Google: arquivo privado no Drive "Fe em Fatos - chave voz Google (privado, nao compartilhar)", id `15J2Y78vkAuLC0tF-P5l7dTTIJ-z0sQrR`. Leia pelo conector do Google Drive e grave em `/home/claude/.secrets/google_tts_key` (chmod 600). A chave nunca aparece no chat e nunca vai para o git.
+- As fontes vêm do pacote google-fonts do sistema (veja os caminhos em `config.py`). Se não existirem, ajuste `config.py`.
+- Se `brand/` faltar, gere com `python3 brand_vinheta.py` e `python3 subscribe_overlay.py`.
+
+## Trava da voz
+- `usage_guard.py` bloqueia ao passar de 900 mil caracteres no mês. O plano grátis é 1 milhão.
+- Ao final de cada execução, faça commit e push do `uso_voz.json` atualizado no branch `pipeline`.
+
+## Vídeo longo (4 a 5 min)
+1. Escreva `epNN-tema/roteiro.md` com cerca de 11 cenas, cada uma no formato `## Cena NN — Título`, com 550 a 750 palavras no total:
+   - Gancho forte na cena 1, prometendo uma resposta no final.
+   - Fatos bíblicos corretos, com referências.
+   - Diga quando algo é interpretação ou tradição.
+   - Cena final com "inscreva-se no canal e ative o sininho".
+2. `python3 make_narration.py <ep>` gera a voz (Chirp3-HD-Fenrir) e o `cenas.json`.
+3. Imagens com o Canva generate-image, em LANDSCAPE_16_9, de 8 a 10 por episódio, no estilo "epic biblical painting realism", sem texto.
+   - Para ter resolução cheia, insira as imagens no design `DAHdLk4nCHs`: read-design com open_transaction, edit-design com add_page 1920x1080 e insert_fill em cada página, depois commit.
+   - Exporte com export-design jpg, width 1920, só as páginas novas, e baixe com curl para `ep/img/ia1.jpg ...`.
+4. `plano.json` diz quais imagens entram em cada cena: `{"1":["ia1","ia4"], "3":["ia3",{"text":"...","sub":"Gênesis 11:3","bg":"ia3"}], ...}`.
+5. `python3 assemble.py <ep>` faz o render (cerca de 6 min) e gera `<ep>/<ep>.mp4`, que deve ficar abaixo de 100 MB.
+6. Thumbnail: `thumbnail.make(bg, ep/thumb.jpg, ["LINHA 1","LINHA 2","LINHA 3"], ["#FFFFFF","#FFFFFF","#FFD700"], "left", "TAG")`.
+7. Confira os quadros antes de subir, com `ffmpeg select` + `tile`.
+
+## Short (cerca de 45 s, vertical)
+- `shorts/sNN-tema/spec.json` tem `headline` (use `\\N` para quebrar linha), `text` (110 a 130 palavras, com gancho e terminando em "Inscreva-se no Fé em Fatos.") e `shots` (12 entradas `{img, motion: zoom|pan_r|zoom_out|pan_l, focus 0-1}`) com imagens do episódio.
+- `python3 short_assemble.py <pasta>`
+
+## Reel animado (cerca de 20 s), o formato que mais deu views
+- Gere com o Canva create-video:
+  - production_guide `generic`, engine `h3max`, 9:16, 15 s, 768p;
+  - voice-over em pt-BR, com a voz grave de narrador;
+  - até 40 palavras, e a última fala termina 3 s antes do fim;
+  - final com uma pergunta que faz a pessoa buscar a resposta no canal;
+  - sem texto na imagem.
+- Baixe o preview_url para `reels/rNN/clip.mp4` e crie o `spec.json` com `headline` e `end_lines` `["PERGUNTA?","A RESPOSTA ESTÁ\\NNO CANAL"]`.
+- `python3 reel_finish.py <pasta>` adiciona o título, o encerramento e o inscreva-se.
+- A resposta tem que existir num vídeo longo já publicado ou agendado antes do Reel.
+
+## Hospedagem temporária e upload
+1. Copie os mp4/jpg para o clone do repositório, faça commit e `git push -f origin HEAD:main`. A URL fica `https://raw.githubusercontent.com/LeandroSouza82/fe-em-fatos-videos/main/<arquivo>`.
+2. Caminho preferido, o YouTube Studio no navegador do app (built-in browser), logado na conta do canal:
+   - Abra `https://studio.youtube.com/channel/UCiJSllQhjklOnVJm_OXfLZQ/videos/upload?d=ud`.
+   - Com javascript_tool, faça `fetch` da URL raw, crie um `File`, coloque no `input[type=file]` via DataTransfer e dispare `change`.
+   - Título e descrição: foque `#title-textarea #textbox` / `#description-textarea #textbox`, depois `execCommand('selectAll')` e `execCommand('insertText')`.
+   - Thumbnail: `input#file-loader` (accept image).
+   - Marque `tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]`, clique `#next-button` 3 vezes e depois `#schedule-radio-button`.
+   - Data: clique no seletor de data, selecione o campo do topo e digite "Dec 16, 2026" + Enter.
+   - Fuso: botão Time zone, primeira opção "(GMT-0300) Local Time".
+   - Hora: clique no campo, Ctrl+A, digite "6:45 PM" + Enter, e confira o valor do input.
+   - Clique `#done-button`. Se aparecer "Got it", clique também.
+3. Alternativa, o Zapier: YouTubeV4CLIAPI `upload_video` com privacy_status private + publish_at (UTC). Tem limite de cerca de 6 uploads por dia; "throttled" significa que o limite estourou.
+4. Confira com `youtube_make_api_get_request` em `/videos?part=status,snippet&id=...`: o status deve ser private e o publishAt o esperado.
+5. Limpe o main: `git reset --hard <commit do README>` + `git push -f`. Os vídeos não podem ficar no repositório público.
+
+## Grade de horários (America/Sao_Paulo)
+- Longo: 18h45, cerca de 3 por semana.
+- Short: 12h, nos dias entre os longos.
+- Reel: 21h, ou 12h no dia seguinte ao longo que ele divulga.
+- Antes de agendar, liste os vídeos agendados do canal para não repetir dia, horário ou tema.
+
+## Regras
+- Nada de imagens, músicas ou personagens com direitos autorais. A trilha é a original do `music_bed.py`.
+- Não usar o servidor AWS do Leandro nem os repositórios de outros projetos dele.
+- Descrição: resumo, referências, nota de interpretação quando houver, CTA, "Imagens geradas com IA. Trilha original." e hashtags.
+- Atualize o `historico.md` com cada vídeo agendado (tema, tipo, data, id).

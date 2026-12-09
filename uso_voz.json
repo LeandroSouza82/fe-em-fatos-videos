@@ -1,0 +1,605 @@
+{
+ "2026-12": 19806,
+ "log": [
+  {
+   "mes": "2026-12",
+   "chars": 439,
+   "item": "ep01-mulher-de-lo cena 1",
+   "quando": "2026-12-08T19:05:26"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 316,
+   "item": "ep01-mulher-de-lo cena 2",
+   "quando": "2026-12-08T19:05:32"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 216,
+   "item": "ep01-mulher-de-lo cena 3",
+   "quando": "2026-12-08T19:05:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 251,
+   "item": "ep01-mulher-de-lo cena 4",
+   "quando": "2026-12-08T19:05:37"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 175,
+   "item": "ep01-mulher-de-lo cena 5",
+   "quando": "2026-12-08T19:05:40"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 264,
+   "item": "ep01-mulher-de-lo cena 6",
+   "quando": "2026-12-08T19:05:42"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 154,
+   "item": "ep01-mulher-de-lo cena 7",
+   "quando": "2026-12-08T19:05:45"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 311,
+   "item": "ep01-mulher-de-lo cena 8",
+   "quando": "2026-12-08T19:05:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 245,
+   "item": "ep01-mulher-de-lo cena 9",
+   "quando": "2026-12-08T19:05:50"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 266,
+   "item": "ep01-mulher-de-lo cena 10",
+   "quando": "2026-12-08T19:05:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 348,
+   "item": "ep01-mulher-de-lo cena 11",
+   "quando": "2026-12-08T19:05:56"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 444,
+   "item": "ep01-mulher-de-lo cena 12",
+   "quando": "2026-12-08T19:06:00"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 261,
+   "item": "ep01-mulher-de-lo cena 13",
+   "quando": "2026-12-08T19:06:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 223,
+   "item": "ep01-mulher-de-lo cena 14",
+   "quando": "2026-12-08T19:06:09"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 428,
+   "item": "ep02-anjos-eufrates cena 1",
+   "quando": "2026-12-08T20:38:29"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 225,
+   "item": "ep02-anjos-eufrates cena 2",
+   "quando": "2026-12-08T20:38:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 223,
+   "item": "ep02-anjos-eufrates cena 3",
+   "quando": "2026-12-08T20:38:37"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 226,
+   "item": "ep02-anjos-eufrates cena 4",
+   "quando": "2026-12-08T20:38:40"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 377,
+   "item": "ep02-anjos-eufrates cena 5",
+   "quando": "2026-12-08T20:38:43"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 312,
+   "item": "ep02-anjos-eufrates cena 6",
+   "quando": "2026-12-08T20:38:48"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 269,
+   "item": "ep02-anjos-eufrates cena 7",
+   "quando": "2026-12-08T20:38:51"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 334,
+   "item": "ep02-anjos-eufrates cena 8",
+   "quando": "2026-12-08T20:38:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 299,
+   "item": "ep02-anjos-eufrates cena 9",
+   "quando": "2026-12-08T20:38:58"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 263,
+   "item": "ep02-anjos-eufrates cena 10",
+   "quando": "2026-12-08T20:39:01"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 241,
+   "item": "ep02-anjos-eufrates cena 11",
+   "quando": "2026-12-08T20:39:04"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 395,
+   "item": "ep03-nefilins cena 1",
+   "quando": "2026-12-08T20:39:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 273,
+   "item": "ep03-nefilins cena 2",
+   "quando": "2026-12-08T20:39:10"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 280,
+   "item": "ep03-nefilins cena 3",
+   "quando": "2026-12-08T20:39:14"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 320,
+   "item": "ep03-nefilins cena 4",
+   "quando": "2026-12-08T20:39:17"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 328,
+   "item": "ep03-nefilins cena 5",
+   "quando": "2026-12-08T20:39:20"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 334,
+   "item": "ep03-nefilins cena 6",
+   "quando": "2026-12-08T20:39:24"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 263,
+   "item": "ep03-nefilins cena 7",
+   "quando": "2026-12-08T20:39:28"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 274,
+   "item": "ep03-nefilins cena 8",
+   "quando": "2026-12-08T20:39:30"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 326,
+   "item": "ep03-nefilins cena 9",
+   "quando": "2026-12-08T20:39:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 246,
+   "item": "ep03-nefilins cena 10",
+   "quando": "2026-12-08T20:39:38"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 215,
+   "item": "ep03-nefilins cena 11",
+   "quando": "2026-12-08T20:39:41"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 376,
+   "item": "ep04-altura-golias cena 1",
+   "quando": "2026-12-08T20:39:43"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 261,
+   "item": "ep04-altura-golias cena 2",
+   "quando": "2026-12-08T20:39:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 294,
+   "item": "ep04-altura-golias cena 3",
+   "quando": "2026-12-08T20:39:50"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 273,
+   "item": "ep04-altura-golias cena 4",
+   "quando": "2026-12-08T20:39:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 327,
+   "item": "ep04-altura-golias cena 5",
+   "quando": "2026-12-08T20:39:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 288,
+   "item": "ep04-altura-golias cena 6",
+   "quando": "2026-12-08T20:40:00"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 358,
+   "item": "ep04-altura-golias cena 7",
+   "quando": "2026-12-08T20:40:03"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 300,
+   "item": "ep04-altura-golias cena 8",
+   "quando": "2026-12-08T20:40:07"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 208,
+   "item": "ep04-altura-golias cena 9",
+   "quando": "2026-12-08T20:40:11"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 279,
+   "item": "ep04-altura-golias cena 10",
+   "quando": "2026-12-08T20:40:13"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 200,
+   "item": "ep04-altura-golias cena 11",
+   "quando": "2026-12-08T20:40:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 49,
+   "item": "s04-altura-golias-f00",
+   "quando": "2026-12-08T21:21:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 98,
+   "item": "s04-altura-golias-f01",
+   "quando": "2026-12-08T21:21:58"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 18,
+   "item": "s04-altura-golias-f02",
+   "quando": "2026-12-08T21:22:00"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 138,
+   "item": "s04-altura-golias-f03",
+   "quando": "2026-12-08T21:22:00"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 26,
+   "item": "s04-altura-golias-f04",
+   "quando": "2026-12-08T21:22:02"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 37,
+   "item": "s04-altura-golias-f05",
+   "quando": "2026-12-08T21:22:03"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 100,
+   "item": "s04-altura-golias-f06",
+   "quando": "2026-12-08T21:22:03"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 34,
+   "item": "s04-altura-golias-f07",
+   "quando": "2026-12-08T21:22:05"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 72,
+   "item": "s04-altura-golias-f08",
+   "quando": "2026-12-08T21:22:05"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 36,
+   "item": "s04-altura-golias-f09",
+   "quando": "2026-12-08T21:22:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s04-altura-golias-f10",
+   "quando": "2026-12-08T21:22:07"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 66,
+   "item": "s01-mulher-de-lo-f00",
+   "quando": "2026-12-08T21:24:38"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 66,
+   "item": "s01-mulher-de-lo-f01",
+   "quando": "2026-12-08T21:24:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 64,
+   "item": "s01-mulher-de-lo-f02",
+   "quando": "2026-12-08T21:24:40"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 10,
+   "item": "s01-mulher-de-lo-f03",
+   "quando": "2026-12-08T21:24:41"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 93,
+   "item": "s01-mulher-de-lo-f04",
+   "quando": "2026-12-08T21:24:42"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 42,
+   "item": "s01-mulher-de-lo-f05",
+   "quando": "2026-12-08T21:24:43"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 56,
+   "item": "s01-mulher-de-lo-f06",
+   "quando": "2026-12-08T21:24:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 84,
+   "item": "s01-mulher-de-lo-f07",
+   "quando": "2026-12-08T21:24:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 96,
+   "item": "s01-mulher-de-lo-f08",
+   "quando": "2026-12-08T21:24:46"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 34,
+   "item": "s01-mulher-de-lo-f09",
+   "quando": "2026-12-08T21:24:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s01-mulher-de-lo-f10",
+   "quando": "2026-12-08T21:24:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 80,
+   "item": "s02-anjos-eufrates-f00",
+   "quando": "2026-12-08T21:26:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 52,
+   "item": "s02-anjos-eufrates-f01",
+   "quando": "2026-12-08T21:26:07"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 141,
+   "item": "s02-anjos-eufrates-f02",
+   "quando": "2026-12-08T21:26:08"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 74,
+   "item": "s02-anjos-eufrates-f03",
+   "quando": "2026-12-08T21:26:09"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 20,
+   "item": "s02-anjos-eufrates-f04",
+   "quando": "2026-12-08T21:26:10"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 67,
+   "item": "s02-anjos-eufrates-f05",
+   "quando": "2026-12-08T21:26:11"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 34,
+   "item": "s02-anjos-eufrates-f06",
+   "quando": "2026-12-08T21:26:12"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 98,
+   "item": "s02-anjos-eufrates-f07",
+   "quando": "2026-12-08T21:26:12"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s02-anjos-eufrates-f08",
+   "quando": "2026-12-08T21:26:14"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s02-anjos-eufrates-f09",
+   "quando": "2026-12-08T21:26:14"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 55,
+   "item": "s03-nefilins-f00",
+   "quando": "2026-12-08T21:27:31"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 134,
+   "item": "s03-nefilins-f01",
+   "quando": "2026-12-08T21:27:32"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 32,
+   "item": "s03-nefilins-f02",
+   "quando": "2026-12-08T21:27:33"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 97,
+   "item": "s03-nefilins-f03",
+   "quando": "2026-12-08T21:27:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 57,
+   "item": "s03-nefilins-f04",
+   "quando": "2026-12-08T21:27:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 34,
+   "item": "s03-nefilins-f05",
+   "quando": "2026-12-08T21:27:36"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 120,
+   "item": "s03-nefilins-f06",
+   "quando": "2026-12-08T21:27:37"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 37,
+   "item": "s03-nefilins-f07",
+   "quando": "2026-12-08T21:27:38"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 11,
+   "item": "s03-nefilins-f08",
+   "quando": "2026-12-08T21:27:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s03-nefilins-f09",
+   "quando": "2026-12-08T21:27:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 408,
+   "item": "ep05-torre-babel cena 1",
+   "quando": "2026-12-08T21:37:25"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 294,
+   "item": "ep05-torre-babel cena 2",
+   "quando": "2026-12-08T21:37:29"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 301,
+   "item": "ep05-torre-babel cena 3",
+   "quando": "2026-12-08T21:37:33"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 349,
+   "item": "ep05-torre-babel cena 4",
+   "quando": "2026-12-08T21:37:36"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 273,
+   "item": "ep05-torre-babel cena 5",
+   "quando": "2026-12-08T21:37:40"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 347,
+   "item": "ep05-torre-babel cena 6",
+   "quando": "2026-12-08T21:37:43"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 343,
+   "item": "ep05-torre-babel cena 7",
+   "quando": "2026-12-08T21:37:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 363,
+   "item": "ep05-torre-babel cena 8",
+   "quando": "2026-12-08T21:37:51"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 353,
+   "item": "ep05-torre-babel cena 9",
+   "quando": "2026-12-08T21:37:55"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 371,
+   "item": "ep05-torre-babel cena 10",
+   "quando": "2026-12-08T21:37:59"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 375,
+   "item": "ep05-torre-babel cena 11",
+   "quando": "2026-12-08T21:38:03"
+  }
+ ]
+}

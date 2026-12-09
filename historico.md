@@ -1,0 +1,17 @@
+# Histórico de vídeos do Fé em Fatos (produzidos pelo Claude)
+
+| Data de publicação (BRT) | Tipo | Tema | ID |
+|---|---|---|---|
+| já publicado | Longo | Mulher de Ló olhou para trás | lxL7QUDhQuQ |
+| 2026-12-09 12:00 | Short | Mulher de Ló virou sal | ZAjflHUO8yw |
+| 2026-12-10 18:45 | Longo | 4 anjos presos no Eufrates (Ap 9) | C6Bei8noNCg |
+| 2026-12-10 21:00 | Reel | Anjos caídos presos (Judas 6) | fADz8m8Lc6s |
+| 2026-12-11 12:00 | Short | 4 anjos do Eufrates | BqviWUNGTq4 |
+| 2026-12-12 18:45 | Longo | Nefilins, gigantes antes do dilúvio | tc1umvKlh-k |
+| 2026-12-13 12:00 | Short | Nefilins | Uw1nQubeT_4 |
+| 2026-12-14 18:45 | Longo | Altura real de Golias | lBVD5f-Dcno |
+| 2026-12-15 12:00 | Short | Golias 2 ou 3 metros | 3YhR4izYNiU |
+| 2026-12-16 18:45 | Longo | Torre de Babel: o que Deus disse | fsQx55kV1n4 |
+| 2026-12-17 12:00 | Reel | O que Deus disse em Babel | HQogTS-BN2s |
+
+Temas já usados: não repetir. Ideias que ainda faltam: Enoque (andou com Deus e não morreu), Arca da Aliança (onde está?), Melquisedeque, Jonas e o grande peixe, Sansão, Elias e a carruagem de fogo, o livro de Enoque, os 7 selos, a mulher de Jó, Lúcifer (era o vídeo de melhor resultado do canal), os 4 cavaleiros, Caim (a marca e com quem casou), Lilith (é mito, explicar), Matusalém, as 10 pragas, o Mar Vermelho, Daniel na cova, a escrita na parede, o anjo da morte no Egito.

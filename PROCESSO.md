@@ -38,6 +38,11 @@ pip install --break-system-packages pillow numpy   # se faltar
 - `shorts/sNN-tema/spec.json` tem `headline` (use `\\N` para quebrar linha), `text` (110 a 130 palavras, com gancho e terminando em "Inscreva-se no Fé em Fatos.") e `shots` (12 entradas `{img, motion: zoom|pan_r|zoom_out|pan_l, focus 0-1}`) com imagens do episódio.
 - `python3 short_assemble.py <pasta>` (passe o caminho absoluto da pasta)
 
+### Short/Reel sempre leva ao vídeo longo (obrigatório)
+- A descrição começa com `▶ Vídeo completo: https://youtu.be/<id do longo>` (no Reel: `▶ A resposta completa: ...`). O longo é publicado antes do Short/Reel.
+- Depois de subir, ligue o "Vídeo relacionado" do Short ao longo no YouTube Studio (navegador). Pela API não dá; se o navegador não estiver disponível, liste para o Leandro.
+- Publique pelo canal um comentário no Short/Reel chamando para o vídeo completo.
+
 ### Loop (obrigatório em Shorts e Reels)
 - Coloque `"loop": true` no spec.json. O `short_loop.py` tira quase todo o silêncio do começo e do fim, troca o último plano pelo inverso do primeiro (termina no mesmo quadro em que o vídeo começa) e emenda o fim da trilha no começo, sem fade.
 - O texto precisa ajudar: a última frase fica incompleta e continua na primeira (ex.: fim "Antes disso, por anos," → começo "Ninguém conseguia prender esse homem."). Nada de "tchau" ou CTA no último segundo: o "Inscreva-se no Fé em Fatos" vai no meio do texto.

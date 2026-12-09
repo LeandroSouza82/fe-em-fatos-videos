@@ -15,3 +15,20 @@
 | 2026-12-17 12:00 | Reel | O que Deus disse em Babel | HQogTS-BN2s |
 
 Temas já usados: não repetir. Ideias que ainda faltam: Enoque (andou com Deus e não morreu), Arca da Aliança (onde está?), Melquisedeque, Jonas e o grande peixe, Sansão, Elias e a carruagem de fogo, o livro de Enoque, os 7 selos, a mulher de Jó, Lúcifer (era o vídeo de melhor resultado do canal), os 4 cavaleiros, Caim (a marca e com quem casou), Lilith (é mito, explicar), Matusalém, as 10 pragas, o Mar Vermelho, Daniel na cova, a escrita na parede, o anjo da morte no Egito.
+
+## Ressurreições (vídeos antigos com novo pacote)
+| Data | ID | Título antigo | Título novo | O que foi feito |
+|---|---|---|---|---|
+| 2026-12-09 | 0FX6HRMwRxg | O Endemoniado Gadareno O Caso Mais Assustador de Possessão na Bíblia | Endemoniado Gadareno: por que os demônios pediram os porcos? | título, descrição, tags, comentário com pergunta, playlist. Thumbnail nova NÃO aplicou pela API ("can't be set"): Leandro troca no Studio. Short s05 em loop pronto |
+| 2026-12-09 | mNe504bQo_c | O Egito vs. Moisés: O Homem Que Desafiou um Império. | Moisés contra o Faraó: como o Mar Vermelho se abriu? | título, descrição, tags, thumbnail nova, comentário com pergunta, playlist. Short s06 em loop pronto |
+
+## Playlists temáticas (criadas em 2026-12-09)
+- Anjos e Mistérios do Céu: PLEMBL1abC2xw
+- Apocalipse e Fim dos Tempos: PLeqgHEfce_wI
+- Gigantes, Heróis e Batalhas: PLUgT9vncdsRI
+- Histórias do Antigo Testamento: PLeStHeF82DKY
+- Milagres e Ensinos de Jesus: PLMPAjvk6BUdk
+- (antigas, mantidas: "Histórias da Bíblias" PLDA9TG43DX30feaMjL27fNDLvPMlR1HPe, "Histórias de Exorcismo na Bíblia" PLDA9TG43DX31jD2bcSTkpXvWc5MTmrsaX)
+
+## Desempenho
+- 2026-12-09 (base): melhores do canal = Short mulher de Ló (701 views), Lúcifer caiu (476), 4 Cavaleiros (247), 7 Trombetas (119), Enoque/anjos (113). Temas de anjos, Apocalipse e Shorts curtos com gancho funcionam melhor.

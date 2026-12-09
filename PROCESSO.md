@@ -36,7 +36,13 @@ pip install --break-system-packages pillow numpy   # se faltar
 
 ## Short (cerca de 45 s, vertical)
 - `shorts/sNN-tema/spec.json` tem `headline` (use `\\N` para quebrar linha), `text` (110 a 130 palavras, com gancho e terminando em "Inscreva-se no Fé em Fatos.") e `shots` (12 entradas `{img, motion: zoom|pan_r|zoom_out|pan_l, focus 0-1}`) com imagens do episódio.
-- `python3 short_assemble.py <pasta>`
+- `python3 short_assemble.py <pasta>` (passe o caminho absoluto da pasta)
+
+### Loop (obrigatório em Shorts e Reels)
+- Coloque `"loop": true` no spec.json. O `short_loop.py` tira quase todo o silêncio do começo e do fim, troca o último plano pelo inverso do primeiro (termina no mesmo quadro em que o vídeo começa) e emenda o fim da trilha no começo, sem fade.
+- O texto precisa ajudar: a última frase fica incompleta e continua na primeira (ex.: fim "Antes disso, por anos," → começo "Ninguém conseguia prender esse homem."). Nada de "tchau" ou CTA no último segundo: o "Inscreva-se no Fé em Fatos" vai no meio do texto.
+- Confira a emenda: compare o último quadro com o primeiro e veja a sequência de quadros (`fps=1/4,tile=6x2`).
+- Exemplos: `exemplos/s05-gadareno` e `exemplos/s06-moises`.
 
 ## Reel animado (cerca de 20 s), o formato que mais deu views
 - Gere com o Canva create-video:

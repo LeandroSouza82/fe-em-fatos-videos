@@ -1,0 +1,67 @@
+{
+ "loop": true,
+ "headline": "QUEM ERA\\NLEGIÃO?",
+ "text": "Ninguém conseguia prender esse homem. Ele vivia entre os túmulos, gritava dia e noite e quebrava as correntes com as próprias mãos. Quando Jesus desceu do barco, ele correu e caiu de joelhos. Jesus perguntou o nome dele, e a resposta assustou todo mundo: Legião, porque somos muitos. Inscreva-se no Fé em Fatos para mais histórias assim. Os espíritos pediram para entrar numa manada de uns dois mil porcos. Jesus permitiu, e a manada se jogou no mar. Mas o mais estranho veio depois: a cidade inteira pediu para Jesus ir embora. E o homem, agora calmo e vestido, quis ir junto. Jesus disse: vá contar o que Deus fez por você. Antes disso, por anos,",
+ "shots": [
+  {
+   "img": "ep-gadareno/img/g1.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep-gadareno/img/g1.jpg",
+   "motion": "pan_l",
+   "focus": 0.3
+  },
+  {
+   "img": "ep-gadareno/img/g1.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-gadareno/img/g2.jpg",
+   "motion": "pan_r",
+   "focus": 0.35
+  },
+  {
+   "img": "ep-gadareno/img/g2.jpg",
+   "motion": "zoom",
+   "focus": 0.8
+  },
+  {
+   "img": "ep-gadareno/img/g1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.45
+  },
+  {
+   "img": "ep-gadareno/img/g2.jpg",
+   "motion": "pan_l",
+   "focus": 0.6
+  },
+  {
+   "img": "ep-gadareno/img/g1.jpg",
+   "motion": "pan_r",
+   "focus": 0.82
+  },
+  {
+   "img": "ep-gadareno/img/g4.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep-gadareno/img/g4.jpg",
+   "motion": "pan_l",
+   "focus": 0.6
+  },
+  {
+   "img": "ep-gadareno/img/g3.jpg",
+   "motion": "zoom",
+   "focus": 0.6
+  },
+  {
+   "img": "ep-gadareno/img/g1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.45
+  }
+ ]
+}

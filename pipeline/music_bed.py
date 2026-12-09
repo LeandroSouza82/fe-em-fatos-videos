@@ -36,7 +36,8 @@ def pluck(f, dur):
     tone = np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t) + 0.1 * np.sin(6 * np.pi * f * t)
     return tone * np.exp(-t * 2.2) * env(n, 0.005, 0.2)
 
-def build(seconds, seed, out_wav):
+def build(seconds, seed, out_wav, fade=True):
+    """fade=False deixa começo e fim sem fade (usado pelo modo loop dos Shorts)."""
     rng = np.random.default_rng(seed)
     prog = PROGRESSIONS[seed % len(PROGRESSIONS)]; tonic = TONICS[seed % len(TONICS)]
     bar = 6.0                                            # 6 s por acorde (calmo, ~60 bpm)
@@ -55,7 +56,8 @@ def build(seconds, seed, out_wav):
                     mix[ps:ps + len(pl)] += 0.16 * pl[: total - ps]
         t0 += bar; i += 1
     mix = mix[: int(seconds * SR)]
-    fade = int(4 * SR); mix[:fade] *= np.linspace(0, 1, fade); mix[-fade:] *= np.linspace(1, 0, fade)
+    if fade:
+        f = int(4 * SR); mix[:f] *= np.linspace(0, 1, f); mix[-f:] *= np.linspace(1, 0, f)
     mix /= np.max(np.abs(mix)) + 1e-9
     raw = (mix * 0.9 * 32767).astype(np.int16)
     # reverb + filtro suave para soar como trilha de documentário

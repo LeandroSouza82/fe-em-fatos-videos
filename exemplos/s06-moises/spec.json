@@ -1,0 +1,67 @@
+{
+ "loop": true,
+ "headline": "COMO O MAR\\NSE ABRIU?",
+ "text": "O povo estava encurralado: na frente, o mar; atrás, os carros de guerra do Faraó. Eram ex-escravos, sem saída. Moisés tinha enfrentado o rei mais poderoso do mundo, e depois de dez pragas, o Faraó deixou o povo ir. Mas mudou de ideia e foi atrás. Inscreva-se no Fé em Fatos para mais histórias da Bíblia. Então Moisés estendeu a mão sobre o mar. Segundo o livro de Êxodo, um vento forte soprou a noite inteira, e as águas se dividiram, como muros à direita e à esquerda. O povo atravessou em terra seca. Quando o exército entrou atrás, as águas voltaram. E um detalhe: esse mesmo homem tinha fugido do Egito quarenta anos antes, com medo. Agora, na noite em que tudo mudou,",
+ "shots": [
+  {
+   "img": "ep-moises/img/m3.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-moises/img/m3.jpg",
+   "motion": "pan_l",
+   "focus": 0.3
+  },
+  {
+   "img": "ep-moises/img/m2.jpg",
+   "motion": "zoom",
+   "focus": 0.7
+  },
+  {
+   "img": "ep-moises/img/m2.jpg",
+   "motion": "pan_l",
+   "focus": 0.3
+  },
+  {
+   "img": "ep-moises/img/m3.jpg",
+   "motion": "pan_r",
+   "focus": 0.25
+  },
+  {
+   "img": "ep-moises/img/m5.jpg",
+   "motion": "zoom",
+   "focus": 0.3
+  },
+  {
+   "img": "ep-moises/img/m1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.25
+  },
+  {
+   "img": "ep-moises/img/m1.jpg",
+   "motion": "pan_r",
+   "focus": 0.55
+  },
+  {
+   "img": "ep-moises/img/m1.jpg",
+   "motion": "zoom",
+   "focus": 0.6
+  },
+  {
+   "img": "ep-moises/img/m4.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep-moises/img/m5.jpg",
+   "motion": "pan_r",
+   "focus": 0.35
+  },
+  {
+   "img": "ep-moises/img/m3.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

@@ -32,6 +32,8 @@ pip install --break-system-packages pillow numpy   # se faltar
 4. `plano.json` diz quais imagens entram em cada cena: `{"1":["ia1","ia4"], "3":["ia3",{"text":"...","sub":"Gênesis 11:3","bg":"ia3"}], ...}`.
 5. `python3 assemble.py <ep>` faz o render (cerca de 6 min) e gera `<ep>/<ep>.mp4`, que deve ficar abaixo de 100 MB.
 6. Thumbnail: `thumbnail.make(bg, ep/thumb.jpg, ["LINHA 1","LINHA 2","LINHA 3"], ["#FFFFFF","#FFFFFF","#FFD700"], "left", "TAG")`.
+   - Impacto (obrigatório): depois do make, `thumbnail_impact.apply(thumb, out, circle=(cx,cy,rx,ry), arrow=((x0,y0),(x1,y1)))` com círculo e/ou seta vermelha no detalhe misterioso da imagem. Nunca sobre o texto. Confira olhando a imagem.
+   - Inspiração: antes de escolher título e texto da thumbnail, faça `search?q=<tema>&type=video&order=viewCount&regionCode=BR&relevanceLanguage=pt` pela API e use o padrão dos mais vistos (palavra-chave no começo, pergunta curiosa), sem copiar.
 7. Confira os quadros antes de subir, com `ffmpeg select` + `tile`.
 
 ## Short (cerca de 45 s, vertical)
@@ -72,6 +74,8 @@ pip install --break-system-packages pillow numpy   # se faltar
    - Fuso: botão Time zone, primeira opção "(GMT-0300) Local Time".
    - Hora: clique no campo, Ctrl+A, digite "6:45 PM" + Enter, e confira o valor do input.
    - Clique `#done-button`. Se aparecer "Got it", clique também.
+   - O navegador do app (built-in browser) está logado na conta pessoal; troque de canal pelo avatar → Mudar de conta → Fé em Fatos (biblicashistorias54). Para escolher arquivos, sobrescreva `HTMLInputElement.prototype.click` para preencher o input com o `fetch` da URL raw e dispare `change`. Agendar: seção Schedule (expandir), data no calendário, hora "3:00 PM" + Enter, fuso "(GMT-0300) Local Time".
+   - Thumbnail presa por Teste A/B (API responde "can't be set"): no Studio, menu ⋮ da miniatura → Upload file → Continue (apaga o teste antigo) → Save.
 3. Alternativa, o Zapier: YouTubeV4CLIAPI `upload_video` com privacy_status private + publish_at (UTC). Tem limite de cerca de 6 uploads por dia; "throttled" significa que o limite estourou.
 4. Confira com `youtube_make_api_get_request` em `/videos?part=status,snippet&id=...`: o status deve ser private e o publishAt o esperado.
 5. Limpe o main: `git reset --hard <commit do README>` + `git push -f`. Os vídeos não podem ficar no repositório público.

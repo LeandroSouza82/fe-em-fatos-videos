@@ -13,14 +13,24 @@
 | 2026-12-15 12:00 | Short | Golias 2 ou 3 metros | 3YhR4izYNiU |
 | 2026-12-16 18:45 | Longo | Torre de Babel: o que Deus disse | fsQx55kV1n4 |
 | 2026-12-17 12:00 | Reel | O que Deus disse em Babel | HQogTS-BN2s |
+| 2026-12-11 15:00 | Short (ressurreição, loop) | Gadareno | QfrD5tkPzuU |
+| 2026-12-13 15:00 | Short (ressurreição, loop) | Moisés / Mar Vermelho | q2wqAiwnWsU |
 
 Temas já usados: não repetir. Ideias que ainda faltam: Enoque (andou com Deus e não morreu), Arca da Aliança (onde está?), Melquisedeque, Jonas e o grande peixe, Sansão, Elias e a carruagem de fogo, o livro de Enoque, os 7 selos, a mulher de Jó, Lúcifer (era o vídeo de melhor resultado do canal), os 4 cavaleiros, Caim (a marca e com quem casou), Lilith (é mito, explicar), Matusalém, as 10 pragas, o Mar Vermelho, Daniel na cova, a escrita na parede, o anjo da morte no Egito.
 
 ## Ressurreições (vídeos antigos com novo pacote)
 | Data | ID | Título antigo | Título novo | O que foi feito |
 |---|---|---|---|---|
-| 2026-12-09 | 0FX6HRMwRxg | O Endemoniado Gadareno O Caso Mais Assustador de Possessão na Bíblia | Endemoniado Gadareno: por que os demônios pediram os porcos? | título, descrição, tags, comentário com pergunta, playlist. Thumbnail nova NÃO aplicou pela API ("can't be set"): Leandro troca no Studio. Short s05 em loop pronto |
-| 2026-12-09 | mNe504bQo_c | O Egito vs. Moisés: O Homem Que Desafiou um Império. | Moisés contra o Faraó: como o Mar Vermelho se abriu? | título, descrição, tags, thumbnail nova, comentário com pergunta, playlist. Short s06 em loop pronto |
+| 2026-12-09 | 0FX6HRMwRxg | O Endemoniado Gadareno O Caso Mais Assustador de Possessão na Bíblia | Endemoniado Gadareno: por que os demônios pediram os porcos? | título, descrição, tags, comentário com pergunta, playlist. thumbnail trocada pelo Studio em 2026-12-10 (tinha Teste A/B). Short s05 QfrD5tkPzuU agendado 2026-12-11 15h |
+| 2026-12-09 | mNe504bQo_c | O Egito vs. Moisés: O Homem Que Desafiou um Império. | Moisés contra o Faraó: como o Mar Vermelho se abriu? | título, descrição, tags, thumbnail nova, comentário com pergunta, playlist. Short s06 q2wqAiwnWsU agendado 2026-12-13 15h |
+| 2026-12-10 | ed_dhI4T3X0 | O Segredo Escondido na Parábola do Filho Pródigo | Filho Pródigo: o detalhe do irmão mais velho que ninguém vê | título, descrição, thumbnail (API), comentário |
+| 2026-12-10 | 9Cu9giRR_O0 | Por que Tiraram o Livro de Enoque da Biblia ? | Por que o Livro de Enoque ficou fora da Bíblia? | título, descrição, thumbnail (API), comentário |
+| 2026-12-10 | XO2vXff4NC4 | Algo Assustador Aconteceu em Sodoma Antes da Destruição… | O que os anjos viram em Sodoma antes do fogo cair? | título, descrição, thumbnail (Studio, apagou Teste A/B antigo), comentário |
+| 2026-12-10 | eVYMN7ziY2k | A Terra em Caos! O Arrebatamento Aconteceu! | E se o arrebatamento acontecesse hoje? O que a Bíblia diz | idem (Studio) |
+| 2026-12-10 | DxLjpXXEKKY | O Que Está Por Trás da Sua Dor? Descubra Agora! | Depressão: o que a Bíblia diz sobre a sua dor | título, descrição (com CVV 188), thumbnail (Studio). Sem comentário |
+| 2026-12-10 | ZrKpK5FiS14 | Mistérios do Armagedom: O Que Está Por Vir? | Como será a batalha do Armagedom? O que a Bíblia diz | idem (Studio), título inspirado nos mais vistos do nicho |
+| 2026-12-10 | iImWCOgl8WU | Você lembra da Guerra no Céu? Azazel teve um papel crucial nesse conflito". | Azazel: o anjo caído que ensinou segredos proibidos | idem (Studio) |
+Shorts de ressurreição ainda não feitos para os 7 acima: a tarefa de domingo/quarta faz 1 por execução.
 
 ## Playlists temáticas (criadas em 2026-12-09)
 - Anjos e Mistérios do Céu: PLEMBL1abC2xw

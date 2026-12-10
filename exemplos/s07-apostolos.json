@@ -1,0 +1,87 @@
+{
+ "loop": true,
+ "headline": "COMO MORRERAM\\NOS 12 APÓSTOLOS?",
+ "text": "Dos doze apóstolos de Jesus, a Bíblia conta a morte de só dois. E um deles é o traidor. Todo o resto vem da tradição da igreja antiga, não da Bíblia. Então vamos separar uma coisa da outra. O primeiro foi Tiago, filho de Zebedeu: Atos doze diz que o rei Herodes o matou à espada. O segundo é Judas Iscariotes, que traiu Jesus por trinta moedas de prata e teve um fim trágico, contado em Mateus e em Atos. Agora, a tradição. Pedro teria sido crucificado em Roma, de cabeça para baixo, porque não se achava digno de morrer como seu mestre. André, numa cruz em forma de xis, na Grécia. Tomé teria chegado até a Índia, onde até hoje existem cristãos que se chamam cristãos de São Tomé. Inscreva-se no Fé em Fatos para mais curiosidades da Bíblia. E João, segundo a tradição, foi o único que morreu velho, em Éfeso. O que a Bíblia garante é outra coisa: homens que fugiram com medo na noite da prisão de Jesus passaram o resto da vida anunciando que ele ressuscitou. Por isso, guarde isto:",
+ "shots": [
+  {
+   "img": "ep-apostolos/img/a1.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a8.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a2.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a2.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a3.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a3.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a4.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a4.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a7.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a5.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a6.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a6.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a8.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-apostolos/img/a1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

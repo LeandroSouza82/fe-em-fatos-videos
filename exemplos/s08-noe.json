@@ -1,0 +1,52 @@
+{
+ "loop": true,
+ "headline": "QUANTO TEMPO NOÉ\\NFICOU NA ARCA?",
+ "text": "Não foram quarenta dias. Essa é a resposta que quase todo mundo erra. A chuva caiu quarenta dias e quarenta noites, mas Noé ficou muito mais tempo lá dentro. O livro de Gênesis marca as datas como um diário de bordo: ele entrou no ano seiscentos da sua vida, no segundo mês, no dia dezessete. As águas dominaram a terra por cento e cinquenta dias. A arca parou sobre os montes de Ararate. Noé soltou um corvo, depois uma pomba, que voltou com uma folha de oliveira no bico. Inscreva-se no Fé em Fatos para mais curiosidades da Bíblia. E ele só pisou em terra seca no ano seiscentos e um, no segundo mês, no dia vinte e sete. Mais de um ano inteiro, trancado com a família e os animais. Então, quanto tempo Noé ficou dentro da arca?",
+ "shots": [
+  {
+   "img": "ep-noe/img/n1.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-noe/img/n1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-noe/img/n2.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-noe/img/n2.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-noe/img/n3.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-noe/img/n4.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-noe/img/n4.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-noe/img/n5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep-noe/img/n1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

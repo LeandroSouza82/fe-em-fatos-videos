@@ -15,6 +15,8 @@
 | 2026-12-17 12:00 | Reel | O que Deus disse em Babel | HQogTS-BN2s |
 | 2026-12-11 15:00 | Short (ressurreição, loop) | Gadareno | QfrD5tkPzuU |
 | 2026-12-13 15:00 | Short (ressurreição, loop) | Moisés / Mar Vermelho | q2wqAiwnWsU |
+| 2026-12-12 15:00 | Short (inspirado no nicho, loop) | Como morreram os 12 apóstolos (Bíblia x tradição) | 6a0ZTGZgzyg |
+| 2026-12-14 15:00 | Short (inspirado no nicho, loop) | Quanto tempo Noé ficou na arca (Gn 7:11 / 8:14) | jrzORQkv1m8 |
 
 Temas já usados: não repetir. Ideias que ainda faltam: Enoque (andou com Deus e não morreu), Arca da Aliança (onde está?), Melquisedeque, Jonas e o grande peixe, Sansão, Elias e a carruagem de fogo, o livro de Enoque, os 7 selos, a mulher de Jó, Lúcifer (era o vídeo de melhor resultado do canal), os 4 cavaleiros, Caim (a marca e com quem casou), Lilith (é mito, explicar), Matusalém, as 10 pragas, o Mar Vermelho, Daniel na cova, a escrita na parede, o anjo da morte no Egito.
 
@@ -42,3 +44,4 @@ Shorts de ressurreição ainda não feitos para os 7 acima: a tarefa de domingo/
 
 ## Desempenho
 - 2026-12-09 (base): melhores do canal = Short mulher de Ló (701 views), Lúcifer caiu (476), 4 Cavaleiros (247), 7 Trombetas (119), Enoque/anjos (113). Temas de anjos, Apocalipse e Shorts curtos com gancho funcionam melhor.
+- 2026-12-10 análise do nicho (dados em analise/analise_2026-12-10.csv, 34 vídeos pt-BR): canal pequeno cresce com vertical de 1–3 min sobre UMA pergunta concreta. Razão views/inscritos: "Por onde Moisés passou" x309, "Quanto tempo Noé ficou na arca" x246, "Como cada apóstolo morreu" x105. Mediana views/dia: 1–3 min ~18 mil; maratona 30+ min ~7,8 mil; 10–30 min ~1 mil. Saturado: "o que ninguém te contou". Próximas perguntas: Por onde Moisés passou (rota do Êxodo), Quantos anos viveu Matusalém e por quê, Qual a altura de Golias, Quantos dias Jonas ficou no peixe, Onde está a Arca da Aliança, Com quem Caim casou.

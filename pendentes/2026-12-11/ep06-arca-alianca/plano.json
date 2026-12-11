@@ -1,0 +1,83 @@
+{
+ "1": [
+  "ia1",
+  "ia10"
+ ],
+ "2": [
+  "ia2",
+  {
+   "text": "Madeira de acácia coberta de ouro, com dois querubins na tampa",
+   "sub": "Êxodo 25:10-22",
+   "bg": "ia1"
+  }
+ ],
+ "3": [
+  "ia3",
+  {
+   "text": "As tábuas, o vaso de maná e a vara de Arão que floresceu",
+   "sub": "Hebreus 9:4",
+   "bg": "ia3"
+  }
+ ],
+ "4": [
+  "ia4"
+ ],
+ "5": [
+  "ia5",
+  {
+   "text": "Dagom estava caído com o rosto em terra diante da Arca",
+   "sub": "1 Samuel 5:3",
+   "bg": "ia5"
+  }
+ ],
+ "6": [
+  "ia6",
+  {
+   "text": "Uzá estendeu a mão à Arca e morreu ali",
+   "sub": "2 Samuel 6:6-7",
+   "bg": "ia6"
+  }
+ ],
+ "7": [
+  "ia1",
+  {
+   "text": "Última menção clara: o rei Josias, por volta de 620 a.C.",
+   "sub": "2 Crônicas 35:3",
+   "bg": "ia7"
+  },
+  "ia7"
+ ],
+ "8": [
+  "ia7",
+  {
+   "text": "A lista do saque babilônico não cita a Arca",
+   "sub": "2 Reis 25:13-17",
+   "bg": "ia7"
+  }
+ ],
+ "9": [
+  "ia8",
+  {
+   "text": "Tradição: Jeremias escondeu a Arca no monte Nebo",
+   "sub": "2 Macabeus 2:4-8 (deuterocanônico)",
+   "bg": "ia8"
+  }
+ ],
+ "10": [
+  "ia9",
+  {
+   "text": "Tradição etíope: a Arca estaria em Axum",
+   "sub": "Não está na Bíblia",
+   "bg": "ia9"
+  }
+ ],
+ "11": [
+  "ia10",
+  {
+   "text": "Abriu-se no céu o templo de Deus, e a Arca da sua aliança foi vista",
+   "sub": "Apocalipse 11:19",
+   "bg": "ia10"
+  },
+  "ia1"
+ ]
+}

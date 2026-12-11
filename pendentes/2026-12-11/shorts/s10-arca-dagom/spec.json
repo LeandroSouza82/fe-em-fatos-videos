@@ -1,0 +1,67 @@
+{
+ "loop": true,
+ "headline": "O ÍDOLO\\NCAIU SOZINHO",
+ "text": "Na manhã seguinte, a estátua estava caída de cara no chão. Os filisteus tinham roubado a Arca da Aliança e colocado no templo do deus Dagom. Colocaram a estátua de pé. No outro dia, estava caída de novo, com a cabeça e as mãos quebradas. Inscreva-se no Fé em Fatos. E a cidade foi atingida por tumores. Em sete meses, eles devolveram a Arca. Mas onde ela está hoje ninguém sabe, e o vídeo completo no canal mostra as quatro teorias. Tudo isso está em Primeiro Samuel, capítulo cinco. Os filisteus acharam que tinham vencido o Deus de Israel. Mas, quando o templo abriu,",
+ "shots": [
+  {
+   "img": "ep06-arca-alianca/img/ia5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia5.jpg",
+   "motion": "pan_l",
+   "focus": 0.35
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia5.jpg",
+   "motion": "zoom",
+   "focus": 0.6
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia1.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia5.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia4.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia6.jpg",
+   "motion": "pan_r",
+   "focus": 0.55
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia6.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia9.jpg",
+   "motion": "pan_l",
+   "focus": 0.6
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia1.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia10.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia5.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

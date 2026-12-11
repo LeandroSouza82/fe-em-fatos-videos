@@ -1,0 +1,84 @@
+{
+ "ep06-arca-alianca": {
+  "publish_at": "2026-12-18T21:45:00Z",
+  "quando": "sex 18/12 18h45",
+  "playlist": "Histórias do Antigo Testamento",
+  "titulo": "Onde está a Arca da Aliança? 4 lugares onde ela pode estar",
+  "thumb": {
+   "bg": "ia1",
+   "texto": "ONDE ESTÁ?",
+   "sub": "A ARCA SUMIU",
+   "impacto": "círculo vermelho na Arca, seta vindo da direita"
+  },
+  "descricao": "O objeto mais sagrado de Israel sumiu, e a Bíblia não conta como. A Arca da Aliança abriu o rio Jordão (Josué 3), derrubou o ídolo Dagom (1 Samuel 5) e matou Uzá quando ele a tocou (2 Samuel 6). A última menção clara é no tempo do rei Josias (2 Crônicas 35:3), e a lista do saque babilônico não a cita (2 Reis 25:13-17).\n\nNeste vídeo: o que havia dentro dela, onde ela aparece pela última vez e as quatro hipóteses mais conhecidas: Babilônia, o monte Nebo (2 Macabeus 2:4-8, livro deuterocanônico), túneis sob o monte do Templo (tradição judaica) e a capela de Axum, na Etiópia (tradição etíope). As hipóteses fora do texto bíblico são tradição, não Bíblia.\n\nCapítulos:\n00:00 O objeto que sumiu\n00:31 O que era a Arca\n00:55 O que havia dentro\n01:19 O poder da Arca\n01:38 Os filisteus e Dagom\n02:04 Quem tocou morreu\n02:25 O último registro\n02:57 Hipótese 1: Babilônia\n03:22 Hipóteses 2 e 3: Nebo e monte do Templo\n03:48 Hipótese 4: Etiópia\n04:15 O que a Bíblia diz\n\nReferências: Êxodo 25:10-22; Hebreus 9:4; 1 Reis 8:9; Josué 3; 1 Samuel 5-6; 2 Samuel 6:6-7; 2 Crônicas 35:3; 2 Reis 25:13-17; Jeremias 3:16; Apocalipse 11:19.\n\nPara você, onde está a Arca? Conte nos comentários. Inscreva-se no Fé em Fatos e veja a playlist Histórias do Antigo Testamento.\n\nImagens geradas com IA. Trilha original.\n\n#ArcaDaAlianca #Biblia #FeEmFatos #HistoriasDaBiblia #MisteriosDaBiblia",
+  "tags": [
+   "arca da aliança",
+   "onde está a arca da aliança",
+   "arca perdida",
+   "mistérios da bíblia",
+   "bíblia explicada",
+   "antigo testamento",
+   "dagom",
+   "uzá",
+   "axum etiópia",
+   "jeremias"
+  ],
+  "comentario": "Para você, a Arca da Aliança ainda existe em algum lugar? Qual das quatro hipóteses faz mais sentido?"
+ },
+ "ep07-fim-viloes": {
+  "publish_at": "2026-12-21T21:45:00Z",
+  "quando": "seg 21/12 18h45",
+  "playlist": "Gigantes, Heróis e Batalhas",
+  "titulo": "Como morreram 8 vilões da Bíblia (um foi comido por vermes)",
+  "thumb": {
+   "bg": "grade de 8: ep07 ia1..ia8",
+   "texto": "8 FINS TERRÍVEIS",
+   "sub": "DA BÍBLIA",
+   "impacto": "círculo vermelho no quadro de Herodes (ia8)"
+  },
+  "descricao": "Um foi comido por vermes, outro morreu na forca que mandou construir, e uma rainha foi jogada da janela. A Bíblia não esconde o fim dos seus vilões, e quase sempre o mal volta para quem o planejou (Salmo 7:15-16).\n\nCapítulos:\n00:00 O fim que ninguém esperava\n00:27 Eglom (Juízes 3)\n00:54 Sísera (Juízes 4)\n01:15 Abimeleque (Juízes 9)\n01:38 Absalão (2 Samuel 18)\n02:02 Hamã (Ester 7)\n02:22 Acabe e Jezabel (1 Reis 21-22; 2 Reis 9)\n02:57 Herodes Agripa (Atos 12)\n03:26 O padrão\n03:53 A lição\n\nQual desses finais você não conhecia? Conte nos comentários. Inscreva-se no Fé em Fatos e veja a playlist Gigantes, Heróis e Batalhas.\n\nImagens geradas com IA. Trilha original.\n\n#Biblia #FeEmFatos #HistoriasDaBiblia #ViloesDaBiblia #CuriosidadesDaBiblia",
+  "tags": [
+   "vilões da bíblia",
+   "como morreram",
+   "herodes comido por vermes",
+   "hamã",
+   "jezabel",
+   "absalão",
+   "sísera",
+   "eglom",
+   "bíblia explicada",
+   "histórias da bíblia"
+  ],
+  "comentario": "Qual desses oito finais você não conhecia? E qual vilão faltou na lista?"
+ },
+ "shorts": [
+  {
+   "spec": "s09-arca-sumiu",
+   "quando": "sáb 19/12 12h",
+   "publish_at": "2026-12-19T15:00:00Z",
+   "longo": "ep06-arca-alianca",
+   "titulo": "A Arca da Aliança sumiu? #shorts"
+  },
+  {
+   "spec": "s10-arca-dagom",
+   "quando": "dom 20/12 12h",
+   "publish_at": "2026-12-20T15:00:00Z",
+   "longo": "ep06-arca-alianca",
+   "titulo": "O ídolo caiu sozinho diante da Arca #shorts"
+  },
+  {
+   "spec": "s11-herodes-vermes",
+   "quando": "ter 22/12 12h",
+   "publish_at": "2026-12-22T15:00:00Z",
+   "longo": "ep07-fim-viloes",
+   "titulo": "O rei que foi comido por vermes #shorts"
+  },
+  {
+   "spec": "s12-hama-forca",
+   "quando": "qua 23/12 12h",
+   "publish_at": "2026-12-23T15:00:00Z",
+   "longo": "ep07-fim-viloes",
+   "titulo": "Ele construiu a própria forca #shorts"
+  }
+ ]
+}

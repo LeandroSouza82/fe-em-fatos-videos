@@ -1,5 +1,5 @@
 {
- "2026-12": 21107,
+ "2026-12": 29157,
  "log": [
   {
    "mes": "2026-12",
@@ -732,6 +732,144 @@
    "chars": 34,
    "item": "s06-moises-f10",
    "quando": "2026-12-09T06:23:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 378,
+   "item": "ep06-arca-alianca cena 1",
+   "quando": "2026-12-11T11:21:04"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 314,
+   "item": "ep06-arca-alianca cena 2",
+   "quando": "2026-12-11T11:21:08"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 327,
+   "item": "ep06-arca-alianca cena 3",
+   "quando": "2026-12-11T11:21:12"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 256,
+   "item": "ep06-arca-alianca cena 4",
+   "quando": "2026-12-11T11:21:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 344,
+   "item": "ep06-arca-alianca cena 5",
+   "quando": "2026-12-11T11:21:19"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 288,
+   "item": "ep06-arca-alianca cena 6",
+   "quando": "2026-12-11T11:21:23"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 440,
+   "item": "ep06-arca-alianca cena 7",
+   "quando": "2026-12-11T11:21:26"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 326,
+   "item": "ep06-arca-alianca cena 8",
+   "quando": "2026-12-11T11:21:31"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 359,
+   "item": "ep06-arca-alianca cena 9",
+   "quando": "2026-12-11T11:21:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 390,
+   "item": "ep06-arca-alianca cena 10",
+   "quando": "2026-12-11T11:21:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 588,
+   "item": "ep06-arca-alianca cena 11",
+   "quando": "2026-12-11T11:21:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 327,
+   "item": "ep07-fim-viloes cena 1",
+   "quando": "2026-12-11T11:21:52"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 327,
+   "item": "ep07-fim-viloes cena 1",
+   "quando": "2026-12-11T11:23:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 406,
+   "item": "ep07-fim-viloes cena 2",
+   "quando": "2026-12-11T11:23:20"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 318,
+   "item": "ep07-fim-viloes cena 3",
+   "quando": "2026-12-11T11:23:24"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 322,
+   "item": "ep07-fim-viloes cena 4",
+   "quando": "2026-12-11T11:23:27"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 330,
+   "item": "ep07-fim-viloes cena 5",
+   "quando": "2026-12-11T11:23:31"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 281,
+   "item": "ep07-fim-viloes cena 6",
+   "quando": "2026-12-11T11:23:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 447,
+   "item": "ep07-fim-viloes cena 7",
+   "quando": "2026-12-11T11:23:38"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 434,
+   "item": "ep07-fim-viloes cena 8",
+   "quando": "2026-12-11T11:23:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 354,
+   "item": "ep07-fim-viloes cena 9",
+   "quando": "2026-12-11T11:23:50"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 264,
+   "item": "ep07-fim-viloes cena 10",
+   "quando": "2026-12-11T11:23:54"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 230,
+   "item": "ep07-fim-viloes cena 11",
+   "quando": "2026-12-11T11:23:57"
   }
  ]
 }

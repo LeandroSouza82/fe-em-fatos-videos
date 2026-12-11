@@ -1,0 +1,67 @@
+{
+ "loop": true,
+ "headline": "A ARCA\\NSUMIU?",
+ "text": "O objeto mais sagrado de Israel desapareceu, e a Bíblia não diz como. Quando os babilônios destruíram Jerusalém, o texto lista as bacias, o bronze e os utensílios que eles levaram. Mas a Arca da Aliança não aparece na lista. A última menção clara é no tempo do rei Josias. Depois, silêncio. Inscreva-se no Fé em Fatos. Uns dizem que ela foi derretida. Outros, que Jeremias a escondeu numa caverna. E a Igreja da Etiópia diz que ela está lá, guardada por um único monge que nunca sai do lugar. O vídeo completo está no canal. E o detalhe mais estranho é que, séculos antes de sumir,",
+ "shots": [
+  {
+   "img": "ep06-arca-alianca/img/ia1.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia1.jpg",
+   "motion": "pan_l",
+   "focus": 0.35
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia7.jpg",
+   "motion": "zoom",
+   "focus": 0.6
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia7.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia8.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia8.jpg",
+   "motion": "pan_r",
+   "focus": 0.55
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia9.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia9.jpg",
+   "motion": "pan_l",
+   "focus": 0.6
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia10.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia10.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep06-arca-alianca/img/ia1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

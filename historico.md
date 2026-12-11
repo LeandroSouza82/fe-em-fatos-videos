@@ -45,3 +45,21 @@ Shorts de ressurreição ainda não feitos para os 7 acima: a tarefa de domingo/
 ## Desempenho
 - 2026-12-09 (base): melhores do canal = Short mulher de Ló (701 views), Lúcifer caiu (476), 4 Cavaleiros (247), 7 Trombetas (119), Enoque/anjos (113). Temas de anjos, Apocalipse e Shorts curtos com gancho funcionam melhor.
 - 2026-12-10 análise do nicho (dados em analise/analise_2026-12-10.csv, 34 vídeos pt-BR): canal pequeno cresce com vertical de 1–3 min sobre UMA pergunta concreta. Razão views/inscritos: "Por onde Moisés passou" x309, "Quanto tempo Noé ficou na arca" x246, "Como cada apóstolo morreu" x105. Mediana views/dia: 1–3 min ~18 mil; maratona 30+ min ~7,8 mil; 10–30 min ~1 mil. Saturado: "o que ninguém te contou". Próximas perguntas: Por onde Moisés passou (rota do Êxodo), Quantos anos viveu Matusalém e por quê, Qual a altura de Golias, Quantos dias Jonas ficou no peixe, Onde está a Arca da Aliança, Com quem Caim casou.
+
+## Análise profunda do nicho (2026-12-11)
+Dados: `analise/analise_2026-12-11_medios.csv` (vídeos médios pt-BR desde 06/2026; views/dia, views ÷ inscritos, engajamento).
+- **Quem mais rendeu para canal pequeno:** "Como morreram os vilões mais cruéis da Bíblia" (Já Leu?, 1,9 mil inscritos, 240 mil views, 122× a base); "O fim de cada vilão da Bíblia" (Contos da Bíblia, 61×); "Por que esconderam a Arca da Aliança em um lugar proibido?" (Cortes Ocultos, 1,2 mi, 51×); "Como morreu cada profeta da Bíblia (um deles foi serrado ao meio)" (Sr. Origem, 161 mil em 6 dias).
+- **Títulos que vencem:** lista "como morreu/o fim de cada..."; objeto sagrado sumido ou escondido; número concreto (969 anos); parêntese com detalhe chocante no fim; pergunta + mistério. Evitar banner falso "URGENTE/AO VIVO" (engana e arrisca o canal).
+- **Thumbnails:** alto contraste; 1 a 3 palavras grandes em amarelo/dourado e branco com contorno preto; acento vermelho ou vinho (círculo, faixa, pílula); fundo escuro ou fogo; rosto expressivo ou grade de 8 a 12 personagens com o nome de cada um; objeto dourado brilhando no centro quando o tema é um objeto.
+- **Descrições:** 1º parágrafo repete o gancho com 2 ou 3 exemplos chocantes e referências bíblicas; depois capítulos com tempo (um por personagem); hashtags; muitas tags (nomes dos personagens, "como morreu", "bíblia explicada").
+- **Legendas:** nenhum dos campeões tem legenda enviada (só automática). Nossa legenda queimada na tela já é vantagem.
+- **Cards e tela final:** não deu para ver nos concorrentes (o YouTube bloqueia o player no navegador da nuvem). Padrão adotado: última cena chama para a playlist do tema em voz e texto; tela final de 20 s com playlist + inscrever-se; card para a playlist na metade do vídeo.
+- **Padrão novo do Fé em Fatos:** longos de 4 a 5 min; gancho com 3 fatos chocantes na 1ª frase e promessa de recompensa no fim ("fica comigo, o último é..."); capítulos na descrição; thumbnail no padrão acima.
+
+## Pendentes de upload (2026-12-11)
+Feitos numa sessão da nuvem que não consegue baixar do Canva (export-download.canva.com bloqueado). Tudo está em `pendentes/2026-12-11/`:
+- `ep06-arca-alianca` e `ep07-fim-viloes`: roteiro.md, plano.json e cenas.json prontos (narração Fenrir já gasta e contada no uso_voz.json; refaça o áudio com make_narration.py). Imagens: design Canva `DAHdLk4nCHs`, páginas 69 a 78 = ep06 ia1..ia10 e 79 a 88 = ep07 ia1..ia10 (exporte jpg 1920).
+- `shorts/s09` a `s12`: spec.json com loop (imagens de ep06/ep07).
+- `pacote.json`: títulos, descrições com capítulos, tags, comentários, playlists, thumbnails e agenda.
+- **Agenda (o Leandro pediu agendado, não publicado, de 18/12 em diante):** Arca sex 18/12 18h45; Shorts da Arca 19/12 e 20/12 12h; Vilões seg 21/12 18h45; Shorts dos Vilões 22/12 e 23/12 12h. Use esses horários e não ocupe outros com tema diferente.
+- Lacuna antiga: Short das 12h de 16/12 ainda vazio.

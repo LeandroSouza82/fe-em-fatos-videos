@@ -68,3 +68,6 @@ Dados: `analise/analise_2026-12-11_medios.csv` (vídeos médios pt-BR desde 06/2
 
 Pendente depois de publicar (lembrete em 21/12 19h10): "Related video" dos 4 Shorts (o Studio só aceita vídeo público), comentário fixado do canal nos longos e conferir o teste A/B (fica "Ineligible" enquanto o vídeo é privado).
 Aprendizados: thumbnail_grid.py faz a grade de personagens; teste A/B de thumbnail só roda com o vídeo público; capítulos da descrição devem ser recalculados de cenas.json (4 s de vinheta + dur + SCENE_PAD por cena).
+
+## Decisão (2026-12-11)
+Apresentador testado (IA falando, voz do canal dublada e cena sem fala com narração) e **descartado pelo Leandro**: os vídeos seguem sem apresentador, só imagens com movimento e narração Fenrir. Não usar host_intro.py.

@@ -38,7 +38,14 @@ pip install --break-system-packages pillow numpy   # se faltar
    - Lista de personagens: `thumbnail_grid.make(cells, out, ["COMO","MORRERAM?"])` faz a grade com nomes.
 7. Confira os quadros antes de subir, com `ffmpeg select` + `tile`.
 
-## Short (cerca de 45 s, vertical)
+## Short (vertical) — decisão do Leandro em 11/12/2026: animado no Canva
+- **Shorts e Reels são sempre vídeo animado do Canva** (como na seção Reel abaixo): 1 clipe de 15 s (Short de cerca de 20 s com o encerramento do `reel_finish.py`) ou 2 clipes emendados quando a história pedir (até cerca de 35 s). As imagens com zoom e deslize (Ken Burns) ficam **só nos vídeos longos**.
+- O Short divulga um vídeo longo: o gancho é uma pergunta do episódio, e o final manda para o vídeo completo. O Reel é uma curiosidade solta, cuja resposta está num longo já publicado.
+- Para 2 clipes, gere os dois com a mesma referência de personagem ou cena (`canva_asset`), emende com `ffmpeg concat` e rode o `reel_finish.py` no resultado.
+- Loop: quando der, termine o último plano numa imagem parecida com o primeiro e corte o encerramento; não é obrigatório nos animados.
+- O método antigo, abaixo, fica só como reserva (por exemplo, se o limite de IA do Canva acabar).
+
+### Reserva: Short com imagens (cerca de 45 s)
 - `shorts/sNN-tema/spec.json` tem `headline` (use `\\N` para quebrar linha), `text` (110 a 130 palavras, com gancho e terminando em "Inscreva-se no Fé em Fatos.") e `shots` (12 entradas `{img, motion: zoom|pan_r|zoom_out|pan_l, focus 0-1}`) com imagens do episódio.
 - `python3 short_assemble.py <pasta>` (passe o caminho absoluto da pasta)
 
@@ -54,7 +61,7 @@ pip install --break-system-packages pillow numpy   # se faltar
 - Exemplos: `exemplos/s05-gadareno` e `exemplos/s06-moises`.
 
 ## Reel animado (cerca de 20 s), o formato que mais deu views
-- **Decisão do Leandro (11/12/2026):** os Reels são sempre vídeo animado do Canva, com movimento de verdade em todos os planos (pessoas andando, correntes se quebrando, fogo, água abrindo, poeira, multidões). Nada de imagem parada nem de apresentador falando para a câmera. Imagens com zoom e deslize (Ken Burns) ficam só para os Shorts e para os vídeos longos.
+- **Decisão do Leandro (11/12/2026):** os Reels são sempre vídeo animado do Canva, com movimento de verdade em todos os planos (pessoas andando, correntes se quebrando, fogo, água abrindo, poeira, multidões). Nada de imagem parada nem de apresentador falando para a câmera. Imagens com zoom e deslize (Ken Burns) ficam só para os vídeos longos; Shorts também são animados.
 - No storyboard, cada plano tem uma ação física visível com começo e fim (ex.: "as correntes se partem e caem no chão", "a multidão atravessa o mar aberto"), de 3 a 4 planos em 15 s, e a câmera sempre em movimento leve.
 - Gere com o Canva create-video:
   - production_guide `generic`, engine `h3max`, 9:16, 15 s, 768p;

@@ -84,6 +84,22 @@ pip install --break-system-packages pillow numpy   # se faltar
 4. Confira com `youtube_make_api_get_request` em `/videos?part=status,snippet&id=...`: o status deve ser private, o publishAt o esperado e **madeForKids false**. Uma vez por semana, confira madeForKids de todos os vídeos do canal (playlist UUiJSllQhjklOnVJm_OXfLZQ).
 5. Limpe o main: `git reset --hard <commit do README>` + `git push -f`. Os vídeos não podem ficar no repositório público.
 
+## Apresentador de IA na abertura dos longos (obrigatório a partir de 14/12/2026)
+O Leandro escolheu um apresentador fictício feito com IA para abrir os vídeos longos (homem de uns 40 anos, barba, jaqueta de veludo marrom, numa biblioteca antiga ao lado de uma Bíblia aberta).
+1. Gere a abertura no Canva create-video:
+   - production_guide `generic`, engine `h3max`, 16:9, 15 s, 768p, audio.mode `on-camera` em pt-BR;
+   - voz: "Warm, deep adult male voice around 40, calm and confident documentary presenter";
+   - reference_images: um só, role `presenter`, subject_kind `fictional`, source canva_asset **MAHdP_D5ZXM** (sempre a mesma imagem, para o rosto não mudar), com os preserve_details do rosto, da barba, da jaqueta, da Bíblia e da biblioteca;
+   - 4 planos: 0-3 s "Bem-vindo ao Fé em Fatos."; 3-7 s a pergunta-gancho do episódio; 7-12 s a promessa ("... Fica comigo até o final."); 12-15 s ele em silêncio, com um leve sorriso. No máximo 40 palavras, e a última fala acaba aos 12 s;
+   - nada de texto na imagem.
+2. Baixe o `download_url` (não o preview_url, que vem em 640 px) para `<ep>/host.mp4` e confira 4 quadros: o mesmo rosto em todos e nada estranho nas mãos.
+3. `python3 host_intro.py <ep>/host.mp4 <ep>/<ep>.mp4 <ep>/<ep>_final.mp4` junta a abertura antes da vinheta. Suba o `_final`.
+4. Some 15 s aos tempos dos capítulos da descrição (o capítulo 00:00 vira a abertura do apresentador).
+5. Transparência (obrigatória):
+   - no Studio, em "Conteúdo alterado ou sintético", marque Sim;
+   - na descrição, escreva "Apresentador e imagens gerados com IA. Trilha original." em vez de "Imagens geradas com IA. Trilha original.".
+6. Use o apresentador só na abertura dos longos, nunca nos Shorts nem como a cara principal do canal. O YouTube restringe a monetização de "personas de IA", e o apresentador é um complemento, não o conteúdo.
+
 ## Tela final e cards (longos)
 - Studio → End screen → Element: Playlist do tema, Subscribe e Video (vídeo relacionado já publicado ou que sai antes). Save.
 - Studio → Cards → Playlist do tema no meio do vídeo (tempo no formato m:ss:ff), teaser até 30 caracteres. Save.

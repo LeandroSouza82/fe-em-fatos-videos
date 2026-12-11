@@ -34,6 +34,8 @@ pip install --break-system-packages pillow numpy   # se faltar
 6. Thumbnail: `thumbnail.make(bg, ep/thumb.jpg, ["LINHA 1","LINHA 2","LINHA 3"], ["#FFFFFF","#FFFFFF","#FFD700"], "left", "TAG")`.
    - Impacto (obrigatório): depois do make, `thumbnail_impact.apply(thumb, out, circle=(cx,cy,rx,ry), arrow=((x0,y0),(x1,y1)))` com círculo e/ou seta vermelha no detalhe misterioso da imagem. Nunca sobre o texto. Confira olhando a imagem.
    - Inspiração: antes de escolher título e texto da thumbnail, faça `search?q=<tema>&type=video&order=viewCount&regionCode=BR&relevanceLanguage=pt` pela API e use o padrão dos mais vistos (palavra-chave no começo, pergunta curiosa), sem copiar.
+   - Teste A/B (obrigatório nos longos): faça uma thumbnail B diferente; no Studio, Detalhes → Thumbnail → A/B Testing → Thumbnail only → Add thumbnail (sobrescreva HTMLInputElement.prototype.click para entregar o arquivo) → Set test → Save. Só roda depois que o vídeo fica público.
+   - Lista de personagens: `thumbnail_grid.make(cells, out, ["COMO","MORRERAM?"])` faz a grade com nomes.
 7. Confira os quadros antes de subir, com `ffmpeg select` + `tile`.
 
 ## Short (cerca de 45 s, vertical)
@@ -81,6 +83,11 @@ pip install --break-system-packages pillow numpy   # se faltar
    - No Studio, use sempre seletores dentro de `ytcp-uploads-dialog` (nunca `document.querySelector` solto: pode escrever no vídeo da página de fundo).
 4. Confira com `youtube_make_api_get_request` em `/videos?part=status,snippet&id=...`: o status deve ser private, o publishAt o esperado e **madeForKids false**. Uma vez por semana, confira madeForKids de todos os vídeos do canal (playlist UUiJSllQhjklOnVJm_OXfLZQ).
 5. Limpe o main: `git reset --hard <commit do README>` + `git push -f`. Os vídeos não podem ficar no repositório público.
+
+## Tela final e cards (longos)
+- Studio → End screen → Element: Playlist do tema, Subscribe e Video (vídeo relacionado já publicado ou que sai antes). Save.
+- Studio → Cards → Playlist do tema no meio do vídeo (tempo no formato m:ss:ff), teaser até 30 caracteres. Save.
+- Capítulos: recalcule pelos tempos reais (4 s de vinheta + dur + SCENE_PAD de cada cena em cenas.json).
 
 ## Grade de horários (America/Sao_Paulo)
 - Longo: 18h45, cerca de 3 por semana.

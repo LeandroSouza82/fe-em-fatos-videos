@@ -1,5 +1,5 @@
 {
- "2026-12": 29157,
+ "2026-12": 39115,
  "log": [
   {
    "mes": "2026-12",
@@ -870,6 +870,378 @@
    "chars": 230,
    "item": "ep07-fim-viloes cena 11",
    "quando": "2026-12-11T11:23:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 378,
+   "item": "ep06-arca-alianca cena 1",
+   "quando": "2026-12-11T20:01:56"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 314,
+   "item": "ep06-arca-alianca cena 2",
+   "quando": "2026-12-11T20:02:01"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 327,
+   "item": "ep06-arca-alianca cena 3",
+   "quando": "2026-12-11T20:02:05"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 256,
+   "item": "ep06-arca-alianca cena 4",
+   "quando": "2026-12-11T20:02:08"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 344,
+   "item": "ep06-arca-alianca cena 5",
+   "quando": "2026-12-11T20:02:11"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 288,
+   "item": "ep06-arca-alianca cena 6",
+   "quando": "2026-12-11T20:02:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 440,
+   "item": "ep06-arca-alianca cena 7",
+   "quando": "2026-12-11T20:02:19"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 326,
+   "item": "ep06-arca-alianca cena 8",
+   "quando": "2026-12-11T20:02:24"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 359,
+   "item": "ep06-arca-alianca cena 9",
+   "quando": "2026-12-11T20:02:28"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 390,
+   "item": "ep06-arca-alianca cena 10",
+   "quando": "2026-12-11T20:02:31"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 588,
+   "item": "ep06-arca-alianca cena 11",
+   "quando": "2026-12-11T20:02:37"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 327,
+   "item": "ep07-fim-viloes cena 1",
+   "quando": "2026-12-11T20:02:45"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 406,
+   "item": "ep07-fim-viloes cena 2",
+   "quando": "2026-12-11T20:02:49"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 318,
+   "item": "ep07-fim-viloes cena 3",
+   "quando": "2026-12-11T20:02:54"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 322,
+   "item": "ep07-fim-viloes cena 4",
+   "quando": "2026-12-11T20:02:58"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 330,
+   "item": "ep07-fim-viloes cena 5",
+   "quando": "2026-12-11T20:03:01"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 281,
+   "item": "ep07-fim-viloes cena 6",
+   "quando": "2026-12-11T20:03:05"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 447,
+   "item": "ep07-fim-viloes cena 7",
+   "quando": "2026-12-11T20:03:08"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 434,
+   "item": "ep07-fim-viloes cena 8",
+   "quando": "2026-12-11T20:03:14"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 354,
+   "item": "ep07-fim-viloes cena 9",
+   "quando": "2026-12-11T20:03:19"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 264,
+   "item": "ep07-fim-viloes cena 10",
+   "quando": "2026-12-11T20:03:23"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 230,
+   "item": "ep07-fim-viloes cena 11",
+   "quando": "2026-12-11T20:03:26"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 69,
+   "item": "s09-arca-sumiu-f00",
+   "quando": "2026-12-11T20:18:40"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 110,
+   "item": "s09-arca-sumiu-f01",
+   "quando": "2026-12-11T20:18:41"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 43,
+   "item": "s09-arca-sumiu-f02",
+   "quando": "2026-12-11T20:18:43"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 47,
+   "item": "s09-arca-sumiu-f03",
+   "quando": "2026-12-11T20:18:43"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 17,
+   "item": "s09-arca-sumiu-f04",
+   "quando": "2026-12-11T20:18:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s09-arca-sumiu-f05",
+   "quando": "2026-12-11T20:18:45"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 32,
+   "item": "s09-arca-sumiu-f06",
+   "quando": "2026-12-11T20:18:45"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 45,
+   "item": "s09-arca-sumiu-f07",
+   "quando": "2026-12-11T20:18:46"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 94,
+   "item": "s09-arca-sumiu-f08",
+   "quando": "2026-12-11T20:18:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s09-arca-sumiu-f09",
+   "quando": "2026-12-11T20:18:48"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 56,
+   "item": "s09-arca-sumiu-f10",
+   "quando": "2026-12-11T20:18:48"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 58,
+   "item": "s10-arca-dagom-f00",
+   "quando": "2026-12-11T20:19:46"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 81,
+   "item": "s10-arca-dagom-f01",
+   "quando": "2026-12-11T20:19:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 26,
+   "item": "s10-arca-dagom-f02",
+   "quando": "2026-12-11T20:19:48"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 69,
+   "item": "s10-arca-dagom-f03",
+   "quando": "2026-12-11T20:19:49"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s10-arca-dagom-f04",
+   "quando": "2026-12-11T20:19:50"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 36,
+   "item": "s10-arca-dagom-f05",
+   "quando": "2026-12-11T20:19:51"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 38,
+   "item": "s10-arca-dagom-f06",
+   "quando": "2026-12-11T20:19:51"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 90,
+   "item": "s10-arca-dagom-f07",
+   "quando": "2026-12-11T20:19:52"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 50,
+   "item": "s10-arca-dagom-f08",
+   "quando": "2026-12-11T20:19:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 57,
+   "item": "s10-arca-dagom-f09",
+   "quando": "2026-12-11T20:19:54"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s10-arca-dagom-f10",
+   "quando": "2026-12-11T20:19:55"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 47,
+   "item": "s11-herodes-vermes-f00",
+   "quando": "2026-12-11T20:20:49"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 113,
+   "item": "s11-herodes-vermes-f01",
+   "quando": "2026-12-11T20:20:50"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 97,
+   "item": "s11-herodes-vermes-f02",
+   "quando": "2026-12-11T20:20:52"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s11-herodes-vermes-f03",
+   "quando": "2026-12-11T20:20:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 93,
+   "item": "s11-herodes-vermes-f04",
+   "quando": "2026-12-11T20:20:54"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 55,
+   "item": "s11-herodes-vermes-f05",
+   "quando": "2026-12-11T20:20:55"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 36,
+   "item": "s11-herodes-vermes-f06",
+   "quando": "2026-12-11T20:20:55"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 52,
+   "item": "s11-herodes-vermes-f07",
+   "quando": "2026-12-11T20:20:56"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 22,
+   "item": "s11-herodes-vermes-f08",
+   "quando": "2026-12-11T20:20:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 80,
+   "item": "s12-hama-forca-f00",
+   "quando": "2026-12-11T20:21:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 56,
+   "item": "s12-hama-forca-f01",
+   "quando": "2026-12-11T20:21:55"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 78,
+   "item": "s12-hama-forca-f02",
+   "quando": "2026-12-11T20:21:56"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s12-hama-forca-f03",
+   "quando": "2026-12-11T20:21:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 20,
+   "item": "s12-hama-forca-f04",
+   "quando": "2026-12-11T20:21:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 94,
+   "item": "s12-hama-forca-f05",
+   "quando": "2026-12-11T20:21:58"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 104,
+   "item": "s12-hama-forca-f06",
+   "quando": "2026-12-11T20:21:59"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 49,
+   "item": "s12-hama-forca-f07",
+   "quando": "2026-12-11T20:22:00"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 55,
+   "item": "s12-hama-forca-f08",
+   "quando": "2026-12-11T20:22:01"
   }
  ]
 }

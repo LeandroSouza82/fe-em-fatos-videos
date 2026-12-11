@@ -56,10 +56,15 @@ Dados: `analise/analise_2026-12-11_medios.csv` (vídeos médios pt-BR desde 06/2
 - **Cards e tela final:** não deu para ver nos concorrentes (o YouTube bloqueia o player no navegador da nuvem). Padrão adotado: última cena chama para a playlist do tema em voz e texto; tela final de 20 s com playlist + inscrever-se; card para a playlist na metade do vídeo.
 - **Padrão novo do Fé em Fatos:** longos de 4 a 5 min; gancho com 3 fatos chocantes na 1ª frase e promessa de recompensa no fim ("fica comigo, o último é..."); capítulos na descrição; thumbnail no padrão acima.
 
-## Pendentes de upload (2026-12-11)
-Feitos numa sessão da nuvem que não consegue baixar do Canva (export-download.canva.com bloqueado). Tudo está em `pendentes/2026-12-11/`:
-- `ep06-arca-alianca` e `ep07-fim-viloes`: roteiro.md, plano.json e cenas.json prontos (narração Fenrir já gasta e contada no uso_voz.json; refaça o áudio com make_narration.py). Imagens: design Canva `DAHdLk4nCHs`, páginas 69 a 78 = ep06 ia1..ia10 e 79 a 88 = ep07 ia1..ia10 (exporte jpg 1920).
-- `shorts/s09` a `s12`: spec.json com loop (imagens de ep06/ep07).
-- `pacote.json`: títulos, descrições com capítulos, tags, comentários, playlists, thumbnails e agenda.
-- **Agenda (o Leandro pediu agendado, não publicado, de 18/12 em diante):** Arca sex 18/12 18h45; Shorts da Arca 19/12 e 20/12 12h; Vilões seg 21/12 18h45; Shorts dos Vilões 22/12 e 23/12 12h. Use esses horários e não ocupe outros com tema diferente.
-- Lacuna antiga: Short das 12h de 16/12 ainda vazio.
+## Agendados em 2026-12-11 (pacote Arca + Vilões, pelo YouTube Studio)
+| Data de publicação (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-18 18:45 | Longo | Onde está a Arca da Aliança? 4 lugares | CxEv5NIoLsc | playlist Histórias do AT; teste A/B (A Uzá "ONDE ESTÁ?", B Arca "SUMIU?"); tela final playlist + inscrever + vídeo Torre de Babel; card playlist 2:30 |
+| 2026-12-19 12:00 | Short | A Arca da Aliança sumiu? (loop) | APR9BnD81YY | descrição com link do longo |
+| 2026-12-20 12:00 | Short | O ídolo caiu sozinho diante da Arca (loop) | GbkS15C6LZ0 | idem |
+| 2026-12-21 18:45 | Longo | Como morreram 8 vilões da Bíblia | RDlFNwHZpAg | playlist Gigantes, Heróis e Batalhas; teste A/B (A grade "COMO MORRERAM?", B Herodes "COMIDO POR VERMES"); tela final playlist + inscrever + vídeo Arca; card playlist 2:20 |
+| 2026-12-22 12:00 | Short | O rei que foi comido por vermes (loop) | kql83ttGnRM | idem |
+| 2026-12-23 12:00 | Short | Ele construiu a própria forca (loop) | idQocJx_G-c | idem |
+
+Pendente depois de publicar (lembrete em 21/12 19h10): "Related video" dos 4 Shorts (o Studio só aceita vídeo público), comentário fixado do canal nos longos e conferir o teste A/B (fica "Ineligible" enquanto o vídeo é privado).
+Aprendizados: thumbnail_grid.py faz a grade de personagens; teste A/B de thumbnail só roda com o vídeo público; capítulos da descrição devem ser recalculados de cenas.json (4 s de vinheta + dur + SCENE_PAD por cena).

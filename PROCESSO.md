@@ -54,6 +54,8 @@ pip install --break-system-packages pillow numpy   # se faltar
 - Exemplos: `exemplos/s05-gadareno` e `exemplos/s06-moises`.
 
 ## Reel animado (cerca de 20 s), o formato que mais deu views
+- **Decisão do Leandro (11/12/2026):** os Reels são sempre vídeo animado do Canva, com movimento de verdade em todos os planos (pessoas andando, correntes se quebrando, fogo, água abrindo, poeira, multidões). Nada de imagem parada nem de apresentador falando para a câmera. Imagens com zoom e deslize (Ken Burns) ficam só para os Shorts e para os vídeos longos.
+- No storyboard, cada plano tem uma ação física visível com começo e fim (ex.: "as correntes se partem e caem no chão", "a multidão atravessa o mar aberto"), de 3 a 4 planos em 15 s, e a câmera sempre em movimento leve.
 - Gere com o Canva create-video:
   - production_guide `generic`, engine `h3max`, 9:16, 15 s, 768p;
   - voice-over em pt-BR, com a voz grave de narrador;

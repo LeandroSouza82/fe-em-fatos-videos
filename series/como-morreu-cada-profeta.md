@@ -41,3 +41,18 @@ Ordem de produção: pela força do gancho e pelo foco do canal (anjos/sobrenatu
 Marcar aqui ID e data de cada vídeo agendado.
 | # | Tipo | ID | Publicação (BRT) | Curto/médio | Vídeo relacionado |
 |---|---|---|---|---|---|
+
+## Clipes Dreamina gerados em 13/12/2026 (conta "Historias Bíblica" no Chrome do Leandro; sobraram 235 créditos)
+Dreamina Video 1.0, 9:16, 720p, 5 s, com som ambiente. Sessão "Biblical angel demon scene". Baixados no PC em C:\Users\leand\Downloads: `profetas_clip_01.mp4` (leão e jumento ao lado do corpo) e 9 arquivos `dreamina-2026-12-13-*-Cinematic biblical scene, vertical shot....mp4` (identificar pelo quadro). Falta baixar 1 dos 11. Prompts gerados (11):
+1. Moisés: arcanjo x figura sombria disputando corpo envolto em linho (Judas 9)
+2. Moisés no monte Nebo olhando a terra prometida
+3. Isaías se escondendo no tronco oco de um cedro, tochas de soldados
+4. Soldados serrando a árvore à noite (sem sangue)
+5. Leão saltando na estrada diante do profeta no jumento
+6. Leão e jumento parados ao lado do corpo (1 Rs 13) = profetas_clip_01
+7. Homens jogando o morto no túmulo ao ver saqueadores (2 Rs 13:21)
+8. O morto revive ao tocar os ossos
+9. Elias subindo no carro de fogo, manto caindo para Eliseu
+10. Banquete de Herodes, dança (Mc 6)
+11. Servo com bandeja coberta no corredor (sem gore)
+Próximo passo: identificar cada clipe, montar os Shorts (curto/médio) com short_assemble.py e produzir os 3 longos da série antes de agendar os Shorts.

@@ -1,5 +1,5 @@
 {
- "2026-12": 52288,
+ "2026-12": 60419,
  "log": [
   {
    "mes": "2026-12",
@@ -1854,6 +1854,138 @@
    "chars": 358,
    "item": "ep09-profetas-p2 cena 11",
    "quando": "2026-12-13T12:33:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 372,
+   "item": "ep10-profetas-p1 cena 1",
+   "quando": "2026-12-13T17:38:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 389,
+   "item": "ep10-profetas-p1 cena 2",
+   "quando": "2026-12-13T17:38:21"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 356,
+   "item": "ep10-profetas-p1 cena 3",
+   "quando": "2026-12-13T17:38:26"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 430,
+   "item": "ep10-profetas-p1 cena 4",
+   "quando": "2026-12-13T17:38:30"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 397,
+   "item": "ep10-profetas-p1 cena 5",
+   "quando": "2026-12-13T17:38:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 407,
+   "item": "ep10-profetas-p1 cena 6",
+   "quando": "2026-12-13T17:38:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 381,
+   "item": "ep10-profetas-p1 cena 7",
+   "quando": "2026-12-13T17:38:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 376,
+   "item": "ep10-profetas-p1 cena 8",
+   "quando": "2026-12-13T17:38:48"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 371,
+   "item": "ep10-profetas-p1 cena 9",
+   "quando": "2026-12-13T17:38:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 347,
+   "item": "ep10-profetas-p1 cena 10",
+   "quando": "2026-12-13T17:38:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 358,
+   "item": "ep10-profetas-p1 cena 11",
+   "quando": "2026-12-13T17:39:01"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 362,
+   "item": "ep11-profetas-p3 cena 1",
+   "quando": "2026-12-13T17:39:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 334,
+   "item": "ep11-profetas-p3 cena 2",
+   "quando": "2026-12-13T17:39:10"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 386,
+   "item": "ep11-profetas-p3 cena 3",
+   "quando": "2026-12-13T17:39:14"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 353,
+   "item": "ep11-profetas-p3 cena 4",
+   "quando": "2026-12-13T17:39:19"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 337,
+   "item": "ep11-profetas-p3 cena 5",
+   "quando": "2026-12-13T17:39:23"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 384,
+   "item": "ep11-profetas-p3 cena 6",
+   "quando": "2026-12-13T17:39:27"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 363,
+   "item": "ep11-profetas-p3 cena 7",
+   "quando": "2026-12-13T17:39:32"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 354,
+   "item": "ep11-profetas-p3 cena 8",
+   "quando": "2026-12-13T17:39:36"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 363,
+   "item": "ep11-profetas-p3 cena 9",
+   "quando": "2026-12-13T17:39:40"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 396,
+   "item": "ep11-profetas-p3 cena 10",
+   "quando": "2026-12-13T17:39:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 315,
+   "item": "ep11-profetas-p3 cena 11",
+   "quando": "2026-12-13T17:39:49"
   }
  ]
 }

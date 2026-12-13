@@ -121,3 +121,14 @@ Playlist PLBwWE5uzTjb0 criada. Plano com 3 longos e 13 Shorts em `series/como-mo
 | 2026-12-27 12:00 | Short curto | Morto revive nos ossos de Eliseu | NoytHMulJ3w | link do longo |
 | 2026-12-28 12:00 | Short médio | Elias, o profeta que não morreu | 1s0At6iWCvc | link do longo |
 Pendente (depois de 25/12 18h45): "Vídeo relacionado" dos 3 Shorts → 3GQYJTht-nU; comentário com pergunta no longo e chamadas nos Shorts; tela final e card no longo; thumbnail B. Ainda prontos e NÃO enviados: p02-isaias (Parte 1) e p03-leao (Parte 3), em series/profetas-shorts/. Faltam os longos das Partes 1 e 3 e o clipe do servo com a bandeja (João Batista).
+
+## Série profetas — continuação 13/12/2026 (noite)
+| Data (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-28 18:45 | Longo (Parte 1) | Como morreram os profetas maiores? Isaías teve o pior fim | I90n8MygvtQ | playlists Como Morreu Cada Profeta (posição 0) + Histórias do AT; capítulos; thumb "SERRADO DENTRO DA ÁRVORE" |
+Imagens das Partes 1 e 3 feitas no Dreamina (Seedream 5.0 Flash, 10 créditos cada, conta "Historias Bíblica" no Chrome; sobraram ~115 créditos), baixadas pelo botão "Baixar" do visualizador (funciona em sequência; download por script é bloqueado pelo Chrome) e cortadas para tirar a marca "Dreamina AI" (crop 1760x990+80+0). Canva generate-image ficou em "cooldown" depois de 1–3 imagens.
+PENDENTES DE UPLOAD (Zapier respondeu "throttled" — limite diário de envios):
+- Parte 3 longa: `ep11-profetas-p3.mp4` + `ep11-thumb.jpg` JÁ HOSPEDADOS no branch main (não limpar o main antes de subir!). Agendar qua 30/12 18:45 (2026-12-30T21:45:00Z). Título: "Profetas que foram mortos por reis: Zacarias, Urias, João Batista e o profeta do leão"; descrição com capítulos em exemplos/ep11-profetas-p3 (0:00 Gancho, 0:31 Zacarias e o rei Joás, 0:56 Apedrejado no pátio do templo, 1:27 Urias, o profeta que fugiu, 1:52 A sepultura comum, 2:20 O profeta e o leão, 2:50 O leão que não comeu, 3:17 João Batista na prisão, 3:43 A dança e o prato, 4:12 Amós, o pastor de Tecoa, 4:42 Reis passam, a palavra fica), links Parte 1 I90n8MygvtQ e Parte 2 3GQYJTht-nU. Playlists PLBwWE5uzTjb0 e PLeStHeF82DKY.
+- Short p02-isaias (curto, "O profeta serrado ao meio") → ter 29/12 12:00, link do longo I90n8MygvtQ. Arquivo no main e em series/profetas-shorts/.
+- Short p03-leao (médio, "O leão matou, mas não comeu") → qui 31/12 12:00, link do longo da Parte 3. Arquivo no main e em series/profetas-shorts/.
+Depois de subir tudo: limpar o main (reset para 1d0fde0 + push -f) e ligar "Vídeo relacionado" dos Shorts quando os longos estiverem públicos.

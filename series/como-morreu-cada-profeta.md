@@ -45,6 +45,10 @@ Marcar aqui ID e data de cada vídeo agendado.
 | 4 Moisés | short | 1548qg2EG24 | 26/12 20:00 | médio | pendente |
 | 3 Eliseu | short | NoytHMulJ3w | 27/12 12:00 | curto | pendente |
 | 7 Elias | short | 1s0At6iWCvc | 28/12 12:00 | médio | pendente |
+| P1 | longo | I90n8MygvtQ | 28/12 18:45 | — | — |
+| P3 | longo | (pendente upload) | 30/12 18:45 | — | — |
+| 1 Isaías | short | (pendente upload) | 29/12 12:00 | curto | — |
+| 2 Leão | short | (pendente upload) | 31/12 12:00 | médio | — |
 |---|---|---|---|---|---|
 
 ## Clipes Dreamina gerados em 13/12/2026 (conta "Historias Bíblica" no Chrome do Leandro; sobraram 235 créditos)

@@ -111,3 +111,4 @@ O Leandro decidiu alternar: um dia Short curto (~20–30 s, só animado + reel_f
 
 ## Série "Como Morreu Cada Profeta" (pedido do Leandro, 13/12/2026)
 Playlist PLBwWE5uzTjb0 criada. Plano com 3 longos e 13 Shorts em `series/como-morreu-cada-profeta.md`; análise em `analise/analise_morte_profetas_2026-12-13.csv`. Produzir na ordem do arquivo a partir das próximas execuções (Dreamina sem créditos: o Leandro vai entrar com outra conta). Regra nova do Leandro: antes de toda série ou tema novo, analisar canais parecidos e os vídeos de maior audiência e usar como inspiração (sem copiar).
+"Vídeo relacionado" ligado em 13/12 (sessão com o Leandro): fADz8m8Lc6s → C6Bei8noNCg; etEFPC8-EsE e ZAjflHUO8yw → lxL7QUDhQuQ; QfrD5tkPzuU → 0FX6HRMwRxg. 6a0ZTGZgzyg (12 apóstolos) ainda sem longo do tema.

@@ -41,6 +41,11 @@ Ordem de produção: pela força do gancho e pelo foco do canal (anjos/sobrenatu
 Marcar aqui ID e data de cada vídeo agendado.
 | # | Tipo | ID | Publicação (BRT) | Curto/médio | Vídeo relacionado |
 |---|---|---|---|---|---|
+| P2 | longo | 3GQYJTht-nU | 25/12 18:45 | — | — |
+| 4 Moisés | short | 1548qg2EG24 | 26/12 20:00 | médio | pendente |
+| 3 Eliseu | short | NoytHMulJ3w | 27/12 12:00 | curto | pendente |
+| 7 Elias | short | 1s0At6iWCvc | 28/12 12:00 | médio | pendente |
+|---|---|---|---|---|---|
 
 ## Clipes Dreamina gerados em 13/12/2026 (conta "Historias Bíblica" no Chrome do Leandro; sobraram 235 créditos)
 Dreamina Video 1.0, 9:16, 720p, 5 s, com som ambiente. Sessão "Biblical angel demon scene". Baixados no PC em C:\Users\leand\Downloads: `profetas_clip_01.mp4` (leão e jumento ao lado do corpo) e 9 arquivos `dreamina-2026-12-13-*-Cinematic biblical scene, vertical shot....mp4` (identificar pelo quadro). Falta baixar 1 dos 11. Prompts gerados (11):

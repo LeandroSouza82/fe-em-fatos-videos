@@ -1,5 +1,5 @@
 {
- "2026-12": 48054,
+ "2026-12": 52288,
  "log": [
   {
    "mes": "2026-12",
@@ -1788,6 +1788,72 @@
    "chars": 11,
    "item": "p04-eliseu-f07",
    "quando": "2026-12-13T11:52:58"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 348,
+   "item": "ep09-profetas-p2 cena 1",
+   "quando": "2026-12-13T12:32:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 391,
+   "item": "ep09-profetas-p2 cena 2",
+   "quando": "2026-12-13T12:33:02"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 365,
+   "item": "ep09-profetas-p2 cena 3",
+   "quando": "2026-12-13T12:33:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 425,
+   "item": "ep09-profetas-p2 cena 4",
+   "quando": "2026-12-13T12:33:10"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 396,
+   "item": "ep09-profetas-p2 cena 5",
+   "quando": "2026-12-13T12:33:15"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 365,
+   "item": "ep09-profetas-p2 cena 6",
+   "quando": "2026-12-13T12:33:20"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 398,
+   "item": "ep09-profetas-p2 cena 7",
+   "quando": "2026-12-13T12:33:25"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 399,
+   "item": "ep09-profetas-p2 cena 8",
+   "quando": "2026-12-13T12:33:30"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 370,
+   "item": "ep09-profetas-p2 cena 9",
+   "quando": "2026-12-13T12:33:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 419,
+   "item": "ep09-profetas-p2 cena 10",
+   "quando": "2026-12-13T12:33:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 358,
+   "item": "ep09-profetas-p2 cena 11",
+   "quando": "2026-12-13T12:33:44"
   }
  ]
 }

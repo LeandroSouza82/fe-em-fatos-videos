@@ -112,3 +112,12 @@ O Leandro decidiu alternar: um dia Short curto (~20–30 s, só animado + reel_f
 ## Série "Como Morreu Cada Profeta" (pedido do Leandro, 13/12/2026)
 Playlist PLBwWE5uzTjb0 criada. Plano com 3 longos e 13 Shorts em `series/como-morreu-cada-profeta.md`; análise em `analise/analise_morte_profetas_2026-12-13.csv`. Produzir na ordem do arquivo a partir das próximas execuções (Dreamina sem créditos: o Leandro vai entrar com outra conta). Regra nova do Leandro: antes de toda série ou tema novo, analisar canais parecidos e os vídeos de maior audiência e usar como inspiração (sem copiar).
 "Vídeo relacionado" ligado em 13/12 (sessão com o Leandro): fADz8m8Lc6s → C6Bei8noNCg; etEFPC8-EsE e ZAjflHUO8yw → lxL7QUDhQuQ; QfrD5tkPzuU → 0FX6HRMwRxg. 6a0ZTGZgzyg (12 apóstolos) ainda sem longo do tema.
+
+## Série profetas — agendados em 13/12/2026 (retomada das 12h32, pelo Zapier)
+| Data (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-25 18:45 | Longo (Parte 2) | Os profetas que não morreram como os outros: Moisés, Elias, Eliseu e Samuel | 3GQYJTht-nU | playlists Como Morreu Cada Profeta + Histórias do AT; capítulos; thumb "4 PROFETAS E UM FIM ESTRANHO"; visual = clipes Dreamina verticais com fundo desfocado (Canva generate-image entrou em "cooldown") |
+| 2026-12-26 20:00 | Short médio | Quem enterrou Moisés? (Judas 9) | 1548qg2EG24 | link do longo |
+| 2026-12-27 12:00 | Short curto | Morto revive nos ossos de Eliseu | NoytHMulJ3w | link do longo |
+| 2026-12-28 12:00 | Short médio | Elias, o profeta que não morreu | 1s0At6iWCvc | link do longo |
+Pendente (depois de 25/12 18h45): "Vídeo relacionado" dos 3 Shorts → 3GQYJTht-nU; comentário com pergunta no longo e chamadas nos Shorts; tela final e card no longo; thumbnail B. Ainda prontos e NÃO enviados: p02-isaias (Parte 1) e p03-leao (Parte 3), em series/profetas-shorts/. Faltam os longos das Partes 1 e 3 e o clipe do servo com a bandeja (João Batista).

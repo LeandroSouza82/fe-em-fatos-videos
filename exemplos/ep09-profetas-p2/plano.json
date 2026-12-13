@@ -1,0 +1,11 @@
+{"1":["clip2","clip3","clip5"],
+ "2":["clip1","ia1",{"text":"Seus olhos não se escureceram, nem perdeu o vigor","sub":"Deuteronômio 34:7","bg":"ia1"}],
+ "3":["ia2",{"text":"Ninguém sabe, até hoje, o lugar da sua sepultura","sub":"Deuteronômio 34:6","bg":"ia2"},"ia1"],
+ "4":["clip2","ia3",{"text":"\"O Senhor te repreenda\"","sub":"Judas 9","bg":"ia9"}],
+ "5":["clip3","ia4",{"text":"Elias subiu ao céu num redemoinho","sub":"2 Reis 2:11","bg":"ia4"}],
+ "6":["ia5",{"text":"Eis que eu vos enviarei o profeta Elias","sub":"Malaquias 4:5","bg":"ia5"},"ia4"],
+ "7":["ia6",{"text":"Eliseu adoeceu da doença de que morreu","sub":"2 Reis 13:14","bg":"ia6"},"clip4"],
+ "8":["clip4","clip5",{"text":"Tocou os ossos de Eliseu, reviveu e se levantou","sub":"2 Reis 13:21","bg":"ia7"}],
+ "9":["ia2",{"text":"Todo o Israel se reuniu e o pranteou","sub":"1 Samuel 25:1","bg":"ia1"},"ia1"],
+ "10":["ia8",{"text":"\"Por que me inquietaste, fazendo-me subir?\"","sub":"1 Samuel 28:15","bg":"ia8"},{"text":"Não se ache entre ti quem consulte os mortos","sub":"Deuteronômio 18:10-11","bg":"ia7"}],
+ "11":["clip1","clip3","clip5"]}

@@ -104,3 +104,6 @@ Aprendizados Dreamina (dreamina.capcut.com, conta do Leandro, plano grátis): Dr
 | 2026-12-25 12:00 | Short animado (Dreamina, 4 clipes) | O presente dos magos que apontava para a cruz (mirra, Mt 2:11 / Jo 19:39) | vrlxGOvgePQ | link do longo to9o72o4t9g; "Vídeo relacionado" só depois de 23/12 18h45 |
 | 2026-12-26 12:00 | Short animado (Dreamina, 3 clipes; ressurreição) | O que os anjos viram em Sodoma naquela noite? (Gn 19:1-11) | ajwFCGrVPYA | link e "Vídeo relacionado" para XO2vXff4NC4 (já ligado) |
 Créditos do Dreamina: 15 restantes (não dá para nenhum clipe). Shorts de ressurreição ainda faltam: Filho Pródigo, Enoque, Arrebatamento, Dor, Armagedom.
+
+## Decisão (2026-12-13): alternar Shorts curtos e médios
+O Leandro decidiu alternar: um dia Short curto (~20–30 s, só animado + reel_finish), no outro médio (40–60 s, 2 clipes animados no começo + imagens). Os já agendados até 26/12 são todos curtos (MWCLkg3QxvM, vn09lbvO3hk, gwkHPF2mkIE, vrlxGOvgePQ, ajwFCGrVPYA): o próximo Short novo é médio. Comparar a partir de 27/12. Exemplo de médio pronto (não enviado): shorts/s13-magos (46 s).

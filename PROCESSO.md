@@ -38,8 +38,12 @@ pip install --break-system-packages pillow numpy   # se faltar
    - Lista de personagens: `thumbnail_grid.make(cells, out, ["COMO","MORRERAM?"])` faz a grade com nomes.
 7. Confira os quadros antes de subir, com `ffmpeg select` + `tile`.
 
-## Short (vertical) — PADRÃO ATUAL, decisão do Leandro em 13/12/2026: 40 a 60 s, 2 clipes animados no começo
-- **Duração:** 40 a 60 segundos (os de 15 a 30 s ficaram curtos demais para responder à pergunta).
+## Short (vertical) — PADRÃO ATUAL, decisão do Leandro em 13/12/2026: ALTERNAR curto e médio
+- **Alternância (teste):** um dia o Short **curto** (~20 a 30 s: clipe(s) animado(s) + `reel_finish.py`, seção "Short animado curto" abaixo), no outro o Short **médio** (40 a 60 s, formato abaixo). Siga a ordem da grade: se o último Short agendado foi curto, o próximo é médio, e vice-versa. No `historico.md`, marque cada Short como "curto" ou "médio".
+- **Revisão:** a cada execução, compare na seção "Desempenho" curtos x médios (views, % assistido, inscritos ganhos, cliques para o longo). Depois de ~2 semanas (a partir de 27/12/2026) proponha ao Leandro ficar com o melhor ou manter a mistura. O YouTube não tem duração mínima para Shorts (máximo 3 min; acima de 1 min, qualquer reivindicação de Content ID bloqueia o Short).
+
+### Short médio
+- **Duração:** 40 a 60 segundos.
 - **Visual:** **2 clipes animados no começo** (Canva create-video h3max ou Dreamina, 9:16, ~5 a 15 s cada, com ação de verdade), seguidos de 5 a 7 imagens com movimento (zoom/deslize) do episódio. Os clipes vêm sempre primeiro: são o gancho.
 - **Texto:** 110 a 140 palavras, gancho na 1ª frase, "Inscreva-se no Fé em Fatos." no meio, terminando com chamada para o vídeo completo.
 - **Montagem:** `shorts/sNN-tema/spec.json` com `headline`, `text` e `shots`; os clipes entram como `{"img": "shorts/sNN-tema/clipA.mp4", "w": 2}` (o `w` dá mais tempo de tela) e as imagens como antes. `python3 short_assemble.py <pasta absoluta>` faz narração Fenrir frase a frase, legendas, trilha, inscreva-se animado e desacelera/faz ida e volta nos clipes se precisar. Exemplo: `exemplos/s13-magos`.

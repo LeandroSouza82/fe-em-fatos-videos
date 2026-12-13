@@ -56,3 +56,4 @@ Dreamina Video 1.0, 9:16, 720p, 5 s, com som ambiente. Sessão "Biblical angel d
 10. Banquete de Herodes, dança (Mc 6)
 11. Servo com bandeja coberta no corredor (sem gore)
 Próximo passo: identificar cada clipe, montar os Shorts (curto/médio) com short_assemble.py e produzir os 3 longos da série antes de agendar os Shorts.
+Identificação (conferida pelos quadros): usar a lista abaixo pelo código de 4 dígitos do nome do arquivo, em ordem alfabética dos 9 arquivos dreamina-2026-12-13-*: 1233 túmulo (Eliseu, prompt 7) · 1356 banquete (prompt 10) · 3529 morto revive (8) · 5315 Elias carro de fogo (9) · 6579 leão salta (5) · 8392 anjo x figura sombria (1) · 8406 Isaías no tronco (3) · 8946 soldados serrando (4) · 9212 Moisés no Nebo (2). profetas_clip_01 = leão e jumento (6). Falta baixar: servo com bandeja (11). Os baixados pelo botão do site têm marca "Dreamina AI" pequena no canto inferior direito: cortar/cobrir na montagem.

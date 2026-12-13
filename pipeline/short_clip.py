@@ -16,7 +16,24 @@ def _window(src, tmp, focus):
     x = int(max(0, min(w - cw, focus * w - cw / 2)))
     im.crop((x, 0, x + cw, h)).resize((SW * 2, SH * 2), Image.LANCZOS).save(tmp, quality=95)
 
+def video(src, dur, out):
+    """Clipe animado (Dreamina/Canva) em 1080x1920: desacelera até 1,5x e faz ida e volta se ainda faltar tempo."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
+                       capture_output=True, text=True); d = float(r.stdout)
+    slow = min(1.5, max(1.0, dur / d))
+    vf = (f"scale={SW}:{SH}:force_original_aspect_ratio=increase,crop={SW}:{SH},fps={FPS},setpts={slow:.4f}*PTS,"
+          f"eq=contrast=1.06:saturation=1.08,vignette=PI/5")
+    if d * slow < dur:
+        args = ["-filter_complex", f"[0:v]{vf},split[a][b];[b]reverse[r];[a][r]concat=n=2:v=1:a=0,loop=loop=-1:size=32767"]
+    else:
+        args = ["-vf", vf]
+    part = str(out) + ".part.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-an", *args, "-t", f"{dur:.3f}", *ENC, part], check=True)
+    os.replace(part, out)
+
 def clip(src, dur, out, motion="zoom", focus=0.5):
+    if str(src).endswith(".mp4"):
+        return video(src, dur, out)
     n = max(int(dur * FPS), 2); tmp = str(out) + ".src.jpg"; part = str(out) + ".part.mp4"
     look = "eq=contrast=1.06:saturation=1.08,vignette=PI/5"
     if motion in ("pan_r", "pan_l"):

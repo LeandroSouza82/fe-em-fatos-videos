@@ -38,7 +38,14 @@ pip install --break-system-packages pillow numpy   # se faltar
    - Lista de personagens: `thumbnail_grid.make(cells, out, ["COMO","MORRERAM?"])` faz a grade com nomes.
 7. Confira os quadros antes de subir, com `ffmpeg select` + `tile`.
 
-## Short (vertical) — decisão do Leandro em 11/12/2026: animado no Canva
+## Short (vertical) — PADRÃO ATUAL, decisão do Leandro em 13/12/2026: 40 a 60 s, 2 clipes animados no começo
+- **Duração:** 40 a 60 segundos (os de 15 a 30 s ficaram curtos demais para responder à pergunta).
+- **Visual:** **2 clipes animados no começo** (Canva create-video h3max ou Dreamina, 9:16, ~5 a 15 s cada, com ação de verdade), seguidos de 5 a 7 imagens com movimento (zoom/deslize) do episódio. Os clipes vêm sempre primeiro: são o gancho.
+- **Texto:** 110 a 140 palavras, gancho na 1ª frase, "Inscreva-se no Fé em Fatos." no meio, terminando com chamada para o vídeo completo.
+- **Montagem:** `shorts/sNN-tema/spec.json` com `headline`, `text` e `shots`; os clipes entram como `{"img": "shorts/sNN-tema/clipA.mp4", "w": 2}` (o `w` dá mais tempo de tela) e as imagens como antes. `python3 short_assemble.py <pasta absoluta>` faz narração Fenrir frase a frase, legendas, trilha, inscreva-se animado e desacelera/faz ida e volta nos clipes se precisar. Exemplo: `exemplos/s13-magos`.
+- O formato abaixo (só clipe animado + `reel_finish.py`, ~20 s) fica como reserva.
+
+## Short animado curto (reserva) — decisão de 11/12/2026: animado no Canva
 - **Shorts e Reels são sempre vídeo animado do Canva** (como na seção Reel abaixo): 1 clipe de 15 s (Short de cerca de 20 s com o encerramento do `reel_finish.py`) ou 2 clipes emendados quando a história pedir (até cerca de 35 s). As imagens com zoom e deslize (Ken Burns) ficam **só nos vídeos longos**.
 - O Short divulga um vídeo longo: o gancho é uma pergunta do episódio, e o final manda para o vídeo completo. O Reel é uma curiosidade solta, cuja resposta está num longo já publicado.
 - Para 2 clipes, gere os dois com a mesma referência de personagem ou cena (`canva_asset`), emende com `ffmpeg concat` e rode o `reel_finish.py` no resultado.

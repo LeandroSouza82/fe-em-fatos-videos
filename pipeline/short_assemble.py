@@ -17,9 +17,10 @@ def main(sd):
     timing, speech = short_narration.build(spec, work, sd.name)
     total = round(lead + speech + tail, 2)
     # 1) imagens: duração igual para cada entrada, cortes secos
-    shots = short_loop.shots(spec) if loop else spec["shots"]; each = total / len(shots); lst = []
+    shots = short_loop.shots(spec) if loop else spec["shots"]; lst = []
+    wsum = sum(s.get("w", 1) for s in shots)        # "w": peso do plano (clipes animados costumam ter 2)
     for i, s in enumerate(shots):
-        out = work / f"s{i:02d}.mp4"
+        out = work / f"s{i:02d}.mp4"; each = total * s.get("w", 1) / wsum
         if not out.exists():
             short_clip.clip(sd.parent.parent / s["img"], each, out, s.get("motion", "zoom"), s.get("focus", 0.5))
         lst.append(f"file '{out}'\n")

@@ -1,0 +1,44 @@
+{
+ "headline": "OS REIS MAGOS\\NNÃO ERAM TRÊS?",
+ "text": "A Bíblia nunca diz que os magos eram três. Nem que eram reis. Mateus conta apenas que vieram magos do Oriente, guiados por uma estrela. Eram sábios, estudiosos dos céus, provavelmente da Pérsia ou da Babilônia. O número três veio dos presentes: ouro, incenso e mirra. Um mago para cada presente. Inscreva-se no Fé em Fatos. E tem mais: eles não encontraram Jesus na manjedoura. Mateus diz que entraram numa casa e viram o menino com Maria. Por isso, muitos estudiosos acham que a visita foi meses depois do nascimento. E os nomes Gaspar, Melchior e Baltasar? Só aparecem uns seiscentos anos depois. A história completa está no canal.",
+ "shots": [
+  {
+   "img": "shorts/s13-magos/clipA.mp4",
+   "w": 2
+  },
+  {
+   "img": "shorts/s13-magos/clipB.mp4",
+   "w": 2
+  },
+  {
+   "img": "ep08-reis-magos/img/ia1.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep08-reis-magos/img/ia2.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep08-reis-magos/img/ia3.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep08-reis-magos/img/ia7.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep08-reis-magos/img/ia4.jpg",
+   "motion": "pan_l",
+   "focus": 0.5
+  },
+  {
+   "img": "ep08-reis-magos/img/ia6.jpg",
+   "motion": "zoom",
+   "focus": 0.75
+  }
+ ]
+}

@@ -31,8 +31,9 @@ Temas já usados: não repetir. Ideias que ainda faltam: Enoque (andou com Deus 
 | 2026-12-10 | eVYMN7ziY2k | A Terra em Caos! O Arrebatamento Aconteceu! | E se o arrebatamento acontecesse hoje? O que a Bíblia diz | idem (Studio) |
 | 2026-12-10 | DxLjpXXEKKY | O Que Está Por Trás da Sua Dor? Descubra Agora! | Depressão: o que a Bíblia diz sobre a sua dor | título, descrição (com CVV 188), thumbnail (Studio). Sem comentário |
 | 2026-12-10 | ZrKpK5FiS14 | Mistérios do Armagedom: O Que Está Por Vir? | Como será a batalha do Armagedom? O que a Bíblia diz | idem (Studio), título inspirado nos mais vistos do nicho |
-| 2026-12-10 | iImWCOgl8WU | Você lembra da Guerra no Céu? Azazel teve um papel crucial nesse conflito". | Azazel: o anjo caído que ensinou segredos proibidos | idem (Studio) |
-Shorts de ressurreição ainda não feitos para os 7 acima: a tarefa de domingo/quarta faz 1 por execução.
+| 2026-12-10 | iImWCOgl8WU | Você lembra da Guerra no Céu? Azazel teve um papel crucial nesse conflito". | Azazel: o anjo caído que ensinou segredos proibidos | idem (Studio). Short animado vn09lbvO3hk agendado 2026-12-21 12h (feito em 2026-12-13) |
+| 2026-12-13 | lxL7QUDhQuQ | Por que a mulher de Ló virou estátua de sal? O detalhe que quase ninguém percebe | Mulher de Ló: por que Jesus mandou lembrar dela? | título, descrição, tags, thumbnail nova "NÃO OLHE PARA TRÁS" (API), comentário com pergunta (já estava na playlist Histórias do AT). Short animado MWCLkg3QxvM agendado 2026-12-16 12h |
+Shorts de ressurreição ainda não feitos para: Filho Pródigo, Enoque, Sodoma, Arrebatamento, Dor, Armagedom (Azazel feito em 13/12). A tarefa de domingo/quarta faz 1 por execução. Fila de ressurreição de vídeos: acabou a lista fixa; próximas pelo pior desempenho (ex.: OTgdh3CbZ_M Davi e Golias, CYoC2ENUjOw Enoque/anjos, rejD4I7fkLQ 7 Trombetas, plFrl4s5-Ik 4 Cavaleiros, KccYQtGkagc Lúcifer).
 
 ## Playlists temáticas (criadas em 2026-12-09)
 - Anjos e Mistérios do Céu: PLEMBL1abC2xw
@@ -45,6 +46,8 @@ Shorts de ressurreição ainda não feitos para os 7 acima: a tarefa de domingo/
 ## Desempenho
 - 2026-12-09 (base): melhores do canal = Short mulher de Ló (701 views), Lúcifer caiu (476), 4 Cavaleiros (247), 7 Trombetas (119), Enoque/anjos (113). Temas de anjos, Apocalipse e Shorts curtos com gancho funcionam melhor.
 - 2026-12-10 análise do nicho (dados em analise/analise_2026-12-10.csv, 34 vídeos pt-BR): canal pequeno cresce com vertical de 1–3 min sobre UMA pergunta concreta. Razão views/inscritos: "Por onde Moisés passou" x309, "Quanto tempo Noé ficou na arca" x246, "Como cada apóstolo morreu" x105. Mediana views/dia: 1–3 min ~18 mil; maratona 30+ min ~7,8 mil; 10–30 min ~1 mil. Saturado: "o que ninguém te contou". Próximas perguntas: Por onde Moisés passou (rota do Êxodo), Quantos anos viveu Matusalém e por quê, Qual a altura de Golias, Quantos dias Jonas ficou no peixe, Onde está a Arca da Aliança, Com quem Caim casou.
+
+- 2026-12-13 (revisão, Analytics 01–13/12, dados com 2–3 dias de atraso): canal com 72 inscritos, +20 em 28 dias; 3,3 mil views/28 dias; 99,5% espectadores novos; 82% Brasil; 73% celular, 23% TV. Inscritos por vídeo: Short Ló 😱 etEFPC8-EsE +4 (1,2 mil views, 106% assistido), Short Ló ZAjflHUO8yw +3 (449 views, 56%), Reel anjos presos fADz8m8Lc6s +2 (76%). Longos: Ló lxL7QUDhQuQ 62 views, 43% assistido, 0 inscritos; 4 anjos C6Bei8noNCg 7 views (46%); Nefilins tc1umvKlh-k 4 views no 1º dia (CTR 7%). Contagem em tempo real: 4 anjos Short 1,1 mil, apóstolos Short 773, Gadareno Short 460. Conclusão: os Shorts com pergunta concreta (anjos, Ló, apóstolos) trazem quase todo o público; os longos quase não recebem tráfego. Mudança: ligar "Vídeo relacionado" e comentário com link em todo Short assim que o longo estiver público (feito hoje em 4 anjos e Nefilins), mais Shorts de anjos/mistérios. Aba "canais que seu público assiste": ainda "Not enough data" (rever em ~15 dias, por volta de 28/12).
 
 ## Análise profunda do nicho (2026-12-11)
 Dados: `analise/analise_2026-12-11_medios.csv` (vídeos médios pt-BR desde 06/2026; views/dia, views ÷ inscritos, engajamento).
@@ -71,3 +74,18 @@ Aprendizados: thumbnail_grid.py faz a grade de personagens; teste A/B de thumbna
 
 ## Decisão (2026-12-11)
 Apresentador testado (IA falando, voz do canal dublada e cena sem fala com narração) e **descartado pelo Leandro**: os vídeos seguem sem apresentador, só imagens com movimento e narração Fenrir. Não usar host_intro.py.
+
+## Execução de 2026-12-13 (domingo)
+Calendário já coberto até 23/12; só faltava o Short de 12h de 16/12. Feito: ressurreição da Mulher de Ló, 2 Shorts animados (Canva h3max), revisão de desempenho.
+| Data de publicação (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-16 12:00 | Short animado (ressurreição) | Por que Jesus mandou lembrar da mulher de Ló? | MWCLkg3QxvM | link do longo lxL7QUDhQuQ na descrição; Vídeo relacionado ligado no Studio |
+| 2026-12-21 12:00 | Short animado (ressurreição) | O anjo caído preso sob as pedras (Azazel, 1 Enoque 8 e 10) | vn09lbvO3hk | link do longo iImWCOgl8WU; Vídeo relacionado ligado no Studio |
+Também: "Vídeo relacionado" ligado em BqviWUNGTq4 → C6Bei8noNCg e Uw1nQubeT_4 → tc1umvKlh-k; comentários com pergunta em tc1umvKlh-k e C6Bei8noNCg e chamada em BqviWUNGTq4.
+Aprendizados: o "Vídeo relacionado" aceita Short privado/agendado desde que o longo já seja público (não precisa esperar o Short sair). No clipe da Ló, o fim do h3max virou uma estátua de sal com forma de corpo sem roupa: cortei o clipe em 13,2 s, antes disso; em transformações em pedra/sal, pedir "a estátua mantém o manto e o véu". A data no seletor do Studio pode pular para a semana errada se clicar enquanto o menu de fuso está aberto: escolher o fuso primeiro e conferir o valor do input.
+
+## Pendentes
+- Comentário com chamada nos Shorts MWCLkg3QxvM (após 16/12 12h) e vn09lbvO3hk (após 21/12 12h); fixar comentários no Studio.
+- Ainda do pacote anterior: "Vídeo relacionado" dos Shorts 3YhR4izYNiU (Golias, após 14/12 18h45), HQogTS-BN2s (Babel, após 16/12), APR9BnD81YY e GbkS15C6LZ0 (Arca, após 18/12), kql83ttGnRM e idQocJx_G-c (Vilões, após 21/12); conferir teste A/B dos longos quando públicos.
+- Buracos na grade para a próxima execução: sem longo em 23/12 (quarta); sem Short de 12h em 24/12 em diante.
+- Pendentes de upload: nenhum.

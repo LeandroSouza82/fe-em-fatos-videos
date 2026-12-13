@@ -1,0 +1,35 @@
+{
+ "headline": "QUEM ENTERROU\\NMOISÉS?",
+ "loop": true,
+ "text": "Ninguém sabe onde está o túmulo de Moisés. A Bíblia diz que ele subiu sozinho o monte Nebo, aos cento e vinte anos, com a vista perfeita e as forças inteiras. Lá de cima, Deus mostrou a terra prometida que ele não ia pisar. E ali Moisés morreu. Quem o sepultou foi o próprio Deus, num vale de Moabe, e até hoje ninguém conhece o lugar. Inscreva-se no Fé em Fatos. Mas a história não termina aí. Séculos depois, a carta de Judas revela algo assustador: o arcanjo Miguel disputou com o diabo o corpo de Moisés. Miguel não o acusou. Só disse: o Senhor te repreenda. Por que o diabo queria esse corpo? Ninguém sabe ao certo. E é por isso que",
+ "shots": [
+  {
+   "img": "shorts/p01-moises/clipA.mp4",
+   "w": 2
+  },
+  {
+   "img": "shorts/p01-moises/clipB.mp4",
+   "w": 2
+  },
+  {
+   "img": "shorts/p01-moises/f_clipB_0.8.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/p01-moises/f_clipB_4.5.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/p01-moises/f_clipA_1.5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/p01-moises/f_clipA_4.2.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

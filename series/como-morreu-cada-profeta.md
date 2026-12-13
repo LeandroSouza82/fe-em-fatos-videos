@@ -57,3 +57,15 @@ Dreamina Video 1.0, 9:16, 720p, 5 s, com som ambiente. Sessão "Biblical angel d
 11. Servo com bandeja coberta no corredor (sem gore)
 Próximo passo: identificar cada clipe, montar os Shorts (curto/médio) com short_assemble.py e produzir os 3 longos da série antes de agendar os Shorts.
 Identificação (conferida pelos quadros): usar a lista abaixo pelo código de 4 dígitos do nome do arquivo, em ordem alfabética dos 9 arquivos dreamina-2026-12-13-*: 1233 túmulo (Eliseu, prompt 7) · 1356 banquete (prompt 10) · 3529 morto revive (8) · 5315 Elias carro de fogo (9) · 6579 leão salta (5) · 8392 anjo x figura sombria (1) · 8406 Isaías no tronco (3) · 8946 soldados serrando (4) · 9212 Moisés no Nebo (2). profetas_clip_01 = leão e jumento (6). Falta baixar: servo com bandeja (11). Os baixados pelo botão do site têm marca "Dreamina AI" pequena no canto inferior direito: cortar/cobrir na montagem.
+
+## Shorts montados em 13/12/2026 (prontos, ainda NÃO enviados)
+Arquivos em `series/profetas-shorts/<pasta>/<pasta>.mp4` (+ spec.json). Clipes cortados 6% nas bordas para tirar a marca do Dreamina. Em loop.
+| Pasta | Profeta | Tipo | Duração | Parte (longo) |
+|---|---|---|---|---|
+| p01-moises | Moisés (Miguel x diabo, Judas 9) | médio | 46 s | 2 |
+| p02-isaias | Isaías serrado (tradição) | curto | 24 s | 1 |
+| p03-leao | Homem de Deus e o leão (1 Rs 13) | médio | 38 s | 3 |
+| p04-eliseu | Morto revive nos ossos de Eliseu | curto | 27 s | 2 |
+| p05-elias | Elias não morreu | médio | 42 s | 2 |
+Aprendizado: com `loop: true`, o último plano é trocado pelo inverso do primeiro; em Short só de 2 clipes, acrescente um 3º plano repetindo o clipA, senão o clipB (o desfecho) some.
+Próximo: produzir os 3 longos (partes 1, 2 e 3), publicar antes dos Shorts e só então agendar estes Shorts (12h/20h), com link do longo na descrição e "Vídeo relacionado".

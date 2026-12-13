@@ -1,0 +1,35 @@
+{
+ "headline": "O LEÃO MATOU\\NMAS NÃO COMEU",
+ "loop": true,
+ "text": "O leão matou o profeta e ficou parado do lado do corpo. Isso está em Primeiro Reis, capítulo treze. Deus mandou um profeta de Judá voltar para casa sem comer nem beber nada no caminho. Mas um profeta velho mentiu para ele: disse que um anjo tinha liberado a refeição. Ele acreditou, comeu e desobedeceu. Inscreva-se no Fé em Fatos. Na volta, um leão saiu na estrada e o matou. Só que o leão não comeu o corpo, nem atacou o jumento. Os dois ficaram ali, parados, lado a lado. Era um sinal de que aquilo vinha de Deus. E quem passava pela estrada viu a cena:",
+ "shots": [
+  {
+   "img": "shorts/p03-leao/clipA.mp4",
+   "w": 2
+  },
+  {
+   "img": "shorts/p03-leao/clipB.mp4",
+   "w": 2
+  },
+  {
+   "img": "shorts/p03-leao/f_clipA_1.0.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/p03-leao/f_clipB_0.5.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/p03-leao/f_clipA_4.6.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/p03-leao/f_clipB_3.0.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

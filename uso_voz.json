@@ -1,5 +1,5 @@
 {
- "2026-12": 39115,
+ "2026-12": 43808,
  "log": [
   {
    "mes": "2026-12",
@@ -1242,6 +1242,78 @@
    "chars": 55,
    "item": "s12-hama-forca-f08",
    "quando": "2026-12-11T20:22:01"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 441,
+   "item": "ep08-reis-magos cena 1",
+   "quando": "2026-12-13T07:36:51"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 380,
+   "item": "ep08-reis-magos cena 2",
+   "quando": "2026-12-13T07:36:56"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 460,
+   "item": "ep08-reis-magos cena 3",
+   "quando": "2026-12-13T07:37:01"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 441,
+   "item": "ep08-reis-magos cena 4",
+   "quando": "2026-12-13T07:37:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 410,
+   "item": "ep08-reis-magos cena 5",
+   "quando": "2026-12-13T07:37:12"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 411,
+   "item": "ep08-reis-magos cena 6",
+   "quando": "2026-12-13T07:37:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 363,
+   "item": "ep08-reis-magos cena 7",
+   "quando": "2026-12-13T07:37:21"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 324,
+   "item": "ep08-reis-magos cena 8",
+   "quando": "2026-12-13T07:37:25"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 420,
+   "item": "ep08-reis-magos cena 9",
+   "quando": "2026-12-13T07:37:29"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 433,
+   "item": "ep08-reis-magos cena 10",
+   "quando": "2026-12-13T07:37:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 402,
+   "item": "ep08-reis-magos cena 11",
+   "quando": "2026-12-13T07:37:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 208,
+   "item": "r05 magos short",
+   "quando": "2026-12-13T07:47:57"
   }
  ]
 }

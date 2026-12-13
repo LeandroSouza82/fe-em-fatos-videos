@@ -33,6 +33,8 @@ def main(ep):
                     p = work / f"card{i:02d}_{len(imgs)}.jpg"
                     textcard.make(p, item["text"], item.get("sub", ""), ep / "img" / f"{item['bg']}.jpg" if item.get("bg") else None)
                     imgs.append(str(p))
+                elif item.startswith("clip"):            # clipe animado
+                    imgs.append(str(ep / "clips" / f"{item}.mp4"))
                 else:
                     imgs.append(str(ep / "img" / f"{item}.jpg"))
             scene_builder.build(imgs, dur, out, seed=i)

@@ -89,3 +89,11 @@ Aprendizados: o "Vídeo relacionado" aceita Short privado/agendado desde que o l
 - Ainda do pacote anterior: "Vídeo relacionado" dos Shorts 3YhR4izYNiU (Golias, após 14/12 18h45), HQogTS-BN2s (Babel, após 16/12), APR9BnD81YY e GbkS15C6LZ0 (Arca, após 18/12), kql83ttGnRM e idQocJx_G-c (Vilões, após 21/12); conferir teste A/B dos longos quando públicos.
 - Buracos na grade para a próxima execução: sem longo em 23/12 (quarta); sem Short de 12h em 24/12 em diante.
 - Pendentes de upload: nenhum.
+
+## Pacote Reis Magos (2026-12-13, pedido do Leandro: feito com o Dreamina)
+| Data de publicação (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-23 18:45 | Longo | Os reis magos não eram três? O que a Bíblia diz de verdade | to9o72o4t9g | 5 clipes animados Dreamina + 8 imagens Canva; playlist Milagres e Ensinos de Jesus; teste A/B (A "NÃO ERAM 3 REIS?", B "NÃO FOI NA MANJEDOURA"); tela final playlist + inscrever + vídeo "melhor para o espectador"; card playlist 2:35 |
+| 2026-12-24 12:00 | Short animado (Dreamina) | Os reis magos não eram três? A Bíblia não diz | gwkHPF2mkIE | 3 clipes Dreamina emendados + narração Fenrir + reel_finish; link do longo na descrição |
+Pendente: "Vídeo relacionado" do Short gwkHPF2mkIE → to9o72o4t9g (só depois de 23/12 18h45); comentário com pergunta no longo e chamada no Short depois de públicos.
+Aprendizados Dreamina (dreamina.capcut.com, conta do Leandro, plano grátis): Dreamina Video 1.0 custa 55 créditos por clipe de 5 s 720p (Seedance 2.0 Mini ~335; Seedream 5.5 imagem 30/imagem, 4 por vez). Gastei 440 de 840 créditos (8 clipes); sobraram 400. O sandbox não acessa o CDN do Dreamina (v16-cc.capcut.com bloqueado) e o Canva não importa a URL: o caminho é baixar pelo navegador (o Leandro precisa confirmar a janela "Salvar") para Downloads e trazer com device_stage_files. Os clipes vêm com selo "AI" pequeno no canto superior esquerdo e com áudio ambiente. kenburns.py/assemble.py agora aceitam "clipN" no plano.json (arquivo ep/clips/clipN.mp4, desacelera até 1,6x e faz ida e volta).

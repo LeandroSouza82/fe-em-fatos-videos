@@ -97,3 +97,10 @@ Aprendizados: o "Vídeo relacionado" aceita Short privado/agendado desde que o l
 | 2026-12-24 12:00 | Short animado (Dreamina) | Os reis magos não eram três? A Bíblia não diz | gwkHPF2mkIE | 3 clipes Dreamina emendados + narração Fenrir + reel_finish; link do longo na descrição |
 Pendente: "Vídeo relacionado" do Short gwkHPF2mkIE → to9o72o4t9g (só depois de 23/12 18h45); comentário com pergunta no longo e chamada no Short depois de públicos.
 Aprendizados Dreamina (dreamina.capcut.com, conta do Leandro, plano grátis): Dreamina Video 1.0 custa 55 créditos por clipe de 5 s 720p (Seedance 2.0 Mini ~335; Seedream 5.5 imagem 30/imagem, 4 por vez). Gastei 440 de 840 créditos (8 clipes); sobraram 400. O sandbox não acessa o CDN do Dreamina (v16-cc.capcut.com bloqueado) e o Canva não importa a URL: o caminho é baixar pelo navegador (o Leandro precisa confirmar a janela "Salvar") para Downloads e trazer com device_stage_files. Os clipes vêm com selo "AI" pequeno no canto superior esquerdo e com áudio ambiente. kenburns.py/assemble.py agora aceitam "clipN" no plano.json (arquivo ep/clips/clipN.mp4, desacelera até 1,6x e faz ida e volta).
+
+## Mais Shorts com os créditos restantes do Dreamina (2026-12-13)
+| Data de publicação (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-25 12:00 | Short animado (Dreamina, 4 clipes) | O presente dos magos que apontava para a cruz (mirra, Mt 2:11 / Jo 19:39) | vrlxGOvgePQ | link do longo to9o72o4t9g; "Vídeo relacionado" só depois de 23/12 18h45 |
+| 2026-12-26 12:00 | Short animado (Dreamina, 3 clipes; ressurreição) | O que os anjos viram em Sodoma naquela noite? (Gn 19:1-11) | ajwFCGrVPYA | link e "Vídeo relacionado" para XO2vXff4NC4 (já ligado) |
+Créditos do Dreamina: 15 restantes (não dá para nenhum clipe). Shorts de ressurreição ainda faltam: Filho Pródigo, Enoque, Arrebatamento, Dor, Armagedom.

@@ -41,6 +41,7 @@ Shorts de ressurreição ainda não feitos para: Filho Pródigo, Enoque, Sodoma,
 - Gigantes, Heróis e Batalhas: PLUgT9vncdsRI
 - Histórias do Antigo Testamento: PLeStHeF82DKY
 - Milagres e Ensinos de Jesus: PLMPAjvk6BUdk
+- Como Morreu Cada Profeta da Bíblia: PLBwWE5uzTjb0 (criada em 13/12/2026; série completa em `series/como-morreu-cada-profeta.md`)
 - (antigas, mantidas: "Histórias da Bíblias" PLDA9TG43DX30feaMjL27fNDLvPMlR1HPe, "Histórias de Exorcismo na Bíblia" PLDA9TG43DX31jD2bcSTkpXvWc5MTmrsaX)
 
 ## Desempenho
@@ -107,3 +108,6 @@ Créditos do Dreamina: 15 restantes (não dá para nenhum clipe). Shorts de ress
 
 ## Decisão (2026-12-13): alternar Shorts curtos e médios
 O Leandro decidiu alternar: um dia Short curto (~20–30 s, só animado + reel_finish), no outro médio (40–60 s, 2 clipes animados no começo + imagens). Os já agendados até 26/12 são todos curtos (MWCLkg3QxvM, vn09lbvO3hk, gwkHPF2mkIE, vrlxGOvgePQ, ajwFCGrVPYA): o próximo Short novo é médio. Comparar a partir de 27/12. Exemplo de médio pronto (não enviado): shorts/s13-magos (46 s).
+
+## Série "Como Morreu Cada Profeta" (pedido do Leandro, 13/12/2026)
+Playlist PLBwWE5uzTjb0 criada. Plano com 3 longos e 13 Shorts em `series/como-morreu-cada-profeta.md`; análise em `analise/analise_morte_profetas_2026-12-13.csv`. Produzir na ordem do arquivo a partir das próximas execuções (Dreamina sem créditos: o Leandro vai entrar com outra conta). Regra nova do Leandro: antes de toda série ou tema novo, analisar canais parecidos e os vídeos de maior audiência e usar como inspiração (sem copiar).

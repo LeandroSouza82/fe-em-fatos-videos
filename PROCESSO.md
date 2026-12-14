@@ -109,6 +109,23 @@ pip install --break-system-packages pillow numpy   # se faltar
 - Studio → Cards → Playlist do tema no meio do vídeo (tempo no formato m:ss:ff), teaser até 30 caracteres. Save.
 - Capítulos: recalcule pelos tempos reais (4 s de vinheta + dur + SCENE_PAD de cada cena em cenas.json).
 
+## Datas especiais (decisão do Leandro em 14/12/2026: aproveitar sempre)
+Produza o pacote do tema (longo + 2 ou 3 Shorts) para sair de 3 a 10 dias ANTES da data, quando a busca já está subindo, e um Short no próprio dia. Fatos bíblicos corretos; o que for tradição, diga que é tradição.
+| Data | Ocasião | Ideias de tema |
+|---|---|---|
+| 24–25/12 | Natal | reis magos (feito), a estrela de Belém, por que Jesus não nasceu em 25/12, os pastores, Herodes e os inocentes |
+| 31/12–1/1 | Ano Novo | promessas e recomeços na Bíblia, Lamentações 3:22-23, o ano do jubileu |
+| 6/1 | Dia de Reis (Epifania) | Short dos magos, os presentes |
+| 10/2/2027 | Quarta-feira de Cinzas / Quaresma | por que 40 dias, os 40 dias de Jesus no deserto, as 3 tentações |
+| 21/3/2027 | Domingo de Ramos | a entrada em Jerusalém, por que um jumento (Zacarias 9:9) |
+| 25–26/3/2027 | Quinta e Sexta-feira Santa | a última ceia, Judas e as 30 moedas, as 7 frases na cruz, o véu rasgado, a escuridão ao meio-dia |
+| 28/3/2027 | Páscoa | o túmulo vazio, quem viu Jesus ressuscitado, a Páscoa judaica e o cordeiro |
+| 9/5/2027 | Dia das Mães | Maria, Ana mãe de Samuel, Joquebede mãe de Moisés |
+| 16/5/2027 | Pentecostes | as línguas de fogo, Babel x Pentecostes |
+| 8/8/2027 | Dia dos Pais | Abraão e Isaque, José pai de Jesus, o filho pródigo |
+| 12/12/2027 | Dia da Bíblia (2º domingo de dezembro) | como a Bíblia foi formada, os livros que ficaram de fora |
+Consulte esta tabela em toda execução: se uma data estiver a menos de 3 semanas, o pacote dela tem prioridade na escolha de temas.
+
 ## Grade de horários (America/Sao_Paulo)
 - Longo: 18h45, cerca de 3 por semana.
 - Short: 12h, nos dias entre os longos.

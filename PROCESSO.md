@@ -19,6 +19,13 @@ pip install --break-system-packages pillow numpy   # se faltar
 - `usage_guard.py` bloqueia ao passar de 900 mil caracteres no mês. O plano grátis é 1 milhão.
 - Ao final de cada execução, faça commit e push do `uso_voz.json` atualizado no branch `pipeline`.
 
+## Análise do nicho antes de cada roteiro (regra permanente do Leandro, 14/12/2026)
+Antes de escolher o tema e escrever QUALQUER roteiro (longo ou Short), analise o que está dando views em outros canais bíblicos:
+1. Use a skill `analise-canais-biblicos` se estiver disponível. Senão, pela API: `search?q=<termos do nicho: anjos, profecias, curiosidades da bíblia, histórias bíblicas, personagens>&type=video&order=viewCount&regionCode=BR&relevanceLanguage=pt&publishedAfter=<últimos 30 a 90 dias>` e `videos?part=statistics,contentDetails` dos resultados; para canais pequenos, compare views com inscritos (`channels?part=statistics`).
+2. Anote os 5 a 10 vídeos de mais views (título, canal, views, views/dia, duração, se é Short) e QUAL HISTÓRIA ou pergunta cada um conta.
+3. Use como referência: prefira histórias e perguntas que estão dando muita view e que o Fé em Fatos ainda não fez; copie o padrão (gancho, tipo de título, duração, estilo de thumbnail), nunca o texto, o título exato ou as imagens.
+4. Registre o resumo no `historico.md`, seção "Análise do nicho", com a data, e diga no roteiro qual vídeo de referência inspirou o tema.
+
 ## Vídeo longo (4 a 5 min)
 1. Escreva `epNN-tema/roteiro.md` com cerca de 11 cenas, cada uma no formato `## Cena NN — Título`, com 550 a 750 palavras no total:
    - Gancho forte na cena 1, prometendo uma resposta no final.

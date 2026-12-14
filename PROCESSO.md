@@ -144,3 +144,11 @@ Consulte esta tabela em toda execução: se uma data estiver a menos de 3 semana
 - Não usar o servidor AWS do Leandro nem os repositórios de outros projetos dele.
 - Descrição: resumo, referências, nota de interpretação quando houver, CTA, "Imagens geradas com IA. Trilha original." e hashtags.
 - Atualize o `historico.md` com cada vídeo agendado (tema, tipo, data, id).
+
+## Instagram e Facebook (decisão do Leandro em 14/12/2026)
+- Contas: Instagram @feemfatos.br (conta profissional, Criador de conteúdo) e Página do Facebook facebook.com/feemfatos.br, ligadas entre si. TikTok fica para depois.
+- NÃO usar Zapier para isso (o Leandro quer evitar o limite). Publicar direto pelo Meta Business Suite (business.facebook.com → Criar reel, "Postar em: Fé em Fatos e feemfatos.br"), no navegador do app, agendando para o mesmo dia/horário do Short no YouTube.
+- O Facebook bloqueia buscar arquivos de fora pela página: o vídeo precisa estar numa pasta do computador do Leandro e ser escolhido na janela de envio. Sem esse acesso, anotar em "Pendentes de redes" no historico.md.
+- Objetivo: (1) os mesmos Shorts/Reels do YouTube, sempre chamando para o vídeo completo no YouTube (legenda: gancho + "Vídeo completo no YouTube: Fé em Fatos (link na bio)" + 3 a 5 hashtags do nicho); (2) posts próprios para engajamento, sempre no nicho bíblico: quiz "Verdadeiro ou falso?", "Quem foi?" (adivinhe o personagem), "Complete o versículo", carrossel de curiosidades, enquete nos stories, pergunta no fim de cada Reel.
+- Nunca convidar os amigos do Facebook pessoal para curtir a Página (público fora do nicho derruba o alcance).
+- Visual profissional: foto = a do canal; capa do Facebook = social/capa_facebook.jpg (1640x624, mesma arte da abertura).

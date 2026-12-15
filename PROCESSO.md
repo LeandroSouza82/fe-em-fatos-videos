@@ -162,3 +162,11 @@ Consulte esta tabela em toda execução: se uma data estiver a menos de 3 semana
   3. Legenda no campo Texto (gancho + versículo + "▶ Vídeo completo no YouTube: Fé em Fatos (link na bio)" + pergunta + "🎨 Imagens criadas com IA." + 5 hashtags). Avançar → esperar a checagem de direitos autorais → Avançar → Programar → data e hora separadas para Facebook e Instagram (clicar na hora e digitar 12, nos minutos e digitar 00) → Programar. Aparece "Reel programado ... no Facebook e ... no Instagram".
   4. Conferir no Planner (business.facebook.com/latest/content_calendar).
 - Reels agendados em 14/12/2026 (FB + IG, 12h): 16/12 Mulher de Ló; 21/12 Azazel; 24/12 Reis magos (curto); 25/12 Mirra; 26/12 Sodoma; 27/12 Reis magos (médio, 46 s, não está no YouTube).
+
+## ETAPA OBRIGATÓRIA EM TODA EXECUÇÃO: Instagram e Facebook (decisão do Leandro em 14/12/2026)
+Fazer depois do upload no YouTube, pelo Meta Business Suite no Chrome (método descrito acima), sempre postando em "Fé em Fatos e feemfatos.br" ao mesmo tempo. Cobrir a mesma janela de datas do YouTube.
+- **Reels: 1 por dia às 12h**, o mesmo Short das 12h do YouTube, no mesmo dia e horário. Se houver Short das 20h no YouTube, ele vira o 2º Reel do dia, às 20h. Nunca mais de 2 Reels por dia.
+- **Stories: 2 a 4 por dia**, agendados no Business Suite ("Criar story"). Mistura de: repost do Reel do dia; enquete "Verdadeiro ou falso?" sobre um fato bíblico; "Quem foi?" (dica de personagem, resposta no story seguinte); versículo do dia com o tema do vídeo da semana. Imagens 1080x1920 com o visual do canal (fundo escuro, dourado/branco, fonte do título).
+- **Carrossel ou post de imagem: 2 a 3 por semana** (ex.: terça, quinta, sábado às 19h), sempre no nicho: "5 curiosidades sobre…", "Complete o versículo", "Mito ou verdade?", resumo em 5 a 7 lâminas de um vídeo longo da semana, terminando com pergunta e "Vídeo completo no YouTube (link na bio)". Lâminas 1080x1350.
+- Toda legenda: gancho + referência bíblica + chamada para o YouTube (link na bio) + pergunta + "🎨 Imagens criadas com IA." quando houver imagem de IA + 3 a 5 hashtags do nicho. Indicar quando algo é tradição, e não Bíblia.
+- Conferir no Planner (business.facebook.com/latest/content_calendar) e registrar no historico.md, seção "Redes". Se o Chrome não estiver disponível, anotar em "Pendentes de redes" e avisar o Leandro.

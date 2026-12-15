@@ -135,3 +135,7 @@ Depois de subir tudo: limpar o main (reset para 1d0fde0 + push -f) e ligar "Víd
 ATUALIZAÇÃO 13/12 21h: pendentes resolvidos — Parte 3 0N4TA-Xomto (30/12 18:45, thumb ok, playlists PLBwWE5uzTjb0 + PLeStHeF82DKY), Short Isaías 3enPUb5KOj4 (29/12 12:00), Short leão 4q9-cDbAL_A (31/12 12:00). Main limpo.
 NOVO CAMINHO DE UPLOAD (quando o Zapier der "throttled"): no YouTube Studio do navegador do app, abrir .../videos/upload?d=ud e rodar JS: fetch do arquivo hospedado em raw.githubusercontent.com (CORS liberado) → File → DataTransfer → input[type=file].files → evento change. Esperar "Upload complete", pegar o ID no link youtu.be/shorts, fechar o diálogo (fica rascunho) e preencher título/descrição/publishAt/selfDeclaredMadeForKids pela API (videos.update com PUT via Zapier, que não conta como upload). Thumbnail via youtube_update_video_thumbnail.
 Pendente: "Vídeo relacionado" de todos os Shorts da série depois que cada longo ficar público (25/12, 28/12, 30/12).
+
+## Redes (Instagram @feemfatos.br + Página Facebook Fé em Fatos)
+- 14/12/2026: Reel de apresentação "Bem-vindo ao Fé em Fatos" (23 s, clipes animados de Azazel, Mulher de Ló, Magos, Sodoma, Mirra) publicado na hora no Instagram e no Facebook (exemplos/s14-apresentacao).
+- Agendados (FB + IG, 12h): 16/12 Mulher de Ló; 21/12 Azazel; 24/12 Reis magos; 25/12 Mirra; 26/12 Sodoma; 27/12 Reis magos médio.

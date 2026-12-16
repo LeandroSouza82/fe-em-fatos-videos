@@ -186,3 +186,8 @@ Dados: `analise/analise_trombetas_2026-12-16.csv`.
 - Tela final, card e thumbnail B nos longos 3GQYJTht-nU, I90n8MygvtQ, 0N4TA-Xomto; thumbnail B no _9eWfIAUb2U.
 - Pendentes de upload: nenhum.
 - Pendentes de redes: Reels das 12h de 17, 18, 19, 20, 22 e 23/12 (os arquivos não estão na nuvem nem na pasta Videos/FeEmFatos do PC); stories e carrosséis não foram feitos. Agendado: Reel Quinta trombeta, FB + IG, 20/12 20h.
+
+## Ajuste de 16/12/2026 (manhã, pedido do Leandro)
+- Conferido pela API: 18/12 12h já tinha d5u_FP3UF_Y (Jerusalém, 2 Rs 19) e 19/12 12h já tinha APR9BnD81YY (Arca sumiu?). Nenhum Short novo criado.
+- d9fhNg7ylOc (anjo dos 185 mil) estava em 16/12 12h junto com MWCLkg3QxvM. Com o sim do Leandro, voltou para 30/12 12:00 BRT (publishAt 2026-12-30T15:00:00Z, private, madeForKids false).
+- Grade de Shorts às 12h agora cobre todos os dias de 16 a 31/12.

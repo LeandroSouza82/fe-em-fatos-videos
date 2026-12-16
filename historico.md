@@ -139,3 +139,6 @@ Pendente: "Vídeo relacionado" de todos os Shorts da série depois que cada long
 ## Redes (Instagram @feemfatos.br + Página Facebook Fé em Fatos)
 - 14/12/2026: Reel de apresentação "Bem-vindo ao Fé em Fatos" (23 s, clipes animados de Azazel, Mulher de Ló, Magos, Sodoma, Mirra) publicado na hora no Instagram e no Facebook (exemplos/s14-apresentacao).
 - Agendados (FB + IG, 12h): 16/12 Mulher de Ló; 21/12 Azazel; 24/12 Reis magos; 25/12 Mirra; 26/12 Sodoma; 27/12 Reis magos médio.
+
+## Análise do nicho: anjos (2026-12-16, para a série "Anjos da Bíblia")
+Dados em `analise/analise_anjos_2026-12-16.csv`; plano em `series/anjos-da-biblia.md`. Canais pequenos com Shorts/curtos de anjos passaram 150× a 260× a base (Manute, SombraCurta, Henrique Reis). O anjo dos 185 mil soldados (2 Rs 19:35) aparece em 8 canais, sem Fé em Fatos ainda. Fórmula "anjos mais fortes/ranking" saturada (copiadores com 3 a 16 mil). Evitar conteúdo católico de oração (São Miguel) e "foto de anjo/NASA".

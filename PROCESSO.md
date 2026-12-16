@@ -135,7 +135,7 @@ Consulte esta tabela em toda execução: se uma data estiver a menos de 3 semana
 
 ## Grade de horários (America/Sao_Paulo)
 - Longo: 18h45, cerca de 3 por semana.
-- Short: 12h, nos dias entre os longos.
+- **Short: TODO DIA às 12h, inclusive nos dias de longo (decisão do Leandro em 16/12/2026).** Nenhum dia pode ficar sem Short. Em toda execução, liste os vídeos agendados e confira se cada dia da janela tem um Short às 12h; se faltar, produza e agende primeiro o do dia mais próximo. Dias sem Short em 16/12: 17/12, 18/12 e 30/12.
 - Reel: 21h, ou 12h no dia seguinte ao longo que ele divulga.
 - Antes de agendar, liste os vídeos agendados do canal para não repetir dia, horário ou tema.
 

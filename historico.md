@@ -191,3 +191,11 @@ Dados: `analise/analise_trombetas_2026-12-16.csv`.
 - Conferido pela API: 18/12 12h já tinha d5u_FP3UF_Y (Jerusalém, 2 Rs 19) e 19/12 12h já tinha APR9BnD81YY (Arca sumiu?). Nenhum Short novo criado.
 - d9fhNg7ylOc (anjo dos 185 mil) estava em 16/12 12h junto com MWCLkg3QxvM. Com o sim do Leandro, voltou para 30/12 12:00 BRT (publishAt 2026-12-30T15:00:00Z, private, madeForKids false).
 - Grade de Shorts às 12h agora cobre todos os dias de 16 a 31/12.
+
+## Análise do nicho: soldados da crucificação (2026-12-16, para a série "Os Soldados que Crucificaram Jesus")
+Dados em `analise/analise_soldados-crucificacao_2026-12-16.csv` (49 vídeos); plano em `series/soldados-da-crucificacao.md` (4 longos, 12 Shorts; só plano, nada produzido).
+- O soldado da lança é o mais forte: Short de 48 s da Vida Em Cristo com 4,4 mi (42× a base); em espanhol, 1 min com 4 mi. Shorts de 45 a 75 s vencem.
+- O centurião que confessou tem engajamento de até 10% (Momentum Minds, 435 mil); canal de 3,7 mil inscritos fez 155 mil (41×).
+- Guardas do túmulo (Mt 28): 296 mil e 55 mil em espanhol, quase nada em português. Túnica sorteada: lacuna, sem demanda comprovada.
+- Lança do Destino é fraca no nicho (History Brasil 6 a 47 mil). Saturado: "destino sombrio/oscuro final do soldado" e "o que realmente aconteceu" (cópias com 7 a 545 views).
+- Diferencial: separar Bíblia, tradição (nome Longino) e lenda (cura dos olhos), e não inventar finais.

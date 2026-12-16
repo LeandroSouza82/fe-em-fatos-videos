@@ -1,5 +1,5 @@
 {
- "2026-12": 60419,
+ "2026-12": 60727,
  "log": [
   {
    "mes": "2026-12",
@@ -1986,6 +1986,54 @@
    "chars": 315,
    "item": "ep11-profetas-p3 cena 11",
    "quando": "2026-12-13T17:39:49"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 35,
+   "item": "s15-quinta-trombeta-f00",
+   "quando": "2026-12-16T02:13:05"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 47,
+   "item": "s15-quinta-trombeta-f01",
+   "quando": "2026-12-16T02:13:05"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 50,
+   "item": "s15-quinta-trombeta-f02",
+   "quando": "2026-12-16T02:13:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s15-quinta-trombeta-f03",
+   "quando": "2026-12-16T02:13:07"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 42,
+   "item": "s15-quinta-trombeta-f04",
+   "quando": "2026-12-16T02:13:08"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 45,
+   "item": "s15-quinta-trombeta-f05",
+   "quando": "2026-12-16T02:13:09"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 53,
+   "item": "s15-quinta-trombeta-f06",
+   "quando": "2026-12-16T02:13:09"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 9,
+   "item": "s15-quinta-trombeta-f07",
+   "quando": "2026-12-16T02:13:10"
   }
  ]
 }

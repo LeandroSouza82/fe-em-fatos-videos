@@ -24,6 +24,8 @@ def enabled(spec):
 def shots(spec):
     """Troca o último plano pelo inverso do primeiro: termina no mesmo quadro em que o vídeo começa."""
     out = list(spec["shots"]); first = out[0]
+    if out[-1].get("keep"):   # "keep": o último plano já é o primeiro clipe invertido (termina no 1º quadro)
+        return out
     out[-1] = {"img": first["img"], "motion": INVERSE[first.get("motion", "zoom")],
                "focus": first.get("focus", 0.5)}
     return out

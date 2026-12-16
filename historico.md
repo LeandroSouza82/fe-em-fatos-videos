@@ -33,6 +33,7 @@ Temas já usados: não repetir. Ideias que ainda faltam: Enoque (andou com Deus 
 | 2026-12-10 | ZrKpK5FiS14 | Mistérios do Armagedom: O Que Está Por Vir? | Como será a batalha do Armagedom? O que a Bíblia diz | idem (Studio), título inspirado nos mais vistos do nicho |
 | 2026-12-10 | iImWCOgl8WU | Você lembra da Guerra no Céu? Azazel teve um papel crucial nesse conflito". | Azazel: o anjo caído que ensinou segredos proibidos | idem (Studio). Short animado vn09lbvO3hk agendado 2026-12-21 12h (feito em 2026-12-13) |
 | 2026-12-13 | lxL7QUDhQuQ | Por que a mulher de Ló virou estátua de sal? O detalhe que quase ninguém percebe | Mulher de Ló: por que Jesus mandou lembrar dela? | título, descrição, tags, thumbnail nova "NÃO OLHE PARA TRÁS" (API), comentário com pergunta (já estava na playlist Histórias do AT). Short animado MWCLkg3QxvM agendado 2026-12-16 12h |
+| 2026-12-16 | rejD4I7fkLQ | As 7 Trombetas do Apocalipse | As 7 trombetas do Apocalipse: o que acontece em cada uma? | título, descrição com capítulos, thumbnail "O CÉU AVISOU 7 VEZES" (Studio, encerrou o Teste A/B antigo), comentário com pergunta. Short animado gU5z36xQuwA agendado 2026-12-20 20h |
 Shorts de ressurreição ainda não feitos para: Filho Pródigo, Enoque, Sodoma, Arrebatamento, Dor, Armagedom (Azazel feito em 13/12). A tarefa de domingo/quarta faz 1 por execução. Fila de ressurreição de vídeos: acabou a lista fixa; próximas pelo pior desempenho (ex.: OTgdh3CbZ_M Davi e Golias, CYoC2ENUjOw Enoque/anjos, rejD4I7fkLQ 7 Trombetas, plFrl4s5-Ik 4 Cavaleiros, KccYQtGkagc Lúcifer).
 
 ## Playlists temáticas (criadas em 2026-12-09)
@@ -150,3 +151,38 @@ Short 13 (anjo da espada, Davi) yPySZJzPizM agendado 18/12 12:00 BRT. Longo ep12
 ### Longo ep12 — 16/12/2026
 - Os anjos que destruíram: Sodoma, o Egito e os 185 mil soldados. id _9eWfIAUb2U, privado, publica 17/12 18:45 BRT (21:45Z), madeForKids false, thumbnail aplicada, playlists PLJPlkAejujsE e PLeStHeF82DKY. 288 s, narração Chirp3-HD-Fenrir, trilha de fundo (mean -19,7 dB).
 - Pendente: thumbnail B (A/B), link do longo nos Shorts d9fhNg7ylOc e yPySZJzPizM após publicação, Short de 30/12 (anjo da Páscoa).
+
+## Execução de 2026-12-16 (quarta, 2h)
+Calendário já coberto até 31/12. Feito: choque de horários corrigido, ressurreição das 7 Trombetas + 1 Short, Vídeo relacionado, longo ep12 completado, revisão.
+| Data (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-20 20:00 | Short curto (24 s, 1 clipe Canva h3max em 4 planos + Fenrir, loop; ressurreição) | A quinta trombeta: o que sai do abismo? (Ap 9) | gU5z36xQuwA | Vídeo relacionado → rejD4I7fkLQ ligado; playlist Apocalipse; Reel FB + IG 20/12 20h |
+| 2026-12-17 20:00 (era 18/12 12:00) | Short curto | Anjo da espada sobre Jerusalém | yPySZJzPizM | sai depois do longo ep12; link do longo na descrição |
+| 2026-12-30 12:00 (era 17/12 12:00) | Short curto | Anjo dos 185 mil | d9fhNg7ylOc | preenche o buraco de 30/12; link do longo na descrição |
+- Motivo da troca: em 17/12 12h já havia HQogTS-BN2s (Babel) e em 18/12 12h já havia d5u_FP3UF_Y ("Como Jerusalém escapou de um exército invencível?", 2 Rs 19, enviado em 10/12 fora do pipeline e que não estava neste histórico). O d5u conta a mesma história dos 185 mil: por isso o d9fh foi para longe. O Short do destruidor da Páscoa não é mais necessário em 30/12.
+- Longo ep12 (_9eWfIAUb2U): capítulos na descrição, tela final (playlist Anjos e Mistérios do Céu + inscrever + melhor para o espectador) e card da playlist em 2:30. Falta thumbnail B.
+- Vídeo relacionado ligado: 3YhR4izYNiU → lBVD5f-Dcno; q2wqAiwnWsU → mNe504bQo_c; gU5z36xQuwA → rejD4I7fkLQ.
+- Comentários: rejD4I7fkLQ, lBVD5f-Dcno (pergunta); 3YhR4izYNiU, q2wqAiwnWsU, Uw1nQubeT_4 (chamada para o longo).
+- Aprendizado: no spec com "loop", o último plano com "keep": true é mantido (use o 1º clipe invertido, terminando no 1º quadro). Para o clipe do Canva em qualidade cheia (768x1344) baixar o download_url; o preview_url é 366x640. Antes de agendar, listar TODOS os vídeos privados pela API, não só os deste arquivo.
+- Canva: a cota de IA parou depois de 1 clipe ("usage temporarily paused"); o Short saiu curto em vez de médio. Próximo Short novo: MÉDIO.
+
+### Análise do nicho (trombetas e anjo da morte, 2026-12-16)
+Dados: `analise/analise_trombetas_2026-12-16.csv`.
+- Trombetas/taças estão em alta: "AS 7 TROMBETAS DO FIM DOS TEMPOS" (Crônicas de Palito, 18,4 mil inscritos) 384 mil views em 23 dias; "sete Taças" (Verbo Épico, 2,6 mil inscritos) 229 mil, 87x a base; "Las 7 trompetas" (Historias Sagradas) 1,16 mi, 64x.
+- Formato que vence: curto de 58 a 83 s. Ângulo menos disputado: UMA trombeta só ("O mistério da quinta trombeta", Voz da Verdade77, 112 mil, 8x). Foi a inspiração do nosso Short.
+- "Anjo da morte no Egito" tem procura fraca (no máximo 2,3 mil views nos achados): não priorizar.
+- Próximas ideias com demanda: as 7 taças, a estrela Absinto, a sétima trombeta, os selos.
+
+### Desempenho (Analytics 01–16/12; contagem da API em 16/12 2h)
+- Canal: 94 inscritos (72 em 13/12). Origem das views no período: Shorts 5.630, busca 276, canal 70, inscritos 54, RELATED_VIDEO 48.
+- Inscritos por vídeo: 12 apóstolos 6a0ZTGZgzyg +14 (87% assistido); 4 anjos BqviWUNGTq4 +8 (84%); Gadareno QfrD5tkPzuU +7; anjos presos fADz8m8Lc6s +6 (110%); Ló curto etEFPC8-EsE +4 (107%).
+- Views (API): Noé jrzORQkv1m8 1.355; 4 anjos 1.251; Ló curto 1.246; Mar Vermelho 1.176; apóstolos 916; Golias 720 no 1º dia; Nefilins 519.
+- Curtos (até 30 s): etEFPC8-EsE 1.242 views/107%, fADz8m8Lc6s 218/110%. Médios (40 a 66 s): 4 anjos 84%, apóstolos 87%, Nefilins 106%, Gadareno 59%, Mar Vermelho 50%, Ló 56%. Só 2 curtos publicados: cedo para concluir; nos médios, anjos e listas seguram muito mais.
+- Longos: Ló 90 views, Nefilins 13, 4 anjos 10, Golias 4. Vindas de RELATED_VIDEO nos 6 longos consultados: 47 (inclui todas as origens de "vídeo relacionado" do YouTube, não só os nossos Shorts). Taxa de cliques não consultada.
+
+### Pendentes (para domingo 20/12)
+- Vídeo relacionado: HQogTS-BN2s → fsQx55kV1n4 (após 16/12 18h45); yPySZJzPizM e d9fhNg7ylOc → _9eWfIAUb2U (após 17/12 18h45); APR9BnD81YY e GbkS15C6LZ0 → CxEv5NIoLsc (após 18/12); kql83ttGnRM e idQocJx_G-c → RDlFNwHZpAg (após 21/12); depois Magos e profetas. Sem longo do tema: 6a0ZTGZgzyg, jrzORQkv1m8.
+- Comentários: fsQx55kV1n4, _9eWfIAUb2U, CxEv5NIoLsc (pergunta) e Shorts MWCLkg3QxvM, HQogTS-BN2s, yPySZJzPizM, APR9BnD81YY, gU5z36xQuwA (chamada).
+- Tela final, card e thumbnail B nos longos 3GQYJTht-nU, I90n8MygvtQ, 0N4TA-Xomto; thumbnail B no _9eWfIAUb2U.
+- Pendentes de upload: nenhum.
+- Pendentes de redes: Reels das 12h de 17, 18, 19, 20, 22 e 23/12 (os arquivos não estão na nuvem nem na pasta Videos/FeEmFatos do PC); stories e carrosséis não foram feitos. Agendado: Reel Quinta trombeta, FB + IG, 20/12 20h.

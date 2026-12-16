@@ -145,3 +145,4 @@ Dados em `analise/analise_anjos_2026-12-16.csv`; plano em `series/anjos-da-bibli
 
 ## Série Anjos da Bíblia — 16/12/2026
 Playlist `PLJPlkAejujsE` criada (pública). Short 1 (anjo dos 185 mil, curto, clipe Canva h3max) d9fhNg7ylOc agendado para 17/12 12:00 BRT (publishAt 2026-12-17T15:00:00Z, madeForKids false, na playlist). Link do longo pendente: Parte 3 ainda não existe. Spec em exemplos/r08-anjo-185mil.
+Short 13 (anjo da espada, Davi) yPySZJzPizM agendado 18/12 12:00 BRT. Longo ep12 (anjos destruidores): roteiro e narração prontos (270 s); faltam imagens (Canva em pausa de cota), thumbnail, upload. Short de 30/12 (destruidor da Páscoa) pendente. Regra nova: todo vídeo com música/som de fundo.

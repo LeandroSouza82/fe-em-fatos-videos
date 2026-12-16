@@ -140,6 +140,7 @@ Consulte esta tabela em toda execução: se uma data estiver a menos de 3 semana
 - Antes de agendar, liste os vídeos agendados do canal para não repetir dia, horário ou tema.
 
 ## Regras
+- **Todo vídeo (longo, Short e Reel) leva música ou som de fundo (decisão do Leandro em 16/12/2026).** Longos: trilha original do `music_bed.py` (o `assemble.py` já inclui). Shorts/Reels do Canva: pedir trilha instrumental original no `audio.music` e conferir com `ffmpeg volumedetect` que o áudio não está mudo. Nunca publicar vídeo só com a voz.
 - Nada de imagens, músicas ou personagens com direitos autorais. A trilha é a original do `music_bed.py`.
 - Não usar o servidor AWS do Leandro nem os repositórios de outros projetos dele.
 - Descrição: resumo, referências, nota de interpretação quando houver, CTA, "Imagens geradas com IA. Trilha original." e hashtags.

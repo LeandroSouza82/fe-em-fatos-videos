@@ -100,3 +100,4 @@ Já feitos (ligar à série, sem refazer): 4 anjos do Eufrates (Ap 9, `C6Bei8noN
 | # | Tipo | ID | Publicação (BRT) | Curto/médio | Vídeo relacionado |
 |---|---|---|---|---|---|
 | 1 (185 mil) | short | d9fhNg7ylOc | 17/12 12:00 | curto (~20 s, clipe Canva) | pendente: Parte 3 ainda não existe; descrição aponta para a playlist |
+| 13 (espada/Davi) | short | yPySZJzPizM | 18/12 12:00 | curto (~20 s, clipe Canva) | pendente: longo ep12; descrição aponta para a playlist |

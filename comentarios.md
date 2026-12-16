@@ -12,3 +12,9 @@
 | Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
 |---|---|---|---|---|
 | Facebook | Reel de boas-vindas (https://www.facebook.com/reel/1047943287715020/) | 122093652249592890_2410210543150762 | "Amem❤️" | Avisado ao Leandro, com resposta pronta para ele colar: Amém! ❤️ Que alegria ter você aqui logo no comecinho da página. Qual história da Bíblia você quer ver primeiro? |
+
+## 2026-12-16 18:42 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| Facebook | Reel "Por que Jesus mandou lembrar da mulher de Ló?" (https://www.facebook.com/reel/4320209351442689/) | 122094728349592890_1892202465293680 | "Amém Amém Amém" | Avisado ao Leandro, com resposta pronta para ele colar: Amém! 🙏 Um aviso tão curto de Jesus (Lucas 17:32) e com tanto para a gente pensar, né? Você já conhecia a história da mulher de Ló? |

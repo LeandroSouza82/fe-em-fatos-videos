@@ -142,3 +142,6 @@ Pendente: "Vídeo relacionado" de todos os Shorts da série depois que cada long
 
 ## Análise do nicho: anjos (2026-12-16, para a série "Anjos da Bíblia")
 Dados em `analise/analise_anjos_2026-12-16.csv`; plano em `series/anjos-da-biblia.md`. Canais pequenos com Shorts/curtos de anjos passaram 150× a 260× a base (Manute, SombraCurta, Henrique Reis). O anjo dos 185 mil soldados (2 Rs 19:35) aparece em 8 canais, sem Fé em Fatos ainda. Fórmula "anjos mais fortes/ranking" saturada (copiadores com 3 a 16 mil). Evitar conteúdo católico de oração (São Miguel) e "foto de anjo/NASA".
+
+## Série Anjos da Bíblia — 16/12/2026
+Playlist `PLJPlkAejujsE` criada (pública). Short 1 (anjo dos 185 mil, curto, clipe Canva h3max) d9fhNg7ylOc agendado para 17/12 12:00 BRT (publishAt 2026-12-17T15:00:00Z, madeForKids false, na playlist). Link do longo pendente: Parte 3 ainda não existe. Spec em exemplos/r08-anjo-185mil.

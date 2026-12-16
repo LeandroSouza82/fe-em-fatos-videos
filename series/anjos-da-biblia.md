@@ -1,6 +1,6 @@
 # Série "Anjos da Bíblia: a história de cada um" (pedido do Leandro em 16/12/2026)
 
-RASCUNHO PARA APROVAÇÃO. Nada foi produzido, agendado nem publicado. Playlist ainda não criada.
+RASCUNHO PARA APROVAÇÃO. Nada foi produzido, agendado nem publicado. Playlist pública criada em 16/12/2026: `PLJPlkAejujsE`.
 
 ## Decisões do Leandro (16/12/2026)
 Entram na série: Rafael, Uriel ("Muriel" no pedido: confirmar que é Uriel), Azazel ("Azael" no pedido: confirmar que é Azazel/Asael de Enoque), Satanás (anjo que caiu), querubins, arcanjos, "o anjo mais forte de Deus" e "o braço direito de Deus".
@@ -93,9 +93,10 @@ Já feitos (ligar à série, sem refazer): 4 anjos do Eufrates (Ap 9, `C6Bei8noN
 ## Perguntas em aberto para o Leandro
 1. RESPONDIDO em 16/12: Rafael, Uriel, Azazel, Satanás, querubins, arcanjos, "o mais forte" e "o braço direito" entram.
 2. Confirmar: "Muriel" é Uriel? "Azael" é Azazel?
-3. Playlist pública "Anjos da Bíblia: a história de cada um" pode ser criada?
+3. RESPONDIDO: playlist criada (`PLJPlkAejujsE`).
 4. Data de início e ordem: a grade só tem Short agendado até 31/12. Os dias 17, 18 e 30/12 estão livres.
 
 ## Controle
 | # | Tipo | ID | Publicação (BRT) | Curto/médio | Vídeo relacionado |
 |---|---|---|---|---|---|
+| 1 (185 mil) | short | d9fhNg7ylOc | 17/12 12:00 | curto (~20 s, clipe Canva) | pendente: Parte 3 ainda não existe; descrição aponta para a playlist |

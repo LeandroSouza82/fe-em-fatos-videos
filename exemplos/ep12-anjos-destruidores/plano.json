@@ -1,0 +1,13 @@
+{
+ "1": ["ia5","ia6"],
+ "2": ["ia1"],
+ "3": ["ia1","ia2",{"text":"Dois anjos ferem os homens de Sodoma com cegueira","sub":"Gênesis 19:11","bg":"ia1"}],
+ "4": ["ia3",{"text":"O destruidor não entrou nas casas marcadas","sub":"Êxodo 12:23","bg":"ia3"}],
+ "5": ["ia4",{"text":"O anjo parou com a espada estendida sobre Jerusalém","sub":"2 Samuel 24:16","bg":"ia4"}],
+ "6": ["ia5",{"text":"185 mil soldados mortos numa noite","sub":"2 Reis 19:35","bg":"ia5"},"ia6"],
+ "7": ["ia7",{"text":"Um anjo feriu Herodes","sub":"Atos 12:23","bg":"ia7"}],
+ "8": ["ia2","ia3","ia4"],
+ "9": ["ia4",{"text":"Quem era o anjo do Senhor?","sub":"","bg":"ia4"}],
+ "10": ["ia2","ia1"],
+ "11": ["ia6","ia5"]
+}

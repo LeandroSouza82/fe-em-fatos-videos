@@ -101,3 +101,4 @@ Já feitos (ligar à série, sem refazer): 4 anjos do Eufrates (Ap 9, `C6Bei8noN
 |---|---|---|---|---|---|
 | 1 (185 mil) | short | d9fhNg7ylOc | 17/12 12:00 | curto (~20 s, clipe Canva) | pendente: Parte 3 ainda não existe; descrição aponta para a playlist |
 | 13 (espada/Davi) | short | yPySZJzPizM | 18/12 12:00 | curto (~20 s, clipe Canva) | pendente: longo ep12; descrição aponta para a playlist |
+| Longo ep12 (Sodoma, Egito, Davi, 185 mil, Herodes) | longo | _9eWfIAUb2U | 17/12 18:45 | 4min48, 7 imagens, trilha, thumbnail com impacto | agendado, nas playlists Anjos e Histórias do AT; falta thumbnail B (teste A/B precisa do Studio) e link do longo nas descrições dos Shorts de 17 e 18/12 (só depois que o longo ficar público); falta a imagem de Pedro na prisão (limite do Canva) |

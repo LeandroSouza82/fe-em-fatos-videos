@@ -199,3 +199,4 @@ Dados em `analise/analise_soldados-crucificacao_2026-12-16.csv` (49 vídeos); pl
 - Guardas do túmulo (Mt 28): 296 mil e 55 mil em espanhol, quase nada em português. Túnica sorteada: lacuna, sem demanda comprovada.
 - Lança do Destino é fraca no nicho (History Brasil 6 a 47 mil). Saturado: "destino sombrio/oscuro final do soldado" e "o que realmente aconteceu" (cópias com 7 a 545 views).
 - Diferencial: separar Bíblia, tradição (nome Longino) e lenda (cura dos olhos), e não inventar finais.
+- Playlist `PLNOJCvEmvRak` "Os Soldados que Crucificaram Jesus" criada (pública) em 16/12/2026, com o sim do Leandro. Ainda vazia.

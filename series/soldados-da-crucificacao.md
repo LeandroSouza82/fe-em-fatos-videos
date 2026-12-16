@@ -1,6 +1,6 @@
 # Série "Os Soldados que Crucificaram Jesus" (pedido do Leandro em 16/12/2026)
 
-Playlist sugerida: **Os Soldados que Crucificaram Jesus** (ainda não criada). Todo vídeo da série (longos e Shorts) entra nela e também em "Milagres e Ensinos de Jesus" (PLMPAjvk6BUdk).
+Playlist pública: **Os Soldados que Crucificaram Jesus** — `PLNOJCvEmvRak` (criada em 16/12/2026). Todo vídeo da série (longos e Shorts) entra nela e também em "Milagres e Ensinos de Jesus" (PLMPAjvk6BUdk).
 
 Status: só o PLANO. Nada produzido, enviado ou agendado. A rotina agendada só produz esta série se o Leandro incluí-la nas instruções da tarefa agendada.
 

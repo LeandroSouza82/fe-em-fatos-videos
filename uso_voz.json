@@ -1,5 +1,5 @@
 {
- "2026-12": 60727,
+ "2026-12": 67737,
  "log": [
   {
    "mes": "2026-12",
@@ -2034,6 +2034,150 @@
    "chars": 9,
    "item": "s15-quinta-trombeta-f07",
    "quando": "2026-12-16T02:13:10"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 22,
+   "item": "teste chave",
+   "quando": "2026-12-16T15:52:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 347,
+   "item": "ep13-soldado-lanca cena 1",
+   "quando": "2026-12-16T15:53:37"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 268,
+   "item": "ep13-soldado-lanca cena 2",
+   "quando": "2026-12-16T15:53:42"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 223,
+   "item": "ep13-soldado-lanca cena 3",
+   "quando": "2026-12-16T15:53:45"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 301,
+   "item": "ep13-soldado-lanca cena 4",
+   "quando": "2026-12-16T15:53:49"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 252,
+   "item": "ep13-soldado-lanca cena 5",
+   "quando": "2026-12-16T15:53:52"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 309,
+   "item": "ep13-soldado-lanca cena 6",
+   "quando": "2026-12-16T15:53:55"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 455,
+   "item": "ep13-soldado-lanca cena 7",
+   "quando": "2026-12-16T15:53:59"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 342,
+   "item": "ep13-soldado-lanca cena 8",
+   "quando": "2026-12-16T15:54:05"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 287,
+   "item": "ep13-soldado-lanca cena 9",
+   "quando": "2026-12-16T15:54:09"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 344,
+   "item": "ep13-soldado-lanca cena 10",
+   "quando": "2026-12-16T15:54:13"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 369,
+   "item": "ep13-soldado-lanca cena 11",
+   "quando": "2026-12-16T15:54:17"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 279,
+   "item": "ep14-centuriao cena 1",
+   "quando": "2026-12-16T15:54:54"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 283,
+   "item": "ep14-centuriao cena 2",
+   "quando": "2026-12-16T15:54:58"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 196,
+   "item": "ep14-centuriao cena 3",
+   "quando": "2026-12-16T15:55:01"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 230,
+   "item": "ep14-centuriao cena 4",
+   "quando": "2026-12-16T15:55:03"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 293,
+   "item": "ep14-centuriao cena 5",
+   "quando": "2026-12-16T15:55:06"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 243,
+   "item": "ep14-centuriao cena 6",
+   "quando": "2026-12-16T15:55:09"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 309,
+   "item": "ep14-centuriao cena 7",
+   "quando": "2026-12-16T15:55:13"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 370,
+   "item": "ep14-centuriao cena 8",
+   "quando": "2026-12-16T15:55:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 274,
+   "item": "ep14-centuriao cena 9",
+   "quando": "2026-12-16T15:55:20"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 310,
+   "item": "ep14-centuriao cena 10",
+   "quando": "2026-12-16T15:55:24"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 243,
+   "item": "ep14-centuriao cena 11",
+   "quando": "2026-12-16T15:55:27"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 461,
+   "item": "ep14-centuriao cena 10",
+   "quando": "2026-12-16T15:55:38"
   }
  ]
 }

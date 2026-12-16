@@ -200,3 +200,8 @@ Dados em `analise/analise_soldados-crucificacao_2026-12-16.csv` (49 vídeos); pl
 - Lança do Destino é fraca no nicho (History Brasil 6 a 47 mil). Saturado: "destino sombrio/oscuro final do soldado" e "o que realmente aconteceu" (cópias com 7 a 545 views).
 - Diferencial: separar Bíblia, tradição (nome Longino) e lenda (cura dos olhos), e não inventar finais.
 - Playlist `PLNOJCvEmvRak` "Os Soldados que Crucificaram Jesus" criada (pública) em 16/12/2026, com o sim do Leandro. Ainda vazia.
+
+## Série soldados — início da produção (16/12/2026, tarde, tarefa do Leandro)
+- Prontos: roteiro + narração das Partes 1 (soldado da lança, 256 s) e 2 (centurião, 220 s); textos dos Shorts 1 (médio) e 5 (médio). Arquivos em exemplos/ep13-soldado-lanca, ep14-centuriao, t01-soldado-lanca, t05-centuriao.
+- Canva: imagem MAHd5-ljq9A e clipe VAHd55ZEn8M já gerados (reaproveitar). Depois da 1ª imagem, generate-image deu quota_cooldown seguidas vezes.
+- Bloqueio: nesta sessão na nuvem, media.canva.com e export-download.canva.com estão bloqueados pela rede; sem baixar imagens e clipes não dá para montar. Nada subido nem agendado. Grade de janeiro: vazia (conferida pela API).

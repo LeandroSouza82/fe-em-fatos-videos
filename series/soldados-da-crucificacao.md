@@ -2,7 +2,7 @@
 
 Playlist pública: **Os Soldados que Crucificaram Jesus** — `PLNOJCvEmvRak` (criada em 16/12/2026). Todo vídeo da série (longos e Shorts) entra nela e também em "Milagres e Ensinos de Jesus" (PLMPAjvk6BUdk).
 
-Status: só o PLANO. Nada produzido, enviado ou agendado. A rotina agendada só produz esta série se o Leandro incluí-la nas instruções da tarefa agendada.
+Status (16/12/2026, tarde): produção começou. Prontos: roteiros e narração Fenrir das Partes 1 (`exemplos/ep13-soldado-lanca`, 256 s) e 2 (`exemplos/ep14-centuriao`, 220 s); textos dos Shorts 1 e 5 (`exemplos/t01-soldado-lanca`, `exemplos/t05-centuriao`). No Canva: imagem MAHd5-ljq9A (soldado com a lança, Parte 1) e clipe animado VAHd55ZEn8M (clipe A do Short 1). PARADO: a sessão na nuvem não consegue baixar arquivos do Canva (media.canva.com e export-download.canva.com bloqueados na rede) e o Canva pôs a geração de imagens em pausa (quota_cooldown). Nada enviado nem agendado no YouTube.
 
 ## Por que esta série (análise de 16/12/2026, dados em `analise/analise_soldados-crucificacao_2026-12-16.csv`, 49 vídeos)
 - **O soldado da lança é o tema mais forte.** "O destino do soldado que perfurou o lado de Jesus" (Vida Em Cristo, 104 mil inscritos), Short de 48 s: 4,4 milhões de views, 42× a base. Em espanhol, "El soldado que atravesó a Jesús… y terminó convertido por su sangre" (Historial Biblico), 1 min: 4 milhões. "El soldado que atravesó a Jesús tiene una estatua en el Vaticano" (Un Cristiano Inquieto), 73 s: 127 mil em 8 dias (15,9 mil por dia).
@@ -61,4 +61,17 @@ Regra do Leandro: o Short sai às 12h e o longo do mesmo assunto sai logo em seg
 Marcar aqui ID e data de cada vídeo agendado.
 | # | Tipo | ID | Publicação (BRT) | Curto/médio | Vídeo relacionado |
 |---|---|---|---|---|---|
-|---|---|---|---|---|---|
+| Short 1 | Short médio | pendente | 04/01/2027 12:00 | médio | Parte 1 |
+| Parte 1 | Longo | pendente | 04/01/2027 18:45 | — | — |
+| Short 2 | Short curto | pendente | 05/01/2027 12:00 | curto | Parte 1 |
+| Short 3 | Short médio | pendente | 06/01/2027 12:00 | médio | Parte 1 |
+| Short 4 | Short curto | pendente | 07/01/2027 12:00 | curto | Parte 1 |
+| Short 5 | Short médio | pendente | 08/01/2027 12:00 | médio | Parte 2 |
+| Parte 2 | Longo | pendente | 08/01/2027 18:45 | — | — |
+| Short 6 | Short curto | pendente | 09/01/2027 12:00 | curto | Parte 2 |
+| Short 7 | Short médio | pendente | 10/01/2027 12:00 | médio | Parte 2 |
+| Short 8 | Short | pendente | 22/03/2027 12:00 | — | Parte 3 |
+| Parte 3 | Longo | pendente | 22/03/2027 18:45 | — | — |
+| Parte 4 | Longo | pendente | 24/03/2027 18:45 | — | — |
+| Short 11 | Short | pendente | 24/03/2027 12:00 | — | Parte 4 |
+Datas pedidas pelo Leandro (tarefa de 16/12): Short 1 12h + Parte 1 18h45 em 4/1; Short 5 12h + Parte 2 18h45 em 8/1; Partes 3 e 4 em 22/3 e 24/3 com os Shorts delas nos dias seguintes; os outros Shorts às 12h nos dias seguintes a cada parte. Todo vídeo vai para PLNOJCvEmvRak e PLMPAjvk6BUdk. Grade de janeiro conferida em 16/12: nenhum vídeo agendado em janeiro.

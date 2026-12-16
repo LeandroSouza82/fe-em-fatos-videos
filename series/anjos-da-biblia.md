@@ -2,6 +2,18 @@
 
 RASCUNHO PARA APROVAÇÃO. Nada foi produzido, agendado nem publicado. Playlist ainda não criada.
 
+## Decisões do Leandro (16/12/2026)
+Entram na série: Rafael, Uriel ("Muriel" no pedido: confirmar que é Uriel), Azazel ("Azael" no pedido: confirmar que é Azazel/Asael de Enoque), Satanás (anjo que caiu), querubins, arcanjos, "o anjo mais forte de Deus" e "o braço direito de Deus".
+Como tratar cada um sem errar o que é Bíblia e o que é tradição:
+- **Rafael:** só em Tobias (3:17; 12:15), Bíblia católica e ortodoxa. Dizer isso.
+- **Uriel:** não está em nenhuma Bíblia. Aparece em Enoque (cap. 9, 19–21) e em 2 Esdras (4 Esdras, cap. 4–5, não é Bíblia protestante nem católica). Tradição. "Muriel" não é anjo bíblico (aparece só em textos medievais de magia): se ele quis dizer outro, perguntar.
+- **Azazel:** na Bíblia é o nome ligado ao bode do Dia da Expiação (Lv 16:8,10,26), sem dizer que é anjo. Como anjo caído que ensina segredos, é Enoque (1 Enoque 6–10, também grafado Asael). Tradição.
+- **Satanás:** Jó 1–2; Zc 3:1-2; 1 Cr 21:1; Mt 4:1-11; Ap 12:7-9. Que ele "era um anjo" é interpretação baseada em Is 14 e Ez 28 (textos sobre os reis da Babilônia e de Tiro) e em Lc 10:18, Ap 12:9; dizer que muitas tradições leem assim e outras não.
+- **Querubins:** Gn 3:24; Êx 25:18-22; Ez 1 e 10. Em Ez 10:20 Ezequiel diz que os "seres viventes" eram querubins. Não são bebês com asas.
+- **Arcanjos:** a palavra aparece só duas vezes na Bíblia: 1 Ts 4:16 e Jd 9 (Miguel). "Sete arcanjos" é tradição (Enoque 20; Tobias 12:15); Ap 8:2 fala de sete anjos diante de Deus, sem chamá-los de arcanjos.
+- **"O anjo mais forte de Deus":** a Bíblia não faz ranking. Há "anjos poderosos em força" (Sl 103:20), "um anjo forte" (Ap 5:2; 10:1; 18:21) e Miguel como "o grande príncipe" (Dn 12:1) que lidera o exército do céu contra o dragão (Ap 12:7). Dizer que "o mais forte" é opinião, e Miguel é o candidato mais citado.
+- **"O braço direito de Deus":** nenhum anjo recebe esse título. Hb 1:13 pergunta: "a qual dos anjos disse Deus alguma vez: assenta-te à minha direita?" e a resposta é nenhum. Quem está à direita é o Filho (Hb 1:3; Sl 110:1). Miguel é "um dos principais príncipes" (Dn 10:13), não o único nem o braço direito. Esse é um bom gancho: a pergunta que todo mundo faz e a resposta que quase ninguém dá.
+
 ## Ponto de partida honesto: o que a Bíblia realmente dá
 "Todos os anjos" tem um limite que precisa aparecer no vídeo (é o tipo de coisa que ninguém explica e gera confiança):
 - **Só 2 anjos têm nome na Bíblia protestante:** Gabriel (Dn 8:16; 9:21; Lc 1:19,26) e Miguel (Dn 10:13,21; 12:1; Jd 9; Ap 12:7).
@@ -31,7 +43,10 @@ Título guarda-chuva sugerido: "Os anjos da Bíblia: quem tem nome, quem não te
 | 3 | Os anjos que destruíram: Sodoma, o Egito e 185 mil soldados | Anjos de Sodoma, o destruidor da Páscoa, Davi e a peste, 2 Rs 19:35, Herodes | "Um anjo. Uma noite. 185 mil mortos." |
 | 4 | Anjos que salvaram: leões, fornalha, prisão e túmulo | Daniel (leões), fornalha de Dn 3, Pedro libertado (At 12), túmulo vazio, Paulo no navio | "O rei olhou para a fornalha e viu um quarto homem." |
 
-Bônus (depois): Serafins e querubins; Satanás e os anjos caídos; Apocalipse (sete trombetas, Abadom).
+| 5 | Os arcanjos: quantos são e quem está acima de Miguel? | Miguel, Gabriel, Rafael, Uriel, os "sete" (Bíblia x Enoque x Tobias), o anjo mais forte, o "braço direito" (Hb 1:13) | "A Bíblia usa a palavra arcanjo só duas vezes." |
+| 6 | Satanás: o anjo que caiu (e o que a Bíblia não diz) | Jó 1–2, Zc 3, Lc 10:18, Ap 12; Is 14/Ez 28 como interpretação; anjos caídos (Jd 6); Azazel (Lv 16 x Enoque) | "A Bíblia nunca diz que Satanás foi o anjo mais bonito do céu. Então de onde vem isso?" |
+
+Bônus (depois): Serafins e querubins (Is 6; Gn 3:24; Ez 1 e 10); Apocalipse (sete trombetas, Abadom).
 
 ## Shorts (1 por história) — ordem por força do gancho e demanda
 | # | Short | Gancho | Fonte | Parte | Referência de mercado |
@@ -58,6 +73,14 @@ Bônus (depois): Serafins e querubins; Satanás e os anjos caídos; Apocalipse (
 | 20 | Querubins: os guardas do Éden | "A espada flamejante nunca saiu de lá." | Gn 3:24; Ez 10 | bônus | Lusk4 400 mil |
 | 21 | Abadom, o anjo do abismo | "O rei do abismo tem nome em hebraico e em grego." | Ap 9:11 | bônus | — |
 | 22 | O anjo que fechou a boca de Zacarias | "Ele duvidou do anjo e ficou mudo." | Lc 1:18-20 | 1 | — |
+| 23 | Quem é o braço direito de Deus? Nenhum anjo | "Todo mundo pergunta qual anjo é o braço direito de Deus. A Bíblia responde." | Hb 1:13; Hb 1:3; Sl 110:1; Dn 10:13 | 5 | ângulo novo, pergunta de busca |
+| 24 | Qual é o anjo mais forte de Deus? | "A Bíblia não faz ranking, mas dá pistas." | Sl 103:20; Ap 10:1; Dn 12:1; Ap 12:7 | 5 | fórmula saturada: fazer pelo ângulo "o que a Bíblia diz de verdade", sem lista |
+| 25 | Arcanjo: a palavra aparece só duas vezes na Bíblia | "Quantos arcanjos existem? A Bíblia só usa a palavra duas vezes." | 1 Ts 4:16; Jd 9; sete = Enoque 20 e Tobias 12:15 (tradição) | 5 | — |
+| 26 | Rafael: o anjo que não está na sua Bíblia (talvez) | "Ele guiou um jovem por uma viagem e curou um cego." | Tobias 3:17; 5; 11; 12:15 (Bíblia católica/ortodoxa) | 1 | — |
+| 27 | Uriel: o anjo que a Bíblia não conhece | "Ele aparece em Enoque e em 2 Esdras, não na Bíblia." | 1 Enoque 9; 19–21; 2 Esdras 4 (tradição) | 5 | — |
+| 28 | Azazel: o bode do deserto e o anjo caído de Enoque | "Na Bíblia ele é um nome num ritual. Em Enoque ele é um anjo." | Lv 16:8,10,26; 1 Enoque 6–10 | 6 | já feito em 10 e 13/12; refazer só se for outro ângulo |
+| 29 | Satanás era um anjo? O que a Bíblia diz e o que não diz | "A Bíblia nunca diz que Satanás foi o anjo mais bonito." | Is 14 e Ez 28 (interpretação); Lc 10:18; Ap 12:9 | 6 | "O anjo mais perfeito se revoltou?" 592 mil |
+| 30 | Querubins: os anjos que guardam o Éden e o trono | "Querubim não é bebê com asinhas." | Gn 3:24; Êx 25:18-22; Ez 10:20 | bônus | Lusk4 400 mil |
 
 Já feitos (ligar à série, sem refazer): 4 anjos do Eufrates (Ap 9, `C6Bei8noNCg` e Short `BqviWUNGTq4`), anjos caídos presos (Jd 6, `fADz8m8Lc6s`), Nefilins (`tc1umvKlh-k`, `Uw1nQubeT_4`), Azazel (`iImWCOgl8WU`, `vn09lbvO3hk`), anjos de Sodoma (`XO2vXff4NC4`, `ajwFCGrVPYA`), Moisés/Miguel (`1548qg2EG24`). Adicionar à playlist nova.
 
@@ -68,8 +91,8 @@ Já feitos (ligar à série, sem refazer): 4 anjos do Eufrates (Ap 9, `C6Bei8noN
 - Imagens: anjos como mensageiros com aparência humana ou luz, sem "bebê com asas". Nada de violência explícita nas histórias de destruição.
 
 ## Perguntas em aberto para o Leandro
-1. Título/escopo: aceita "anjos que têm nome + as histórias dos sem nome" no lugar de "todos"?
-2. Rafael entra (é de Tobias, não está na Bíblia protestante)? Sugestão: sim, em 1 Short, com a ressalva.
+1. RESPONDIDO em 16/12: Rafael, Uriel, Azazel, Satanás, querubins, arcanjos, "o mais forte" e "o braço direito" entram.
+2. Confirmar: "Muriel" é Uriel? "Azael" é Azazel?
 3. Playlist pública "Anjos da Bíblia: a história de cada um" pode ser criada?
 4. Data de início e ordem: a grade só tem Short agendado até 31/12. Os dias 17, 18 e 30/12 estão livres.
 

@@ -205,3 +205,13 @@ Dados em `analise/analise_soldados-crucificacao_2026-12-16.csv` (49 vídeos); pl
 - Prontos: roteiro + narração das Partes 1 (soldado da lança, 256 s) e 2 (centurião, 220 s); textos dos Shorts 1 (médio) e 5 (médio). Arquivos em exemplos/ep13-soldado-lanca, ep14-centuriao, t01-soldado-lanca, t05-centuriao.
 - Canva: imagem MAHd5-ljq9A e clipe VAHd55ZEn8M já gerados (reaproveitar). Depois da 1ª imagem, generate-image deu quota_cooldown seguidas vezes.
 - Bloqueio: nesta sessão na nuvem, media.canva.com e export-download.canva.com estão bloqueados pela rede; sem baixar imagens e clipes não dá para montar. Nada subido nem agendado. Grade de janeiro: vazia (conferida pela API).
+
+## Série soldados — Partes 1 e 2 agendadas (18/12/2026, pedido do Leandro)
+Narração ElevenLabs (voz Nassif), imagens ElevenLabs, clipes Canva. Todos private com publishAt, madeForKids false, playlists PLNOJCvEmvRak + PLMPAjvk6BUdk.
+| Data (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2027-01-04 12:00 | Short médio (45 s, loop) | O soldado que furou o lado de Jesus | UJVyxR9pu4g | link do longo MVOkx4G_PTY na descrição |
+| 2027-01-04 18:45 | Longo (Parte 1, 4 min 33 s) | Quem foi o soldado que perfurou Jesus? A Bíblia, a lenda e a lança | MVOkx4G_PTY | capítulos; thumb "QUEM ERA O SOLDADO DA LANÇA?" |
+| 2027-01-08 12:00 | Short médio (45 s, loop) | Um soldado romano disse primeiro | wgDFgaS331I | link do longo f-1J2X-KTeg na descrição |
+| 2027-01-08 18:45 | Longo (Parte 2, 4 min 4 s) | O centurião que viu Jesus morrer: por que ele mudou de lado? | f-1J2X-KTeg | capítulos; thumb "O CARRASCO QUE CONFESSOU" |
+Grade: de 01 a 03/01, 05 a 07/01 e de 09/01 em diante ainda não há Short às 12h.

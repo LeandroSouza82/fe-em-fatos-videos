@@ -8,9 +8,38 @@
    "w": 2
   },
   {
-   "img": "shorts/t05-centuriao/clipB.mp4",
-   "w": 2
+   "img": "ep14-centuriao/img/ib2.jpg",
+   "motion": "zoom",
+   "focus": 0.3
   },
-  "PENDENTE: 5 a 7 imagens de ep14-centuriao/img"
+  {
+   "img": "ep14-centuriao/img/ib3.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep14-centuriao/img/ib5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep14-centuriao/img/ib4.jpg",
+   "motion": "zoom",
+   "focus": 0.3
+  },
+  {
+   "img": "ep14-centuriao/img/ib10.jpg",
+   "motion": "pan_l",
+   "focus": 0.6
+  },
+  {
+   "img": "ep14-centuriao/img/ib6.jpg",
+   "motion": "zoom_out",
+   "focus": 0.4
+  },
+  {
+   "img": "shorts/t05-centuriao/clipA_rev.mp4",
+   "keep": true
+  }
  ]
 }

@@ -1,0 +1,13 @@
+{
+ "1": ["ib1","ib4"],
+ "2": ["ib2"],
+ "3": ["ib3",{"text":"Do meio-dia até as três da tarde, houve trevas sobre toda a terra","sub":"Marcos 15:33","bg":"ib3"}],
+ "4": ["ib4",{"text":"Verdadeiramente este homem era o Filho de Deus","sub":"Marcos 15:39","bg":"ib1"}],
+ "5": ["ib5",{"text":"A terra tremeu, e as rochas se partiram","sub":"Mateus 27:51-54","bg":"ib5"}],
+ "6": ["ib6",{"text":"Na verdade, este homem era justo","sub":"Lucas 23:47","bg":"ib6"}],
+ "7": ["ib7",{"text":"Pilatos chamou o centurião","sub":"Marcos 15:44-45","bg":"ib7"}],
+ "8": ["ib8","ib2","ib9"],
+ "9": ["ib1",{"text":"A Bíblia não dá nome ao centurião nem ao soldado da lança","sub":"Longino é tradição","bg":"ib1"}],
+ "10": ["ib4",{"text":"Vendo que assim ele tinha expirado","sub":"Marcos 15:39","bg":"ib4"},"ib10"],
+ "11": ["ib10","ib6"]
+}

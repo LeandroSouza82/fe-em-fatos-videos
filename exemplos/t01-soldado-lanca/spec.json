@@ -4,13 +4,42 @@
  "text": "Saiu sangue e água. E um soldado viu tudo de perto. Era sexta-feira, e os romanos quebravam as pernas dos crucificados para acabar logo. Quebraram as do primeiro. Depois, as do segundo. Mas Jesus já estava morto. Então um dos soldados furou o lado dele com uma lança. Inscreva-se no Fé em Fatos. João escreve que quem viu deu testemunho, e que o testemunho é verdadeiro. Mas a Bíblia não diz o nome desse soldado. O nome Longino veio séculos depois, de um texto que não está na Bíblia. E a história de que ele era quase cego e foi curado? É lenda medieval. O que a Bíblia garante é o que João viu naquela tarde:",
  "shots": [
   {
-   "img": "shorts/t01-soldado-lanca/clipA.mp4",
-   "w": 2
-  },
-  {
    "img": "shorts/t01-soldado-lanca/clipB.mp4",
    "w": 2
   },
-  "PENDENTE: 5 a 7 imagens de ep13-soldado-lanca/img"
+  {
+   "img": "ep13-soldado-lanca/img/ia3.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia4.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia7.jpg",
+   "motion": "pan_l",
+   "focus": 0.3
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia8.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.3
+  },
+  {
+   "img": "shorts/t01-soldado-lanca/clipB_rev.mp4",
+   "keep": true
+  }
  ]
 }

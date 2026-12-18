@@ -6,6 +6,8 @@ Status (16/12/2026, tarde): produção começou. Prontos: roteiros e narração 
 
 **Atualização 18/12/2026 (pedido do Leandro):** a série passa a usar narração do **ElevenLabs** (conta do Leandro, plano Starter, ~30 mil créditos por mês), voz **Nassif - Documentary, History & Thriller** (voice_id `acdKA5HckGxoxxvy40dA`, pt-BR, grave, firme, ar de mistério), modelo `eleven_v4`, 1 take por texto. Geradas e salvas como `narracao_nassif.mp3`: Parte 1 (254,7 s), Parte 2 (225,9 s), Short 1 (44,4 s), Short 5 (44,4 s). Custo: ~3.960 créditos (Parte ~1.600 a 1.750; Short ~300). Fluxo no ElevenLabs: `zdczqRzNN5OW03Z079N4`. Os arquivos do ElevenLabs baixam normalmente na nuvem (elevenlabsusercontent.com), ao contrário do Canva. Imagem no ElevenLabs (Seedream 5 Lite, 16:9): ~106 créditos com o desconto de lançamento (~212 sem); clipe de vídeo de 5 s: ~3.700 créditos com desconto, caro demais para uso rotineiro.
 
+**Produção de 18/12/2026:** Partes 1 e 2 e Shorts 1 e 5 montados e agendados (IDs no Controle). Imagens no ElevenLabs (Seedream 5 Lite, 16:9, 2560x1440, 106 créditos cada com desconto): 11 da Parte 1 (`ia1`–`ia11`) e 10 da Parte 2 (`ib1`–`ib10`). Clipes animados do Canva (h3max, 9:16, 10 s): `VAHeEWtMVg0` (soldado subindo o Calvário, Short 1) e `VAHeEYF-gLY` (centurião, terremoto, Short 5); o Canva pausa a IA depois de cada clipe (~5 min). Nesta data o download do Canva (media.canva.com) funcionou na nuvem. Corte das cenas e legendas pelos tempos de cada palavra (transcrição ElevenLabs Scribe, grátis): `tools/split_by_words.py`, `tools/assemble_words.py`, `tools/short_frases.py`. Thumbnails: Parte 1 "QUEM ERA O SOLDADO DA LANÇA?" (ia1, círculo na ponta da lança); Parte 2 "O CARRASCO QUE CONFESSOU" (ib10, círculo no centurião ajoelhado). Pendente: thumbnail B (teste A/B), tela final e cards no Studio, Vídeo relacionado dos Shorts depois que os longos ficarem públicos, comentário do canal nos 4 vídeos. Atenção no roteiro da Parte 2: diz que Cornélio é "o primeiro estrangeiro que a Bíblia mostra recebendo o batismo"; o eunuco etíope (Atos 8) foi batizado antes. Corrigir nos próximos roteiros (Cornélio é o primeiro gentio cuja conversão abre a igreja aos gentios, Atos 10–11).
+
 ## Por que esta série (análise de 16/12/2026, dados em `analise/analise_soldados-crucificacao_2026-12-16.csv`, 49 vídeos)
 - **O soldado da lança é o tema mais forte.** "O destino do soldado que perfurou o lado de Jesus" (Vida Em Cristo, 104 mil inscritos), Short de 48 s: 4,4 milhões de views, 42× a base. Em espanhol, "El soldado que atravesó a Jesús… y terminó convertido por su sangre" (Historial Biblico), 1 min: 4 milhões. "El soldado que atravesó a Jesús tiene una estatua en el Vaticano" (Un Cristiano Inquieto), 73 s: 127 mil em 8 dias (15,9 mil por dia).
 - **O centurião que confessou tem engajamento altíssimo.** "Mystery of why the centurion confessed" (Momentum Minds), 2 min 38 s: 435 mil, 10% de engajamento. "The Roman centurion who said it first at the cross" (DailyScoop360, 3,7 mil inscritos): 155 mil, 41× a base. Longos sobre "o que o soldado viu ao pé da cruz" vão bem: Oraciones Ilustradas 1,36 milhão (59 min), Luz da Noite 169 mil (23 min).
@@ -63,13 +65,13 @@ Regra do Leandro: o Short sai às 12h e o longo do mesmo assunto sai logo em seg
 Marcar aqui ID e data de cada vídeo agendado.
 | # | Tipo | ID | Publicação (BRT) | Curto/médio | Vídeo relacionado |
 |---|---|---|---|---|---|
-| Short 1 | Short médio | pendente | 04/01/2027 12:00 | médio | Parte 1 |
-| Parte 1 | Longo | pendente | 04/01/2027 18:45 | — | — |
+| Short 1 | Short médio | UJVyxR9pu4g | 04/01/2027 12:00 | médio (45 s) | Parte 1 (ligar após 04/01 18h45) |
+| Parte 1 | Longo | MVOkx4G_PTY | 04/01/2027 18:45 | — (4 min 33 s) | — |
 | Short 2 | Short curto | pendente | 05/01/2027 12:00 | curto | Parte 1 |
 | Short 3 | Short médio | pendente | 06/01/2027 12:00 | médio | Parte 1 |
 | Short 4 | Short curto | pendente | 07/01/2027 12:00 | curto | Parte 1 |
-| Short 5 | Short médio | pendente | 08/01/2027 12:00 | médio | Parte 2 |
-| Parte 2 | Longo | pendente | 08/01/2027 18:45 | — | — |
+| Short 5 | Short médio | wgDFgaS331I | 08/01/2027 12:00 | médio (45 s) | Parte 2 (ligar após 08/01 18h45) |
+| Parte 2 | Longo | f-1J2X-KTeg | 08/01/2027 18:45 | — (4 min 4 s) | — |
 | Short 6 | Short curto | pendente | 09/01/2027 12:00 | curto | Parte 2 |
 | Short 7 | Short médio | pendente | 10/01/2027 12:00 | médio | Parte 2 |
 | Short 8 | Short | pendente | 22/03/2027 12:00 | — | Parte 3 |

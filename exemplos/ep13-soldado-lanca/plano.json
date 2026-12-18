@@ -1,0 +1,13 @@
+{
+ "1": ["ia1","ia4"],
+ "2": ["ia2"],
+ "3": ["ia3",{"text":"Quando chegaram a Jesus, ele já estava morto","sub":"João 19:33","bg":"ia3"}],
+ "4": ["ia4",{"text":"Um dos soldados furou o lado dele com uma lança, e logo saiu sangue e água","sub":"João 19:34","bg":"ia1"}],
+ "5": ["ia5",{"text":"Aquele que viu isso deu testemunho, e o testemunho dele é verdadeiro","sub":"João 19:35","bg":"ia5"}],
+ "6": ["ia6",{"text":"Nenhum dos seus ossos será quebrado","sub":"Salmo 34:20 · Êxodo 12:46","bg":"ia6"},{"text":"Olharão para aquele a quem traspassaram","sub":"Zacarias 12:10","bg":"ia6"}],
+ "7": ["ia7",{"text":"O nome Longino não está na Bíblia","sub":"Tradição: Evangelho de Nicodemos (Atos de Pilatos)","bg":"ia7"},"ia4"],
+ "8": ["ia8",{"text":"A cura dos olhos é lenda","sub":"Legenda Áurea, Idade Média","bg":"ia8"}],
+ "9": ["ia9"],
+ "10": ["ia10",{"text":"Três lugares dizem guardar a ponta da lança","sub":"Vaticano · Viena · Armênia","bg":"ia10"}],
+ "11": ["ia11","ia1"]
+}

@@ -225,7 +225,12 @@ Narração ElevenLabs (Nassif), imagens ElevenLabs 9:16, clipes Canva em s03 (Uz
 | 2027-01-03 12:00 | Ele só tocou na Arca da Aliança… e morreu (47 s) | _c84Zz2KanI | CxEv5NIoLsc (Arca da Aliança) | Histórias do AT |
 | 2027-01-05 12:00 | Por que não quebraram as pernas de Jesus? (42 s) | h7i5IycmwQ8 | MVOkx4G_PTY (Parte 1 soldados) | Soldados + Milagres e Ensinos |
 | 2027-01-06 12:00 | Os magos não foram à manjedoura (44 s, Dia de Reis) | LEos2qDd__0 | to9o72o4t9g (reis magos) | Milagres e Ensinos |
-| 2027-01-07 12:00 | A lança de Jesus está em 3 lugares? (42 s) | PENDENTE (Zapier throttled) | MVOkx4G_PTY | Soldados + Milagres e Ensinos |
+| 2027-01-07 12:00 | A lança de Jesus está em 3 lugares? (42 s) | 1y6zFrf1uCA (via Windsor) | MVOkx4G_PTY | Soldados + Milagres e Ensinos |
 - KlgYciWu3eQ: primeira versão do Short de 01/01 com legendas cortadas (texto do spec truncado em 200 caracteres, porque o `prompt` em `generations[]` do status do ElevenLabs vem cortado; o texto inteiro está em `media[].prompt`). Ficou privado e sem agendamento; fora da playlist. Pode ser apagado.
 - Análise do nicho (18/12): Uzá tocando na Arca tem demanda forte (Ophos, Short de 63 s, 332 mil views; Código das Escrituras, longo, 100 mil). "Magos não estavam na manjedoura" tem muitos Shorts pequenos (2 mil); entrou pela data (Dia de Reis). Anjo destruidor do Egito: pouca procura, entrou para levar ao longo dos anjos.
 - Grade: 01 a 08/01 coberta às 12h depois que o s07 subir. De 09/01 em diante, vazia.
+
+## Upload direto pelo Windsor (18/12/2026, pedido do Leandro)
+- Canal Fé em Fatos ligado ao Windsor (connector youtube, conta 223242 = biblicashistorias54@gmail.com, channel UCiJSllQhjklOnVJm_OXfLZQ). As contas 223182 (Histórias Bíblicas) e 223217 (Leandro Souza) são OUTROS canais: nunca usar.
+- Plano grátis do Windsor: 1 upload de YouTube por dia (zera à meia-noite do Pacífico). O Zapier dá ~5 uploads e depois "throttled" por um tempo.
+- Fila restante (Partes 3 e 4 + 10 Shorts de 09 a 18/01) em pipeline/fila_uploads_soldados.json; vídeos hospedados no main.

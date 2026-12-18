@@ -171,3 +171,7 @@ Fazer depois do upload no YouTube, pelo Meta Business Suite no Chrome (método d
 - **Carrossel ou post de imagem: 2 a 3 por semana** (ex.: terça, quinta, sábado às 19h), sempre no nicho: "5 curiosidades sobre…", "Complete o versículo", "Mito ou verdade?", resumo em 5 a 7 lâminas de um vídeo longo da semana, terminando com pergunta e "Vídeo completo no YouTube (link na bio)". Lâminas 1080x1350.
 - Toda legenda: gancho + referência bíblica + chamada para o YouTube (link na bio) + pergunta + "🎨 Imagens criadas com IA." quando houver imagem de IA + 3 a 5 hashtags do nicho. Indicar quando algo é tradição, e não Bíblia.
 - Conferir no Planner (business.facebook.com/latest/content_calendar) e registrar no historico.md, seção "Redes". Se o Chrome não estiver disponível, anotar em "Pendentes de redes" e avisar o Leandro.
+
+## Narração da série dos soldados (decisão do Leandro em 18/12/2026)
+- Narração pelo ElevenLabs (conta do Leandro), voz Nassif (`acdKA5HckGxoxxvy40dA`), modelo `eleven_v4`, `generations_count` 1. Antes de um lote, conferir os créditos (`account_get_usage`) e estimar (`estimate_only`). Baixar pelo `download_url` (elevenlabsusercontent.com) e salvar como `narracao_nassif.mp3` na pasta do vídeo.
+

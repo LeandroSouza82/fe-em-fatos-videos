@@ -1,0 +1,42 @@
+{
+ "headline": "O SOLDADO CEGO\\NQUE FOI CURADO?",
+ "loop": true,
+ "text": "Dizem que ele quase não enxergava. Até aquele dia. A história conta que o soldado da lança tinha a vista fraca. Quando ele furou o lado de Jesus, o sangue desceu pela lança e tocou os olhos dele, e ele passou a enxergar. Depois teria se convertido, deixado o exército e morrido como mártir. Inscreva-se no Fé em Fatos. Só que essa história não está na Bíblia. Ela aparece na Idade Média, num livro chamado Legenda Áurea. João conta apenas que um soldado furou o lado de Jesus e que saiu sangue e água. Nem o nome Longino está na Bíblia. Então, o que fazer com essa lenda? Saber separar. Porque",
+ "shots": [
+  {
+   "img": "ep13-soldado-lanca/img/ia8.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia4.jpg",
+   "motion": "zoom_out",
+   "focus": 0.45
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia1.jpg",
+   "motion": "zoom",
+   "focus": 0.3
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia7.jpg",
+   "motion": "pan_l",
+   "focus": 0.35
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia9.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia8.jpg",
+   "motion": "zoom_out",
+   "focus": 0.4
+  }
+ ]
+}

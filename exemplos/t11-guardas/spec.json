@@ -1,0 +1,35 @@
+{
+ "headline": "OS GUARDAS FICARAM\\NCOMO MORTOS",
+ "loop": true,
+ "text": "Soldados treinados caíram no chão. Era a madrugada do primeiro dia da semana. O túmulo de Jesus estava selado e vigiado por guardas. De repente, houve um grande terremoto. Um anjo do Senhor desceu do céu, removeu a pedra e sentou-se sobre ela. Inscreva-se no Fé em Fatos. Mateus diz que a aparência dele era como um relâmpago, e a roupa, branca como a neve. Os guardas tremeram de medo e ficaram como mortos. Homens armados, acostumados a vigiar, e mesmo assim não conseguiram ficar de pé. Muitos entendem que a pedra não foi tirada para Jesus sair, e sim para mostrar que o túmulo estava vazio. Naquela manhã,",
+ "shots": [
+  {
+   "img": "shorts/t11-guardas/clipA.mp4",
+   "w": 2
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id6.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id5.jpg",
+   "motion": "zoom_out",
+   "focus": 0.45
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id7.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/t11-guardas/clipA_rev.mp4",
+   "keep": true
+  }
+ ]
+}

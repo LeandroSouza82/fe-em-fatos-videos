@@ -1,0 +1,42 @@
+{
+ "headline": "A TERRA TREMEU\\NE ELE ENTENDEU",
+ "loop": true,
+ "text": "A terra tremeu, as rochas racharam, e ele entendeu. Mateus conta que, quando Jesus morreu, o véu do templo se rasgou de cima a baixo. A terra tremeu e as rochas se partiram. Os túmulos se abriram. Inscreva-se no Fé em Fatos. O centurião e os soldados que vigiavam Jesus viram o terremoto e tudo o que acontecia. Ficaram com muito medo. E disseram: verdadeiramente este era Filho de Deus. Eram homens acostumados à guerra e à morte. Mas nada os tinha preparado para aquela tarde, quando",
+ "shots": [
+  {
+   "img": "ep14-centuriao/img/ib5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep14-centuriao/img/ib3.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep14-centuriao/img/ib4.jpg",
+   "motion": "zoom",
+   "focus": 0.3
+  },
+  {
+   "img": "ep14-centuriao/img/ib1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep14-centuriao/img/ib6.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep14-centuriao/img/ib10.jpg",
+   "motion": "pan_l",
+   "focus": 0.6
+  },
+  {
+   "img": "ep14-centuriao/img/ib5.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

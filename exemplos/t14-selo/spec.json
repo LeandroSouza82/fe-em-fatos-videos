@@ -1,0 +1,42 @@
+{
+ "headline": "ELES SELARAM\\NO TÚMULO",
+ "loop": true,
+ "text": "Eles selaram a pedra para ninguém abrir. No sábado, os chefes dos sacerdotes e os fariseus foram até Pilatos. Disseram: aquele enganador falou que ressuscitaria depois de três dias. Mande vigiar o túmulo, para que os discípulos não roubem o corpo. Inscreva-se no Fé em Fatos. Pilatos respondeu: vocês têm uma guarda. Vão e vigiem como entenderem. Então eles selaram a pedra e deixaram os guardas lá. Está em Mateus vinte e sete. Quem mais se preocupou com a promessa da ressurreição não foram os discípulos, que estavam escondidos. Foram os inimigos de Jesus. Por isso, naquele sábado,",
+ "shots": [
+  {
+   "img": "ep16-guardas-tumulo/img/id3.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id2.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id1.jpg",
+   "motion": "pan_r",
+   "focus": 0.4
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id4.jpg",
+   "motion": "zoom_out",
+   "focus": 0.55
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id3.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id3.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

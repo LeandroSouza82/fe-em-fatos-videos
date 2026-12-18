@@ -1,0 +1,42 @@
+{
+ "headline": "SALVE, REI\\NDOS JUDEUS",
+ "loop": true,
+ "text": "Eles se ajoelharam diante dele. Mas era zombaria. No pretório, os soldados do governador reuniram a coorte inteira em volta de Jesus. Tiraram a roupa dele e o vestiram com um manto vermelho, como se fosse o manto de um rei. Fizeram uma coroa de espinhos e puseram na cabeça dele, e um caniço na mão direita, como um cetro. Inscreva-se no Fé em Fatos. Depois diziam: salve, rei dos judeus. Era uma piada de soldados. Mas Mateus, Marcos e João contam a cena com cuidado, porque os leitores sabiam quem era o rei de verdade. Naquela manhã, sem saber,",
+ "shots": [
+  {
+   "img": "ep15-soldados-cruz/img/ic3.jpg",
+   "motion": "zoom",
+   "focus": 0.72
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic2.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic3.jpg",
+   "motion": "zoom_out",
+   "focus": 0.3
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic8.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic6.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic3.jpg",
+   "motion": "pan_l",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic3.jpg",
+   "motion": "zoom_out",
+   "focus": 0.72
+  }
+ ]
+}

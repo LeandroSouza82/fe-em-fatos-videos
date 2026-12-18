@@ -1,0 +1,13 @@
+{
+ "1": ["ic1","ic7"],
+ "2": ["ic2"],
+ "3": ["ic3",{"text":"Salve, rei dos judeus","sub":"Mateus 27:27-31","bg":"ic3"}],
+ "4": ["ic4",{"text":"Obrigaram Simão de Cirene a carregar a cruz","sub":"Marcos 15:21","bg":"ic4"}],
+ "5": ["ic5",{"text":"Ele provou e não quis beber","sub":"Marcos 15:23 · Mateus 27:34","bg":"ic5"}],
+ "6": ["ic6",{"text":"Pai, perdoa-lhes, porque não sabem o que fazem","sub":"Lucas 23:34","bg":"ic6"}],
+ "7": ["ic7",{"text":"Repartiram entre si as minhas vestes e sobre a minha túnica lançaram sortes","sub":"Salmo 22:18 · João 19:24","bg":"ic11"},"ic1"],
+ "8": ["ic8",{"text":"E, sentados, o guardavam ali","sub":"Mateus 27:36","bg":"ic8"}],
+ "9": ["ic9",{"text":"Está consumado","sub":"João 19:30","bg":"ic6"}],
+ "10": ["ic10",{"text":"A Bíblia não diz o nome nem o fim desses soldados","sub":"Os finais terríveis da internet são inventados","bg":"ic10"}],
+ "11": ["ic11","ic10"]
+}

@@ -1,0 +1,42 @@
+{
+ "headline": "QUANTOS SOLDADOS\\NCRUCIFICARAM JESUS?",
+ "loop": true,
+ "text": "A Bíblia deixa uma pista do número exato. Ela não diz quantos soldados estavam no Calvário. Mas João dezenove conta que eles dividiram as roupas de Jesus em quatro partes, uma para cada soldado. Inscreva-se no Fé em Fatos. Quatro partes, quatro soldados. E isso combina com outro texto: em Atos doze, o apóstolo Pedro é vigiado por grupos de quatro soldados. Antes da cruz, no pretório, era diferente: Mateus diz que a coorte inteira se reuniu para zombar de Jesus, centenas de homens. Mas no Calvário, quem ficou foram quatro. E é por causa de uma túnica que",
+ "shots": [
+  {
+   "img": "ep15-soldados-cruz/img/ic1.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic7.jpg",
+   "motion": "zoom_out",
+   "focus": 0.45
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic8.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic2.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic10.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic11.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic1.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

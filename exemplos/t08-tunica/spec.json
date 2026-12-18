@@ -1,0 +1,40 @@
+{
+ "headline": "A TÚNICA QUE ELES\\NNÃO RASGARAM",
+ "loop": true,
+ "text": "Eles dividiram tudo. Menos uma peça. Depois de crucificar Jesus, os quatro soldados repartiram as roupas dele em quatro partes, uma para cada um. Mas a túnica era sem costura, tecida de alto a baixo numa peça só. Inscreva-se no Fé em Fatos. Então eles disseram: não vamos rasgá-la, vamos tirar a sorte para ver de quem será. João conta isso no capítulo dezenove. E repare: cerca de mil anos antes, o Salmo vinte e dois já dizia: repartiram entre si as minhas vestes e sobre a minha túnica lançaram sortes. Os soldados não sabiam disso. Eles só queriam uma roupa boa. Mas, naquela tarde,",
+ "shots": [
+  {
+   "img": "shorts/t08-tunica/clipA.mp4",
+   "w": 2
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic7.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic1.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic10.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic11.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/t08-tunica/clipA_rev.mp4",
+   "keep": true
+  }
+ ]
+}

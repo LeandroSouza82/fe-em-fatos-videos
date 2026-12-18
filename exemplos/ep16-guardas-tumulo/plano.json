@@ -1,0 +1,13 @@
+{
+ "1": ["id1","id6"],
+ "2": ["id2",{"text":"Depois de três dias ressuscitarei","sub":"Mateus 27:63","bg":"id2"}],
+ "3": ["id2",{"text":"Vocês têm uma guarda. Vão e vigiem como entenderem","sub":"Mateus 27:65","bg":"id1"}],
+ "4": ["id3",{"text":"Selaram a pedra e deixaram a guarda","sub":"Mateus 27:66","bg":"id3"}],
+ "5": ["id4"],
+ "6": ["id5",{"text":"Houve um grande terremoto","sub":"Mateus 28:2","bg":"id5"}],
+ "7": ["id6",{"text":"Os guardas tremeram e ficaram como mortos","sub":"Mateus 28:4","bg":"id6"}],
+ "8": ["id7",{"text":"Ele não está aqui; ressuscitou, como tinha dito","sub":"Mateus 28:6","bg":"id7"},"id9"],
+ "9": ["id9","id2"],
+ "10": ["id1",{"text":"Digam: os discípulos vieram de noite e o roubaram enquanto dormíamos","sub":"Mateus 28:13","bg":"id2"},{"text":"Se estavam dormindo, como sabiam quem levou o corpo?","sub":"","bg":"id1"},"id6"],
+ "11": ["id4","id7"]
+}

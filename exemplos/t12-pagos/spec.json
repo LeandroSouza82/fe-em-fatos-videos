@@ -1,0 +1,42 @@
+{
+ "headline": "PAGOS PARA\\NMENTIR",
+ "loop": true,
+ "text": "Eles receberam muito dinheiro para contar uma história. Depois do terremoto, alguns guardas foram à cidade e contaram aos chefes dos sacerdotes tudo o que tinha acontecido. Os líderes se reuniram e deram muito dinheiro aos soldados. Inscreva-se no Fé em Fatos. A ordem era: digam que os discípulos vieram de noite e roubaram o corpo enquanto vocês dormiam. E se o governador souber, nós o convenceremos. Está em Mateus vinte e oito. Mas repare: se estavam dormindo, como sabiam quem levou o corpo? Mateus diz que essa história se espalhou e ainda era contada quando ele escreveu. Tudo porque",
+ "shots": [
+  {
+   "img": "ep16-guardas-tumulo/img/id6.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id2.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id1.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id7.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id4.jpg",
+   "motion": "zoom",
+   "focus": 0.55
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id9.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id6.jpg",
+   "motion": "zoom_out",
+   "focus": 0.4
+  }
+ ]
+}

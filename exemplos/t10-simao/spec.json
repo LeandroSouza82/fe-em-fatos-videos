@@ -1,0 +1,42 @@
+{
+ "headline": "OBRIGADO A CARREGAR\\NA CRUZ DE JESUS",
+ "loop": true,
+ "text": "Ele só estava chegando do campo. Simão, um homem de Cirene, no norte da África, entrava em Jerusalém naquela manhã. Os soldados o pararam e o obrigaram a carregar a cruz de Jesus. Um soldado romano podia obrigar qualquer pessoa a carregar uma carga. Inscreva-se no Fé em Fatos. Marcos faz questão de dizer o nome dos filhos dele: Alexandre e Rufo. Por que citar os filhos? Provavelmente porque os primeiros leitores conheciam os dois. Paulo, em Romanos dezesseis, manda saudação a um Rufo. Pode ser o mesmo, mas a Bíblia não confirma. Um homem que só passava por ali entrou para a história porque",
+ "shots": [
+  {
+   "img": "ep15-soldados-cruz/img/ic4.jpg",
+   "motion": "zoom",
+   "focus": 0.4
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia2.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic4.jpg",
+   "motion": "zoom_out",
+   "focus": 0.85
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic2.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic6.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic4.jpg",
+   "motion": "pan_l",
+   "focus": 0.5
+  },
+  {
+   "img": "ep15-soldados-cruz/img/ic4.jpg",
+   "motion": "zoom_out",
+   "focus": 0.4
+  }
+ ]
+}

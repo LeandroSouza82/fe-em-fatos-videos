@@ -1,0 +1,42 @@
+{
+ "headline": "PILATOS NÃO ACREDITOU\\NQUE ELE JÁ ESTAVA MORTO",
+ "loop": true,
+ "text": "Pilatos se espantou. E chamou o centurião. José de Arimateia, um homem importante do conselho, teve coragem e foi pedir o corpo de Jesus. Mas Pilatos achou estranho que ele já estivesse morto. Crucificados às vezes levavam dias para morrer. Inscreva-se no Fé em Fatos. Então Pilatos mandou chamar o oficial que tinha comandado a execução e perguntou se fazia tempo que Jesus tinha morrido. Só depois que o centurião confirmou, Pilatos entregou o corpo a José. Está em Marcos quinze. Foi a palavra de um soldado romano que encerrou o caso, no dia em que",
+ "shots": [
+  {
+   "img": "ep14-centuriao/img/ib7.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id2.jpg",
+   "motion": "zoom_out",
+   "focus": 0.75
+  },
+  {
+   "img": "ep14-centuriao/img/ib1.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep14-centuriao/img/ib7.jpg",
+   "motion": "pan_l",
+   "focus": 0.6
+  },
+  {
+   "img": "ep16-guardas-tumulo/img/id4.jpg",
+   "motion": "zoom",
+   "focus": 0.6
+  },
+  {
+   "img": "ep14-centuriao/img/ib10.jpg",
+   "motion": "zoom_out",
+   "focus": 0.6
+  },
+  {
+   "img": "ep14-centuriao/img/ib7.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

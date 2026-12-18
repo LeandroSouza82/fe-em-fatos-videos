@@ -1,0 +1,41 @@
+{
+ "headline": "O DESTRUIDOR QUE\\NPASSOU PELO EGITO",
+ "loop": true,
+ "text": "Um destruidor passou por todo o Egito. Deus mandou cada família de Israel matar um cordeiro e passar o sangue nos dois batentes e na parte de cima da porta. Ninguém podia sair de casa até de manhã. À meia-noite, morreram os primogênitos do Egito, do filho do Faraó ao filho do prisioneiro. Inscreva-se no Fé em Fatos. Mas Êxodo doze, versículo vinte e três, diz uma coisa curiosa: o Senhor passaria por cima daquela porta e não deixaria o destruidor entrar. Por isso a festa se chama Páscoa, que quer dizer passagem. Quem era esse destruidor? A Bíblia não dá nome. E o cordeiro, que não podia ter nenhum osso quebrado, séculos depois apontou para outra sexta-feira. Porque naquela noite,",
+ "shots": [
+  {
+   "img": "shorts/s02-destruidor/img/d1.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s02-destruidor/img/d2.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s02-destruidor/img/d3.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "shorts/s02-destruidor/img/d4.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s02-destruidor/img/d2.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia6.jpg",
+   "motion": "zoom",
+   "focus": 0.55
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia11.jpg",
+   "motion": "zoom",
+   "focus": 0.55
+  },
+  {
+   "img": "shorts/s02-destruidor/img/d1.jpg",
+   "motion": "zoom_out"
+  }
+ ]
+}

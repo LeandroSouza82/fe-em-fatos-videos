@@ -1,0 +1,35 @@
+{
+ "headline": "OS MAGOS NÃO FORAM\\NÀ MANJEDOURA",
+ "loop": true,
+ "text": "No presépio, os magos estão ao lado da manjedoura. Mas a Bíblia conta outra coisa. Mateus dois diz que eles entraram numa casa e viram o menino com Maria, sua mãe. Não fala em estábulo, nem em manjedoura. Quem foi à manjedoura, na noite do nascimento, foram os pastores, em Lucas dois. Inscreva-se no Fé em Fatos. E tem mais: Herodes mandou matar os meninos de até dois anos, conforme o tempo que tinha descoberto com os magos. Por isso muitos estudiosos acham que eles chegaram meses depois, talvez mais de um ano. Juntar todos na mesma cena é tradição, não texto bíblico. Então, da próxima vez que você montar o presépio, lembre:",
+ "shots": [
+  {
+   "img": "shorts/s06-magos/clipA.mp4",
+   "w": 2
+  },
+  {
+   "img": "shorts/s06-magos/img/m2.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s06-magos/img/m3.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "shorts/s06-magos/img/m4.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s06-magos/img/m1.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "shorts/s06-magos/img/m2.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "shorts/s06-magos/clipA_rev.mp4",
+   "keep": true
+  }
+ ]
+}

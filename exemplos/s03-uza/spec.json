@@ -1,0 +1,35 @@
+{
+ "headline": "ELE SÓ TOCOU\\NNA ARCA",
+ "loop": true,
+ "text": "Um homem só tentou segurar a Arca da Aliança. E caiu morto ali mesmo. O rei Davi estava levando a Arca para Jerusalém, com música e festa. Mas colocaram a Arca num carro de bois novo, como os filisteus tinham feito. Os bois tropeçaram. Uzá estendeu a mão e segurou a Arca, e Deus o feriu ali, ao lado dela. Inscreva-se no Fé em Fatos. A Lei mandava que a Arca fosse carregada nos ombros dos levitas, com varas, e que ninguém tocasse nela. Davi ficou com medo e deixou a Arca na casa de Obede-Edom. Por três meses, aquela casa foi abençoada. Da segunda vez, levaram do jeito certo. E nunca mais ninguém esqueceu o dia em que",
+ "shots": [
+  {
+   "img": "shorts/s03-uza/clipA.mp4",
+   "w": 2
+  },
+  {
+   "img": "shorts/s03-uza/img/u1.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s03-uza/img/u2.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "shorts/s03-uza/img/u3.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s03-uza/img/u4.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s03-uza/img/u1.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "shorts/s03-uza/clipA_rev.mp4",
+   "keep": true
+  }
+ ]
+}

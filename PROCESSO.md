@@ -173,5 +173,6 @@ Fazer depois do upload no YouTube, pelo Meta Business Suite no Chrome (método d
 - Conferir no Planner (business.facebook.com/latest/content_calendar) e registrar no historico.md, seção "Redes". Se o Chrome não estiver disponível, anotar em "Pendentes de redes" e avisar o Leandro.
 
 ## Narração da série dos soldados (decisão do Leandro em 18/12/2026)
+- O texto do Short (spec.json) tem que ser o texto inteiro narrado: no status do ElevenLabs, `generations[].prompt` vem cortado em 200 caracteres; use `media[].prompt` ou o texto original.
 - Narração pelo ElevenLabs (conta do Leandro), voz Nassif (`acdKA5HckGxoxxvy40dA`), modelo `eleven_v4`, `generations_count` 1. Antes de um lote, conferir os créditos (`account_get_usage`) e estimar (`estimate_only`). Baixar pelo `download_url` (elevenlabsusercontent.com) e salvar como `narracao_nassif.mp3` na pasta do vídeo.
 

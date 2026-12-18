@@ -1,0 +1,42 @@
+{
+ "headline": "POR QUE NÃO QUEBRARAM\\NAS PERNAS DE JESUS?",
+ "loop": true,
+ "text": "Os dois homens crucificados ao lado de Jesus tiveram as pernas quebradas. Jesus, não. Era véspera de um sábado especial, e os líderes não queriam corpos na cruz. Quebrar as pernas apressava a morte. Os soldados quebraram as do primeiro, depois as do segundo. Quando chegaram a Jesus, ele já estava morto. Inscreva-se no Fé em Fatos. João diz que isso aconteceu para cumprir a Escritura: nenhum dos seus ossos será quebrado. Está no Salmo trinta e quatro. E era a regra do cordeiro da Páscoa, em Êxodo doze: nenhum osso podia ser quebrado. Por isso, naquela tarde,",
+ "shots": [
+  {
+   "img": "ep13-soldado-lanca/img/ia3.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep14-centuriao/img/ib3.jpg",
+   "motion": "pan_r",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia4.jpg",
+   "motion": "zoom",
+   "focus": 0.45
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia5.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia6.jpg",
+   "motion": "zoom_out",
+   "focus": 0.55
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia11.jpg",
+   "motion": "pan_l",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia3.jpg",
+   "motion": "zoom_out",
+   "focus": 0.45
+  }
+ ]
+}

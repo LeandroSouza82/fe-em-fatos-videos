@@ -1,0 +1,40 @@
+{
+ "headline": "A LANÇA DE JESUS\\NESTÁ EM 3 LUGARES?",
+ "loop": true,
+ "text": "Três lugares dizem ter a ponta da mesma lança. No Vaticano, ela é guardada na Basílica de São Pedro, perto da estátua do soldado. Em Viena, na Áustria, a Lança Sagrada dos imperadores fica no Tesouro Imperial. E na Armênia, a catedral de Etchmiadzín guarda a sua. Inscreva-se no Fé em Fatos. A Bíblia só diz que um soldado furou o lado de Jesus com uma lança, em João dezenove, versículo trinta e quatro. Não diz o que aconteceu com ela depois. A lança de Viena foi analisada em dois mil e três, e o ferro foi datado por volta do século sete. Nenhum dos três lugares tem prova. E mesmo assim, até hoje,",
+ "shots": [
+  {
+   "img": "ep13-soldado-lanca/img/ia10.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia9.jpg",
+   "motion": "zoom",
+   "focus": 0.5
+  },
+  {
+   "img": "shorts/s07-lanca/img/l1.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "shorts/s07-lanca/img/l2.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia1.jpg",
+   "motion": "zoom",
+   "focus": 0.3
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia4.jpg",
+   "motion": "zoom_out",
+   "focus": 0.45
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia10.jpg",
+   "motion": "zoom_out",
+   "focus": 0.5
+  }
+ ]
+}

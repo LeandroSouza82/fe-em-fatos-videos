@@ -1,0 +1,36 @@
+{
+ "headline": "O ANO NOVO\\NDA BÍBLIA",
+ "loop": true,
+ "text": "O primeiro dia do ano, na Bíblia, não caía em janeiro. Quando o povo ainda era escravo no Egito, Deus disse a Moisés: este mês será para vocês o primeiro dos meses. Era o mês de Abibe, na primavera, o mês da Páscoa. O calendário de Israel recomeçou no dia em que eles saíram da escravidão. Inscreva-se no Fé em Fatos. Um ano depois, no primeiro dia desse mesmo mês, Moisés levantou o tabernáculo no deserto. O ano novo judaico que se comemora hoje, no outono, veio da tradição. Mas a lição ficou: na Bíblia, o ano começa com uma libertação. E o livro de Lamentações diz que as misericórdias de Deus se renovam a cada manhã. Então, antes de qualquer festa, lembre:",
+ "shots": [
+  {
+   "img": "shorts/s01-ano-novo/img/a1.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s01-ano-novo/img/a2.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "ep13-soldado-lanca/img/ia6.jpg",
+   "motion": "zoom",
+   "focus": 0.55
+  },
+  {
+   "img": "shorts/s01-ano-novo/img/a3.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s01-ano-novo/img/a4.jpg",
+   "motion": "zoom_out"
+  },
+  {
+   "img": "shorts/s01-ano-novo/img/a2.jpg",
+   "motion": "zoom"
+  },
+  {
+   "img": "shorts/s01-ano-novo/img/a1.jpg",
+   "motion": "zoom_out"
+  }
+ ]
+}

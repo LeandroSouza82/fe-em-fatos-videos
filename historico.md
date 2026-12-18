@@ -215,3 +215,17 @@ Narração ElevenLabs (voz Nassif), imagens ElevenLabs, clipes Canva. Todos priv
 | 2027-01-08 12:00 | Short médio (45 s, loop) | Um soldado romano disse primeiro | wgDFgaS331I | link do longo f-1J2X-KTeg na descrição |
 | 2027-01-08 18:45 | Longo (Parte 2, 4 min 4 s) | O centurião que viu Jesus morrer: por que ele mudou de lado? | f-1J2X-KTeg | capítulos; thumb "O CARRASCO QUE CONFESSOU" |
 Grade: de 01 a 03/01, 05 a 07/01 e de 09/01 em diante ainda não há Short às 12h.
+
+## Shorts de 01 a 07/01/2027 (18/12/2026, pedido do Leandro: nenhum dia sem Short)
+Narração ElevenLabs (Nassif), imagens ElevenLabs 9:16, clipes Canva em s03 (Uzá, VAHeEvy7uOM) e s06 (magos, VAHeEiRiUGo). Todos 12:00 BRT, private + publishAt, madeForKids false.
+| Data (BRT) | Short | ID | Leva para | Playlist |
+|---|---|---|---|---|
+| 2027-01-01 12:00 | O ano novo da Bíblia não começava em janeiro (48 s) | XQ-3fS3hXYM | mNe504bQo_c (Moisés contra o Faraó) | Histórias do AT |
+| 2027-01-02 12:00 | O destruidor que passou pelo Egito (49 s) | OkcadBkjy6A | _9eWfIAUb2U (anjos que destruíram) | Anjos da Bíblia |
+| 2027-01-03 12:00 | Ele só tocou na Arca da Aliança… e morreu (47 s) | _c84Zz2KanI | CxEv5NIoLsc (Arca da Aliança) | Histórias do AT |
+| 2027-01-05 12:00 | Por que não quebraram as pernas de Jesus? (42 s) | h7i5IycmwQ8 | MVOkx4G_PTY (Parte 1 soldados) | Soldados + Milagres e Ensinos |
+| 2027-01-06 12:00 | Os magos não foram à manjedoura (44 s, Dia de Reis) | LEos2qDd__0 | to9o72o4t9g (reis magos) | Milagres e Ensinos |
+| 2027-01-07 12:00 | A lança de Jesus está em 3 lugares? (42 s) | PENDENTE (Zapier throttled) | MVOkx4G_PTY | Soldados + Milagres e Ensinos |
+- KlgYciWu3eQ: primeira versão do Short de 01/01 com legendas cortadas (texto do spec truncado em 200 caracteres, porque o `prompt` em `generations[]` do status do ElevenLabs vem cortado; o texto inteiro está em `media[].prompt`). Ficou privado e sem agendamento; fora da playlist. Pode ser apagado.
+- Análise do nicho (18/12): Uzá tocando na Arca tem demanda forte (Ophos, Short de 63 s, 332 mil views; Código das Escrituras, longo, 100 mil). "Magos não estavam na manjedoura" tem muitos Shorts pequenos (2 mil); entrou pela data (Dia de Reis). Anjo destruidor do Egito: pouca procura, entrou para levar ao longo dos anjos.
+- Grade: 01 a 08/01 coberta às 12h depois que o s07 subir. De 09/01 em diante, vazia.

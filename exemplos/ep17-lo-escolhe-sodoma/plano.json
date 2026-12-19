@@ -1,0 +1,13 @@
+{
+ "1": ["id4","id9"],
+ "2": ["id1",{"text":"Abrão era muito rico em gado, em prata e em ouro","sub":"Gênesis 13:2","bg":"id1"}],
+ "3": ["id2",{"text":"Houve briga entre os pastores de Abrão e os pastores de Ló","sub":"Gênesis 13:7","bg":"id2"}],
+ "4": ["id3",{"text":"Não haja briga entre nós, porque somos irmãos","sub":"Gênesis 13:8","bg":"id3"}],
+ "5": ["id4",{"text":"Era toda bem regada, como o jardim do Senhor","sub":"Gênesis 13:10","bg":"id4"}],
+ "6": ["id5",{"text":"Os homens de Sodoma eram maus e grandes pecadores contra o Senhor","sub":"Gênesis 13:13","bg":"id5"}],
+ "7": ["id6",{"text":"Toda essa terra que você vê, eu darei a você e à sua descendência","sub":"Gênesis 13:15","bg":"id6"}],
+ "8": ["id7",{"text":"Levaram também Ló, que morava em Sodoma","sub":"Gênesis 14:12","bg":"id5"}],
+ "9": ["id8",{"text":"Nem um fio, nem uma correia de sandália","sub":"Gênesis 14:23","bg":"id8"}],
+ "10": ["id9",{"text":"O justo Ló, atormentado dia após dia","sub":"2 Pedro 2:7-8","bg":"id9"},"id7"],
+ "11": ["id3","id6"]
+}

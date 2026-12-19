@@ -274,5 +274,95 @@
    "fé em fatos"
   ],
   "id": null
+ },
+ {
+  "key": "ep17",
+  "file": "ep17-lo-escolhe-sodoma/ep17-lo-escolhe-sodoma.mp4",
+  "thumb": "ep17-lo-escolhe-sodoma/thumb.jpg",
+  "title": "Por que Ló escolheu Sodoma? A escolha que custou tudo",
+  "publish_at": "2027-01-19T21:45:00Z",
+  "link": null,
+  "playlists": [
+   "PLeStHeF82DKY"
+  ],
+  "desc": "Ló podia escolher qualquer terra e escolheu a planície de Sodoma. Veja, passo a passo, como ele foi de perto de Sodoma para dentro da cidade, o resgate feito por Abrão com 318 homens e por que o apóstolo Pedro chama Ló de justo.\n\nTextos: Gênesis 13; Gênesis 14:12-24; 2 Pedro 2:7-8.\n\nSérie \"Abraão, Ló e Sodoma\".",
+  "tags": [
+   "bíblia",
+   "abraão",
+   "ló",
+   "sodoma",
+   "gênesis",
+   "antigo testamento",
+   "fé em fatos",
+   "mulher de ló",
+   "história bíblica"
+  ],
+  "id": null
+ },
+ {
+  "key": "u01",
+  "file": "shorts/u01-lo-escolhe/u01-lo-escolhe.mp4",
+  "title": "Ló podia escolher qualquer terra… e escolheu Sodoma #shorts",
+  "publish_at": "2027-01-19T15:00:00Z",
+  "link": "{ep17}",
+  "playlists": [
+   "PLeStHeF82DKY"
+  ],
+  "desc": "Abrão deixou Ló escolher primeiro, e Ló foi armando as tendas até perto de Sodoma (Gênesis 13).\n\nSérie \"Abraão, Ló e Sodoma\".",
+  "tags": [
+   "bíblia",
+   "abraão",
+   "ló",
+   "sodoma",
+   "gênesis",
+   "antigo testamento",
+   "fé em fatos",
+   "shorts"
+  ],
+  "id": null
+ },
+ {
+  "key": "u02",
+  "file": "shorts/u02-correia/u02-correia.mp4",
+  "title": "Abraão recusou até uma correia de sandália #shorts",
+  "publish_at": "2027-01-20T15:00:00Z",
+  "link": "{ep17}",
+  "playlists": [
+   "PLeStHeF82DKY"
+  ],
+  "desc": "Depois de resgatar Ló, Abrão recusou os bens oferecidos pelo rei de Sodoma (Gênesis 14:21-24).\n\nSérie \"Abraão, Ló e Sodoma\".",
+  "tags": [
+   "bíblia",
+   "abraão",
+   "ló",
+   "sodoma",
+   "gênesis",
+   "antigo testamento",
+   "fé em fatos",
+   "shorts"
+  ],
+  "id": null
+ },
+ {
+  "key": "u03",
+  "file": "shorts/u03-quatro-reis/u03-quatro-reis.mp4",
+  "title": "Ló foi sequestrado por quatro reis #shorts",
+  "publish_at": "2027-01-21T15:00:00Z",
+  "link": "{ep17}",
+  "playlists": [
+   "PLeStHeF82DKY"
+  ],
+  "desc": "A guerra dos nove reis no vale de Sidim e a captura de Ló (Gênesis 14:1-16).\n\nSérie \"Abraão, Ló e Sodoma\".",
+  "tags": [
+   "bíblia",
+   "abraão",
+   "ló",
+   "sodoma",
+   "gênesis",
+   "antigo testamento",
+   "fé em fatos",
+   "shorts"
+  ],
+  "id": null
  }
 ]

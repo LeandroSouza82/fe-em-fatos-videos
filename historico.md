@@ -239,3 +239,5 @@ Narração ElevenLabs (Nassif), imagens ElevenLabs 9:16, clipes Canva em s03 (Uz
 - Parte 3 1glHXMSwbzc: enviada pela conversa ligada ao computador (Studio) em 18/12, sem agendamento; agendada por mim para 12/01/2027 18:45 BRT + playlists Soldados e Milagres.
 - Parte 4 36YPBLXb-SE: via Windsor, 15/01/2027 18:45 BRT, thumbnail + playlists.
 - Zapier continua "throttled" para upload desde 18/12 ~10:25 UTC. Faltam 10 Shorts (09 a 18/01).
+- 19/12 12:15 UTC (tentativa agendada pelo Zapier): subiram 5 Shorts, todos private + publishAt, madeForKids false, categoria 27, playlists Soldados + Milagres e Ensinos: t03 qEWaO5G8kD4 (09/01), t06 ijDZAELdK_4 (10/01), t07 RNzcJ0fKJz8 (11/01), t08 4hrPnLrgSw4 (12/01), t09 TQuuIJrDhrA (13/01). No 6º veio "throttled" de novo. Faltam t10–t14 (14 a 18/01); a tentativa diária do Windsor (20/12 08:10 UTC) segue.
+- Série Abraão, Ló e Sodoma: Parte 1 (ep17) e Shorts u01–u03 prontos (19, 20 e 21/01), na mesma fila, ainda sem upload. Antes de enviar, publicar os arquivos no main (ep17.mp4, u01.mp4, u02.mp4, u03.mp4).

@@ -234,3 +234,8 @@ Narração ElevenLabs (Nassif), imagens ElevenLabs 9:16, clipes Canva em s03 (Uz
 - Canal Fé em Fatos ligado ao Windsor (connector youtube, conta 223242 = biblicashistorias54@gmail.com, channel UCiJSllQhjklOnVJm_OXfLZQ). As contas 223182 (Histórias Bíblicas) e 223217 (Leandro Souza) são OUTROS canais: nunca usar.
 - Plano grátis do Windsor: 1 upload de YouTube por dia (zera à meia-noite do Pacífico). O Zapier dá ~5 uploads e depois "throttled" por um tempo.
 - Fila restante (Partes 3 e 4 + 10 Shorts de 09 a 18/01) em pipeline/fila_uploads_soldados.json; vídeos hospedados no main.
+
+## 19/12/2026 — uploads da série dos soldados
+- Parte 3 1glHXMSwbzc: enviada pela conversa ligada ao computador (Studio) em 18/12, sem agendamento; agendada por mim para 12/01/2027 18:45 BRT + playlists Soldados e Milagres.
+- Parte 4 36YPBLXb-SE: via Windsor, 15/01/2027 18:45 BRT, thumbnail + playlists.
+- Zapier continua "throttled" para upload desde 18/12 ~10:25 UTC. Faltam 10 Shorts (09 a 18/01).

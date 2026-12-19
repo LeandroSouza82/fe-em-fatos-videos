@@ -79,3 +79,12 @@ Marcar aqui ID e data de cada vídeo agendado.
 | Parte 4 | Longo | pendente | 24/03/2027 18:45 | — | — |
 | Short 11 | Short | pendente | 24/03/2027 12:00 | — | Parte 4 |
 Datas pedidas pelo Leandro (tarefa de 16/12): Short 1 12h + Parte 1 18h45 em 4/1; Short 5 12h + Parte 2 18h45 em 8/1; Partes 3 e 4 em 22/3 e 24/3 com os Shorts delas nos dias seguintes; os outros Shorts às 12h nos dias seguintes a cada parte. Todo vídeo vai para PLNOJCvEmvRak e PLMPAjvk6BUdk. Grade de janeiro conferida em 16/12: nenhum vídeo agendado em janeiro.
+
+### Controle (atualização 19/12/2026)
+| # | Tipo | ID | Publicação (BRT) |
+|---|---|---|---|
+| Short 4 (lança) | Short | 1y6zFrf1uCA | 07/01/2027 12:00 |
+| Short 2 (pernas) | Short | h7i5IycmwQ8 | 05/01/2027 12:00 |
+| Parte 3 | Longo | 1glHXMSwbzc | 12/01/2027 18:45 |
+| Parte 4 | Longo | 36YPBLXb-SE | 15/01/2027 18:45 |
+| Shorts 3, 6, 7, 8, 9, 10, 11, 12, 13, 14 | Short | pendentes de upload (fila em pipeline/fila_uploads_soldados.json) | 09 a 18/01/2027 12:00 |

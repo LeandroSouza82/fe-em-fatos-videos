@@ -276,3 +276,6 @@ Dados: `analise/analise_4cavaleiros_2026-12-20.csv` (30 vídeos).
 - Longos faltando na grade: sex 01/01, qua 06/01, sex 08/01 tem; seg 11/01, qua 13/01 (de 09/01 em diante só há 12/01 e 15/01).
 - Pendentes de upload: nenhum desta execução (t10–t14 seguem com a tarefa do Windsor).
 - Pendentes de redes: Reel do s16 (22/12 20h) e os anteriores não foram para Instagram/Facebook (o Chrome com o Meta Business Suite precisa do arquivo numa pasta do computador do Leandro). Arquivo do s16 em /home/claude/fe-em-fatos/shorts/s16-cavaleiro-morte/ (sessão na nuvem).
+
+### Fila soldados (Windsor diário)
+- 20/12 08:10 UTC: t10 LoIOw-PxiOk via Windsor (14/01 12h) + playlists Soldados e Milagres. Zapier ainda "throttled". Faltam t11–t14 (15 a 18/01); próxima tentativa 21/12 08:10 UTC.

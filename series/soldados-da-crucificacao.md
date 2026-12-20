@@ -92,4 +92,5 @@ Datas pedidas pelo Leandro (tarefa de 16/12): Short 1 12h + Parte 1 18h45 em 4/1
 | Short t07 (Pilatos) | Short | RNzcJ0fKJz8 | 11/01/2027 12:00 |
 | Short t08 (túnica) | Short | 4hrPnLrgSw4 | 12/01/2027 12:00 |
 | Short t09 (quantos soldados) | Short | TQuuIJrDhrA | 13/01/2027 12:00 |
-| Shorts t10, t11, t12, t13, t14 | Short | pendentes de upload (fila em pipeline/fila_uploads_soldados.json) | 14 a 18/01/2027 12:00 |
+| Short t10 (Simão de Cirene) | Short | LoIOw-PxiOk (Windsor) | 14/01/2027 12:00 |
+| Shorts t11, t12, t13, t14 | Short | pendentes de upload (fila em pipeline/fila_uploads_soldados.json) | 15 a 18/01/2027 12:00 |

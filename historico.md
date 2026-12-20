@@ -33,6 +33,7 @@ Temas já usados: não repetir. Ideias que ainda faltam: Enoque (andou com Deus 
 | 2026-12-10 | ZrKpK5FiS14 | Mistérios do Armagedom: O Que Está Por Vir? | Como será a batalha do Armagedom? O que a Bíblia diz | idem (Studio), título inspirado nos mais vistos do nicho |
 | 2026-12-10 | iImWCOgl8WU | Você lembra da Guerra no Céu? Azazel teve um papel crucial nesse conflito". | Azazel: o anjo caído que ensinou segredos proibidos | idem (Studio). Short animado vn09lbvO3hk agendado 2026-12-21 12h (feito em 2026-12-13) |
 | 2026-12-13 | lxL7QUDhQuQ | Por que a mulher de Ló virou estátua de sal? O detalhe que quase ninguém percebe | Mulher de Ló: por que Jesus mandou lembrar dela? | título, descrição, tags, thumbnail nova "NÃO OLHE PARA TRÁS" (API), comentário com pergunta (já estava na playlist Histórias do AT). Short animado MWCLkg3QxvM agendado 2026-12-16 12h |
+| 2026-12-20 | plFrl4s5-Ik | O Enigma dos 4 Cavaleiros: A Verdade Oculta. | Os 4 cavaleiros do Apocalipse: o que cada cavalo significa? | título, descrição (Bíblia x interpretação, links), +4 tags, thumbnail "O ÚLTIMO TEM NOME" com círculo no cavaleiro pálido (Studio; encerrou o Teste A/B antigo), comentário com pergunta. Short s16 IYdw1w4ka0c agendado 2026-12-22 20h |
 | 2026-12-16 | rejD4I7fkLQ | As 7 Trombetas do Apocalipse | As 7 trombetas do Apocalipse: o que acontece em cada uma? | título, descrição com capítulos, thumbnail "O CÉU AVISOU 7 VEZES" (Studio, encerrou o Teste A/B antigo), comentário com pergunta. Short animado gU5z36xQuwA agendado 2026-12-20 20h |
 Shorts de ressurreição ainda não feitos para: Filho Pródigo, Enoque, Sodoma, Arrebatamento, Dor, Armagedom (Azazel feito em 13/12). A tarefa de domingo/quarta faz 1 por execução. Fila de ressurreição de vídeos: acabou a lista fixa; próximas pelo pior desempenho (ex.: OTgdh3CbZ_M Davi e Golias, CYoC2ENUjOw Enoque/anjos, rejD4I7fkLQ 7 Trombetas, plFrl4s5-Ik 4 Cavaleiros, KccYQtGkagc Lúcifer).
 
@@ -241,3 +242,37 @@ Narração ElevenLabs (Nassif), imagens ElevenLabs 9:16, clipes Canva em s03 (Uz
 - Zapier continua "throttled" para upload desde 18/12 ~10:25 UTC. Faltam 10 Shorts (09 a 18/01).
 - 19/12 12:15 UTC (tentativa agendada pelo Zapier): subiram 5 Shorts, todos private + publishAt, madeForKids false, categoria 27, playlists Soldados + Milagres e Ensinos: t03 qEWaO5G8kD4 (09/01), t06 ijDZAELdK_4 (10/01), t07 RNzcJ0fKJz8 (11/01), t08 4hrPnLrgSw4 (12/01), t09 TQuuIJrDhrA (13/01). No 6º veio "throttled" de novo. Faltam t10–t14 (14 a 18/01); a tentativa diária do Windsor (20/12 08:10 UTC) segue.
 - Série Abraão, Ló e Sodoma: Parte 1 (ep17) e Shorts u01–u03 prontos (19, 20 e 21/01), na mesma fila, ainda sem upload. Antes de enviar, publicar os arquivos no main (ep17.mp4, u01.mp4, u02.mp4, u03.mp4).
+
+## Execução de 2026-12-20 (domingo, 2h)
+Calendário já coberto: Short das 12h todo dia até 13/01 e longos em 21, 23, 25, 28 e 30/12. Feito: Vídeo relacionado, comentários, revisão, ressurreição dos 4 Cavaleiros + 1 Short.
+| Data (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-22 20:00 | Short curto (28 s, 1 clipe Canva h3max cortado em 4 planos + Fenrir, loop; ressurreição) | O cavaleiro do cavalo amarelo tinha nome… e alguém o seguia (Ap 6:8) | IYdw1w4ka0c | link do longo plFrl4s5-Ik na descrição; Vídeo relacionado ligado; playlist Apocalipse e Fim dos Tempos; spec em exemplos/s16-cavaleiro-morte |
+- Upload pelo YouTube Studio no navegador do app (fetch do raw → input do diálogo → fechar → metadados e publishAt pela API). Conferido: private, publishAt 2026-12-22T23:00:00Z, madeForKids false.
+- Vídeo relacionado ligado hoje: HQogTS-BN2s → fsQx55kV1n4; yPySZJzPizM, d9fhNg7ylOc, d5u_FP3UF_Y, OkcadBkjy6A → _9eWfIAUb2U; APR9BnD81YY, GbkS15C6LZ0, _c84Zz2KanI → CxEv5NIoLsc; XQ-3fS3hXYM → mNe504bQo_c; IYdw1w4ka0c → plFrl4s5-Ik (todos conferidos recarregando a página).
+- Comentários do canal: pergunta em fsQx55kV1n4, _9eWfIAUb2U, CxEv5NIoLsc, plFrl4s5-Ik; chamada para o longo em MWCLkg3QxvM, HQogTS-BN2s, yPySZJzPizM, APR9BnD81YY, d5u_FP3UF_Y. Não fixados (fixar é só no Studio).
+- Aprendizado (Studio): o botão Save fica fora da tela (layout mais largo que a janela). Clique por JS no #save NÃO salva. O que funciona: escolher o vídeo no seletor por JS, `scrollIntoView` no `ytcp-button#save`, tirar um screenshot (o 1º sai preto), clicar na coordenada (918,99) e esperar ~7 s antes de sair da página. Clicar em (918,98) sem rolar acerta "Undo changes". Sempre conferir recarregando.
+- Main: os arquivos t10–t14/ep15/ep16/s07 continuam lá de propósito (a tarefa "Fila soldados: Windsor diário" de 20/12 08:10 UTC precisa deles e limpa o main quando terminar). Só os meus arquivos desta execução foram removidos (main voltou para 187f845).
+
+### Análise do nicho: 4 cavaleiros do Apocalipse (2026-12-20)
+Dados: `analise/analise_4cavaleiros_2026-12-20.csv` (30 vídeos).
+- Demanda forte e recente: animação vertical de 66 s "o que fazer quando eles chegarem" (Roks, 27,7 mil inscritos) 249 mil views (9× a base); longo de 40 min "Quem são, onde estão e o que ainda vai acontecer" (Além do Versículo, 1 mil inscritos) 65 mil (62×).
+- Ângulo que rende em Shorts de canal pequeno: "só um tem nome" (Entra na Bíblia, 62 inscritos, 2,5 mil = 40×) e "o 4º cavaleiro se chama Morte" (Lumiar Studioss, 598 views/dia, 7×). Foi a inspiração do Short s16 (título e texto próprios).
+- Saturado/evitar: alarmismo de pregador ("já estão entre nós", "o que vem agora é assustador") e anime/série com o mesmo nome (Nanatsu, Supernatural) poluem a busca.
+- Título do longo ressuscitado seguiu o padrão "palavra-chave no começo + pergunta"; o debate "cavalo branco: Cristo ou engano?" (Sagas Bíblicas, 13×) virou a pergunta do comentário.
+
+### Desempenho (Analytics 01–19/12, dados até ~17/12; API em 20/12 2h)
+- Canal: 108 inscritos (94 em 16/12). 08–17/12: 9.935 views, +82 / −7 inscritos. Origem: Shorts 9.284, busca 417, canal 69, RELATED_VIDEO 67, inscritos 63, tela final 2, SHORTS_CONTENT_LINKS 1.
+- Inscritos por vídeo: 12 apóstolos 6a0ZTGZgzyg +15; Ló (ressurreição, curto 18 s) MWCLkg3QxvM +13 (850 views, 93%); Noé jrzORQkv1m8 +12 (1.434, 109%); 4 anjos BqviWUNGTq4 +8; Golias 3YhR4izYNiU +8 (65%); Gadareno +7; anjos presos +6.
+- Curtos (até 30 s): MWCLkg3QxvM 93%/+13, yPySZJzPizM 87%/0 (209 views), HQogTS-BN2s 81%/0 (174), etEFPC8-EsE 106%/+4, fADz8m8Lc6s 110%/+6. Médios (40–66 s): Noé 109%/+12, apóstolos 88%/+15, 4 anjos 84%/+8, Nefilins 104%/+1, Golias 65%/+8, Gadareno 60%/+7, Mar Vermelho 51%/+4. Curtos seguram mais % assistido; médios com lista/número concreto trazem mais inscritos. Comparação formal a partir de 27/12.
+- Longos: Ló 91 views (42%), C6Bei 12, Nefilins 12, Babel 6 (57%), anjos destruidores 3, Golias 5 (12%), Arca 1. RELATED_VIDEO nos 12 longos consultados: 65 views; SHORTS_CONTENT_LINKS: 1. Os longos continuam quase sem tráfego; o Vídeo relacionado só foi ligado em vários Shorts agora.
+- Melhor que a média (repetir): pergunta concreta com número (Noé, apóstolos), mulher de Ló, anjos. Pior: Shorts de Babel e do anjo da espada (sem inscritos).
+
+### Pendentes (para quarta 23/12)
+- Vídeo relacionado: kql83ttGnRM e idQocJx_G-c → RDlFNwHZpAg (após 21/12 18h45; a tarefa de 21/12 22:10 UTC também faz); gwkHPF2mkIE e vrlxGOvgePQ → to9o72o4t9g (após 23/12 18h45); 1548qg2EG24, NoytHMulJ3w, 1s0At6iWCvc → 3GQYJTht-nU (após 25/12); 3enPUb5KOj4 → I90n8MygvtQ (após 28/12); 4q9-cDbAL_A → 0N4TA-Xomto (após 30/12); h7i5IycmwQ8, UJVyxR9pu4g, 1y6zFrf1uCA → MVOkx4G_PTY (após 04/01); wgDFgaS331I → f-1J2X-KTeg (após 08/01); LEos2qDd__0 → to9o72o4t9g. Sem longo do tema: 6a0ZTGZgzyg, jrzORQkv1m8, gU5z36xQuwA já ligado.
+- Comentários: chamada nos Shorts gU5z36xQuwA (após 20/12 20h), vn09lbvO3hk (após 21/12), GbkS15C6LZ0 (após 20/12 12h), IYdw1w4ka0c (após 22/12 20h); pergunta em RDlFNwHZpAg (a tarefa de 21/12 já faz e fixa).
+- Tela final, card e thumbnail B nos longos 3GQYJTht-nU, I90n8MygvtQ, 0N4TA-Xomto; thumbnail B no _9eWfIAUb2U.
+- Série profetas: faltam 8 Shorts (5 João Batista, 6 Zacarias, 9 Samuel, 8 Jeremias, 10 Urias, 11 Ezequiel, 12 Amós, 13 Daniel). Só podem sair depois de 25/12 (P2), 28/12 (P1) e 30/12 (P3). Grade de 20h livre a partir de 26/12 (exceto 26/12, que já tem 1548qg2EG24).
+- Longos faltando na grade: sex 01/01, qua 06/01, sex 08/01 tem; seg 11/01, qua 13/01 (de 09/01 em diante só há 12/01 e 15/01).
+- Pendentes de upload: nenhum desta execução (t10–t14 seguem com a tarefa do Windsor).
+- Pendentes de redes: Reel do s16 (22/12 20h) e os anteriores não foram para Instagram/Facebook (o Chrome com o Meta Business Suite precisa do arquivo numa pasta do computador do Leandro). Arquivo do s16 em /home/claude/fe-em-fatos/shorts/s16-cavaleiro-morte/ (sessão na nuvem).

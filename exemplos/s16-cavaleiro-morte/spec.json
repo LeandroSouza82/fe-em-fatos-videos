@@ -1,0 +1,28 @@
+{
+ "headline": "SÓ ESTE CAVALEIRO\\NTEM NOME",
+ "loop": true,
+ "text": "O Cordeiro abre os selos, e quatro cavalos saem. O branco, com um arco e uma coroa. O vermelho, com uma grande espada. O preto, com uma balança na mão. Inscreva-se no Fé em Fatos. Mas o quarto é diferente. O cavalo é amarelo, pálido. E o cavaleiro tem nome: Morte. E atrás dele vinha o Hades, o mundo dos mortos. Está em Apocalipse seis. E tudo começa quando",
+ "shots": [
+  {
+   "img": "shorts/s16-cavaleiro-morte/c1.mp4",
+   "w": 4.0
+  },
+  {
+   "img": "shorts/s16-cavaleiro-morte/c2.mp4",
+   "w": 2.8
+  },
+  {
+   "img": "shorts/s16-cavaleiro-morte/c3.mp4",
+   "w": 6.2
+  },
+  {
+   "img": "shorts/s16-cavaleiro-morte/c4.mp4",
+   "w": 12.5
+  },
+  {
+   "img": "shorts/s16-cavaleiro-morte/c5.mp4",
+   "w": 2.3,
+   "keep": true
+  }
+ ]
+}

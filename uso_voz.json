@@ -1,5 +1,5 @@
 {
- "2026-12": 67737,
+ "2026-12": 68085,
  "log": [
   {
    "mes": "2026-12",
@@ -2178,6 +2178,72 @@
    "chars": 461,
    "item": "ep14-centuriao cena 10",
    "quando": "2026-12-16T15:55:38"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 48,
+   "item": "s16-cavaleiro-morte-f00",
+   "quando": "2026-12-20T02:30:30"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 34,
+   "item": "s16-cavaleiro-morte-f01",
+   "quando": "2026-12-20T02:30:31"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 34,
+   "item": "s16-cavaleiro-morte-f02",
+   "quando": "2026-12-20T02:30:32"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 32,
+   "item": "s16-cavaleiro-morte-f03",
+   "quando": "2026-12-20T02:30:33"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s16-cavaleiro-morte-f04",
+   "quando": "2026-12-20T02:30:33"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 25,
+   "item": "s16-cavaleiro-morte-f05",
+   "quando": "2026-12-20T02:30:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s16-cavaleiro-morte-f06",
+   "quando": "2026-12-20T02:30:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 30,
+   "item": "s16-cavaleiro-morte-f07",
+   "quando": "2026-12-20T02:30:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 47,
+   "item": "s16-cavaleiro-morte-f08",
+   "quando": "2026-12-20T02:30:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 24,
+   "item": "s16-cavaleiro-morte-f09",
+   "quando": "2026-12-20T02:30:36"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 20,
+   "item": "s16-cavaleiro-morte-f10",
+   "quando": "2026-12-20T02:30:37"
   }
  ]
 }

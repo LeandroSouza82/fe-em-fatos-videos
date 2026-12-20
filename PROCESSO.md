@@ -26,6 +26,15 @@ Antes de escolher o tema e escrever QUALQUER roteiro (longo ou Short), analise o
 3. Use como referência: prefira histórias e perguntas que estão dando muita view e que o Fé em Fatos ainda não fez; copie o padrão (gancho, tipo de título, duração, estilo de thumbnail), nunca o texto, o título exato ou as imagens.
 4. Registre o resumo no `historico.md`, seção "Análise do nicho", com a data, e diga no roteiro qual vídeo de referência inspirou o tema.
 
+## Regras de título e tema (decisão do Leandro em 20/12/2026, depois da queda de views de 16 a 19/12)
+Dados: os Shorts que passaram de 500 views tinham pergunta concreta com número ou resposta surpreendente (Noé "não foram 40 dias" 1.436; 4 anjos 1.251; Golias "2 ou 3 metros" 813; 12 apóstolos "a Bíblia só conta 2" 919; 185 mil soldados 739) e foram salvos 4 a 6 vezes cada. Os de título vago ("O que Deus disse em Babel?" 172, "O que Davi viu" 233, "A Arca sumiu?" 35) foram salvos 0 ou 1 vez.
+1. **Título e gancho sempre concretos:** número, nome do personagem ou contradição ("A Bíblia tem duas respostas", "Não foram 40 dias", "Uzá só tocou na Arca… e morreu"). Proibido título que só sugere mistério sem dizer o que a pessoa vai descobrir ("O que ele viu", "Ele construiu…", "Um soldado disse primeiro"). Teste: lendo só o título, dá para saber de quem e do que é a história? Se não, reescreva. Todo número do título precisa estar na Bíblia e citado na descrição.
+2. **Continuações dos temas que já deram certo** entram antes de temas novos: perguntas com número (Jonas: quantos dias no peixe; Matusalém: 969 anos; Caim: com quem casou; Golias; Noé), listas ("como morreu cada…", "os 12…") e anjos com número (os 4 anjos do Eufrates, os 7 anjos das trombetas, os 185 mil).
+3. **Preferir o Short médio (40 a 60 s) com lista ou número:** traz mais inscritos e mais salvamentos. O curto (20 a 30 s) fica para histórias de uma cena só. A alternância curto/médio continua só até a comparação de 27/12.
+4. **Pedir para salvar:** na última cena dos longos e no fim dos Shorts de lista, uma frase curta ("Salve para consultar depois" / "Salve para mostrar no estudo bíblico"), sem substituir o "Inscreva-se".
+5. Em toda execução, antes de produzir, revise também os títulos dos Shorts JÁ agendados que ainda não saíram e reescreva os vagos (videos.update com part=snippet, mantendo descrição, tags, categoria e idiomas).
+6. Na revisão de desempenho, anote também os salvamentos (`videosAddedToPlaylists`) e os compartilhamentos (`shares`) por vídeo.
+
 ## Vídeo longo (4 a 5 min)
 1. Escreva `epNN-tema/roteiro.md` com cerca de 11 cenas, cada uma no formato `## Cena NN — Título`, com 550 a 750 palavras no total:
    - Gancho forte na cena 1, prometendo uma resposta no final.

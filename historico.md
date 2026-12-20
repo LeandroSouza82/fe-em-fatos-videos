@@ -279,3 +279,19 @@ Dados: `analise/analise_4cavaleiros_2026-12-20.csv` (30 vídeos).
 
 ### Fila soldados (Windsor diário)
 - 20/12 08:10 UTC: t10 LoIOw-PxiOk via Windsor (14/01 12h) + playlists Soldados e Milagres. Zapier ainda "throttled". Faltam t11–t14 (15 a 18/01); próxima tentativa 21/12 08:10 UTC.
+
+## Ajuste de 20/12/2026 (manhã, pedido do Leandro: "as visualizações caíram")
+- Diagnóstico: views por dia caíram de 1.100–1.600 (11 a 14/12) para 841 (16/12) e 559 (17/12). Os Shorts bons pararam de crescer depois de 3 ou 4 dias (normal no feed) e os novos de título vago não pegaram (Babel 172, anjo da espada 233, Arca sumiu 35). Salvamentos: vencedores 4 a 6 cada; vagos 0 ou 1. Regras novas no PROCESSO.md ("Regras de título e tema").
+- Títulos reescritos (agendados, ainda não publicados):
+  - GbkS15C6LZ0: "O ídolo caiu sozinho diante da Arca" → "O ídolo caiu 2 vezes diante da Arca da Aliança"
+  - vn09lbvO3hk: "O anjo caído preso sob as pedras no deserto" → "Azazel: o anjo caído amarrado e enterrado sob pedras"
+  - idQocJx_G-c: "Ele construiu a própria forca" → "Hamã ergueu uma forca de 22 metros… e morreu nela" (descrição: Ester 5:14)
+  - vrlxGOvgePQ: "O presente dos magos que apontava para a cruz" → "A mirra dos magos voltou no enterro de Jesus"
+  - ajwFCGrVPYA: "O que os anjos viram em Sodoma naquela noite?" → "2 anjos cegaram uma multidão inteira em Sodoma"
+  - OkcadBkjy6A: "O destruidor que passou pelo Egito" → "Por que o destruidor pulou as casas com sangue na porta?"
+  - _c84Zz2KanI: "Ele só tocou na Arca da Aliança… e morreu" → "Uzá só tocou na Arca da Aliança… e morreu"
+  - UJVyxR9pu4g: "O soldado que furou o lado de Jesus" → "Sangue e água: o soldado que furou o lado de Jesus"
+  - wgDFgaS331I: "Um soldado romano disse primeiro" → "O carrasco romano que disse: este era o Filho de Deus"
+  - ijDZAELdK_4: "O terremoto que fez o centurião tremer" → "Jesus morreu e a terra tremeu: até túmulos se abriram"
+  - 4hrPnLrgSw4: "A túnica que os soldados não rasgaram" → "4 soldados tiraram a sorte pela túnica de Jesus"
+  (todos mantêm "#shorts"; o arquivo dos Shorts e o agendamento não mudaram)

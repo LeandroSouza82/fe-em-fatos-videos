@@ -18,3 +18,9 @@
 | Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
 |---|---|---|---|---|
 | Facebook | Reel "Por que Jesus mandou lembrar da mulher de Ló?" (https://www.facebook.com/reel/4320209351442689/) | 122094728349592890_1892202465293680 | "Amém Amém Amém" | Avisado ao Leandro, com resposta pronta para ele colar: Amém! 🙏 Um aviso tão curto de Jesus (Lucas 17:32) e com tanto para a gente pensar, né? Você já conhecia a história da mulher de Ló? |
+
+## 2026-12-21 00:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| Facebook | Reel "A quinta trombeta não mata ninguém" (https://www.facebook.com/reel/1451658657049353/) | 122098482393592890_3046557209045425 | "Falta só uma a do meu e yauch" | Avisado ao Leandro, com resposta pronta para ele colar: Amém! 🎺 A última é a sétima trombeta, a que anuncia que "o reino do mundo se tornou de nosso Senhor e do seu Cristo" (Apocalipse 11:15). Você já viu a série completa das trombetas no YouTube do Fé em Fatos (link na bio)? |

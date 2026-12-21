@@ -295,3 +295,4 @@ Dados: `analise/analise_4cavaleiros_2026-12-20.csv` (30 vídeos).
   - ijDZAELdK_4: "O terremoto que fez o centurião tremer" → "Jesus morreu e a terra tremeu: até túmulos se abriram"
   - 4hrPnLrgSw4: "A túnica que os soldados não rasgaram" → "4 soldados tiraram a sorte pela túnica de Jesus"
   (todos mantêm "#shorts"; o arquivo dos Shorts e o agendamento não mudaram)
+- 21/12 08:10 UTC: t11 rG_Eq_56OCY (Windsor), t12 JfMIaG6-nes, t13 SSuJGPwXyXw, t14 ry0Qwn9TXmI (Zapier voltou). Série dos soldados toda agendada. Sodoma: ep17 VKKEw_VXLvg (19/01 18h45, thumbnail) e u01 r_4sjOVo6XE (19/01 12h), playlist Histórias do AT. Zapier "throttled" de novo em u02/u03; tentativa 22/12 08:10 UTC. Main ainda com os arquivos (ep17, u01–u03 e antigos) até a fila acabar.

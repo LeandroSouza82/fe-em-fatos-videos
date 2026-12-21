@@ -93,4 +93,9 @@ Datas pedidas pelo Leandro (tarefa de 16/12): Short 1 12h + Parte 1 18h45 em 4/1
 | Short t08 (túnica) | Short | 4hrPnLrgSw4 | 12/01/2027 12:00 |
 | Short t09 (quantos soldados) | Short | TQuuIJrDhrA | 13/01/2027 12:00 |
 | Short t10 (Simão de Cirene) | Short | LoIOw-PxiOk (Windsor) | 14/01/2027 12:00 |
-| Shorts t11, t12, t13, t14 | Short | pendentes de upload (fila em pipeline/fila_uploads_soldados.json) | 15 a 18/01/2027 12:00 |
+| Short t11 (guardas como mortos) | Short | rG_Eq_56OCY (Windsor) | 15/01/2027 12:00 |
+| Short t12 (guardas pagos) | Short | JfMIaG6-nes | 16/01/2027 12:00 |
+| Short t13 (zombaria) | Short | SSuJGPwXyXw | 17/01/2027 12:00 |
+| Short t14 (selo do túmulo) | Short | ry0Qwn9TXmI | 18/01/2027 12:00 |
+
+Série completa agendada em 21/12/2026.

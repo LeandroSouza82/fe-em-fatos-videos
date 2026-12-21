@@ -42,8 +42,8 @@ Produção: imagens e clipes no Canva (grátis), narração ElevenLabs voz Nassi
 ## Controle
 | Item | ID | Publicação (BRT) |
 |---|---|---|
-| Parte 1 (ep17) "Por que Ló escolheu Sodoma?" | ainda não enviado | 19/01 18h45 |
-| Short 1 (u01) Ló podia escolher qualquer terra | ainda não enviado | 19/01 12h |
+| Parte 1 (ep17) "Por que Ló escolheu Sodoma?" | VKKEw_VXLvg | 19/01 18h45 |
+| Short 1 (u01) Ló podia escolher qualquer terra | r_4sjOVo6XE | 19/01 12h |
 | Short 2 (u02) Correia de sandália | ainda não enviado | 20/01 12h |
 | Short 3 (u03) Quatro reis | ainda não enviado | 21/01 12h |
 

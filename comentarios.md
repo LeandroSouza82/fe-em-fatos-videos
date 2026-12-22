@@ -24,3 +24,9 @@
 | Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
 |---|---|---|---|---|
 | Facebook | Reel "A quinta trombeta não mata ninguém" (https://www.facebook.com/reel/1451658657049353/) | 122098482393592890_3046557209045425 | "Falta só uma a do meu e yauch" | Avisado ao Leandro, com resposta pronta para ele colar: Amém! 🎺 A última é a sétima trombeta, a que anuncia que "o reino do mundo se tornou de nosso Senhor e do seu Cristo" (Apocalipse 11:15). Você já viu a série completa das trombetas no YouTube do Fé em Fatos (link na bio)? |
+
+## 2026-12-22 00:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| Facebook | Reel "O anjo que ficou preso sob as pedras no deserto" (https://www.facebook.com/reel/1190133177104981/) | 122099091471592890_1714463256857120 | "Amém Amém Amém" | Avisado ao Leandro, com resposta pronta para ele colar: Que bom ter você por aqui! 🙏 Pouca gente conhece o nome Azazel, mas ele está lá em Levítico 16. Qual outro mistério da Bíblia você gostaria de ver nos próximos vídeos? |

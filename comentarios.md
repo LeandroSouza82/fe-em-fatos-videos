@@ -30,3 +30,12 @@
 | Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
 |---|---|---|---|---|
 | Facebook | Reel "O anjo que ficou preso sob as pedras no deserto" (https://www.facebook.com/reel/1190133177104981/) | 122099091471592890_1714463256857120 | "Amém Amém Amém" | Avisado ao Leandro, com resposta pronta para ele colar: Que bom ter você por aqui! 🙏 Pouca gente conhece o nome Azazel, mas ele está lá em Levítico 16. Qual outro mistério da Bíblia você gostaria de ver nos próximos vídeos? |
+
+## 2026-12-22 18:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Lúcifer caiu na terra… e Miguel avisou: seu tempo é curto #shorts (Xe0DYWa4MOU) | UgwxaLybGRww_Prox3N4AaABAg | "Quem como Deus? Ninguém como Deus! Amém" | Amém! 🙏 E é exatamente isso que o nome Miguel quer dizer em hebraico: "Quem é como Deus?". Ele aparece lutando contra o dragão em Apocalipse 12:7. Qual outra história de anjos você gostaria de ver aqui? |
+| YouTube | Lúcifer caiu na terra… e Miguel avisou: seu tempo é curto #shorts (Xe0DYWa4MOU) | UgzqMue4muufiMGOkvN4AaABAg | "Parte. 3" | A parte 3 está a caminho! 😊 Ative o sininho para não perder. E se ainda não viu o começo da história, a parte 1 já está no canal: "Lúcifer desafiou Deus… e Miguel respondeu". |
+
+Instagram e Facebook não verificados nesta execução: conexões do Windsor inativas (feemfatos.br: sign_in_again; página Fé em Fatos: password_changed).

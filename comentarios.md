@@ -39,3 +39,11 @@
 | YouTube | Lúcifer caiu na terra… e Miguel avisou: seu tempo é curto #shorts (Xe0DYWa4MOU) | UgzqMue4muufiMGOkvN4AaABAg | "Parte. 3" | A parte 3 está a caminho! 😊 Ative o sininho para não perder. E se ainda não viu o começo da história, a parte 1 já está no canal: "Lúcifer desafiou Deus… e Miguel respondeu". |
 
 Instagram e Facebook não verificados nesta execução: conexões do Windsor inativas (feemfatos.br: sign_in_again; página Fé em Fatos: password_changed).
+
+## 2026-12-22 21:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Lúcifer caiu na terra… e Miguel avisou: seu tempo é curto #shorts (Xe0DYWa4MOU) | UgxJ5_dweQVXdTr2J914AaABAg | "Só Deus, amém" | Só Deus, amém! 🙏 Até o dragão caiu diante dEle, e por isso Apocalipse 12:12 diz que o inimigo sabe que tem pouco tempo. Obrigado por acompanhar a história de Miguel por aqui! |
+
+Instagram e Facebook não verificados nesta execução: conexões do Windsor continuam inativas (feemfatos.br: sign_in_again; página Fé em Fatos: password_changed).

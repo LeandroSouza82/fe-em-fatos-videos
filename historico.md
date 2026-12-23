@@ -297,3 +297,45 @@ Dados: `analise/analise_4cavaleiros_2026-12-20.csv` (30 vídeos).
   (todos mantêm "#shorts"; o arquivo dos Shorts e o agendamento não mudaram)
 - 21/12 08:10 UTC: t11 rG_Eq_56OCY (Windsor), t12 JfMIaG6-nes, t13 SSuJGPwXyXw, t14 ry0Qwn9TXmI (Zapier voltou). Série dos soldados toda agendada. Sodoma: ep17 VKKEw_VXLvg (19/01 18h45, thumbnail) e u01 r_4sjOVo6XE (19/01 12h), playlist Histórias do AT. Zapier "throttled" de novo em u02/u03; tentativa 22/12 08:10 UTC. Main ainda com os arquivos (ep17, u01–u03 e antigos) até a fila acabar.
 - 22/12 08:10 UTC: Sodoma u02 RZsWyuBtqeU via Windsor (20/01 12h) + playlist Histórias do AT. Zapier "throttled" no u03; tentativa 23/12 08:10 UTC.
+
+## Execução de 2026-12-23 (quarta, 2h)
+Calendário já coberto: Short das 12h todo dia até 20/01 e longos em 23 (P2), 24 (Natal), 25 (Magos) e 28/12 (P1). Fora do pipeline (outra sessão, 21–22/12) entraram a série "Lúcifer x Miguel" (Shorts -fZ6uRaXmCs 21/12, Xe0DYWa4MOU 22/12, kGH5Cgmwr18 23/12, 6mkBh3cpCIY 26/12) e o longo "Jesus nasceu dia 25? 8 fatos reais do Natal" Vp3a-d-XJS0 (24/12 18:45); a P2 3GQYJTht-nU foi para 23/12 18:45, os Magos to9o72o4t9g para 25/12 18:45 e vários Shorts foram para o fim de janeiro (vn09lbvO3hk 21/01, kql83ttGnRM 22/01, 1548qg2EG24 23/01, idQocJx_G-c 24/01, ajwFCGrVPYA 25/01, IYdw1w4ka0c 20/01). Mantido como está. Feito: ressurreição de "Anjos revelaram a Enoque" + 1 Short, Short da série dos profetas (Samuel), Shorts de 20h, Vídeo relacionado, comentários, revisão, análise.
+| Data (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-26 20:00 | Short médio (52 s, 2 clipes Canva h3max em 7 planos + Fenrir, loop; ressurreição) | Livro de Enoque: estrelas presas por 10 mil anos (1 Enoque 18 e 21) | jJNCvaTgbt8 | link do longo CYoC2ENUjOw; Vídeo relacionado ligado; playlist Anjos e Mistérios do Céu; spec em exemplos/s18-enoque-estrelas |
+| 2026-12-27 20:00 | Short curto (34 s, 1 clipe Canva h3max em 4 planos + Fenrir, loop; série profetas #9) | Samuel já estava morto… e disse a Saul: amanhã estarás comigo (1 Sm 28) | 2hkes-f5isg | link do longo 3GQYJTht-nU; playlist Como Morreu Cada Profeta; Vídeo relacionado só depois de 23/12 18:45; spec em exemplos/s17-samuel |
+- Upload pelo YouTube Studio no navegador do app (fetch do raw → input do diálogo → fechar → metadados e publishAt pela API). Conferido: private, publishAt certo, madeForKids false.
+- Choque corrigido: IYdw1w4ka0c estava em 20/01 12:00 junto com RZsWyuBtqeU; passou para 20/01 20:00 (2027-01-20T23:00:00Z).
+- Vídeo relacionado ligado hoje: -fZ6uRaXmCs, Xe0DYWa4MOU, kGH5Cgmwr18, 6mkBh3cpCIY → KccYQtGkagc (Lúcifer); jJNCvaTgbt8 → CYoC2ENUjOw. Conferido: kql83ttGnRM e idQocJx_G-c já estavam → RDlFNwHZpAg.
+- Comentários do canal: pergunta em CYoC2ENUjOw; chamada para o longo em gU5z36xQuwA, -fZ6uRaXmCs, Xe0DYWa4MOU. Não fixados.
+- Aprendizados: (1) Canva h3max liberou 1 clipe a cada ~10 min ("usage temporarily paused ... try again after <hora>"): esperar o horário e tentar de novo funciona. (2) No seletor "Choose specific video" do Studio, o 1º texto digitado às vezes cai na DESCRIÇÃO do vídeo (o foco não foi para a busca); conferir a descrição depois de salvar e corrigir pela API. (3) O h3max não respeita número exato de objetos (pedi 7 estrelas, vieram 8): não citar o número na narração quando a imagem não bate; deixar o número na descrição com a fonte.
+
+### Ressurreição de 23/12
+| Data | ID | Título antigo | Título novo | O que foi feito |
+|---|---|---|---|---|
+| 2026-12-23 | CYoC2ENUjOw | A Verdade Oculta nos Céus: O Que os Anjos Revelaram a Enoque? | Livro de Enoque: o anjo Uriel e as estrelas que desobedeceram | título, descrição (Bíblia x livro extrabíblico, referências 1 Enoque 18, 21, 72–82, links), tags limpas (as antigas tinham "Enki", "alienígenas", "12º planeta"), thumbnail "ESTRELAS PRESAS" com círculo nas estrelas (Studio; apagou o Teste A/B antigo), comentário com pergunta. Short jJNCvaTgbt8 em 26/12 20h |
+Fila de ressurreição restante: KccYQtGkagc (Lúcifer, já recebe os Shorts da série Lúcifer x Miguel), eVYMN7ziY2k e 9Cu9giRR_O0 (feitos em 10/12, liberados a partir de 09/01), ZrKpK5FiS14 (liberado a partir de 09/01), depois OTgdh3CbZ_M (Davi e Golias, título antigo ainda vago) e os de pior desempenho.
+
+### Análise do nicho: Enoque/Uriel e Samuel em En-Dor (2026-12-23)
+Dados: `analise/analise_enoque-samuel_2026-12-23.csv` (50 vídeos).
+- Enoque: "Perdão negado: o dia que os anjos caídos imploraram a Enoque" (Cine Studio15, 20 mil inscritos) 223 mil, 11× a base; a fórmula "O Livro de Enoque revela/diz que [X] — e [consequência]" (Rafael Enoque) dá 8× a 9×; Short de 66 s "Os 2 homens que até os anjos caídos temiam" (Mistérios da Bíblia) 13 mil = 21× a base. Inspiração do Short das estrelas presas (anjos + castigo + número, texto próprio).
+- Samuel/En-Dor: "Por que o profeta Samuel apareceu depois de morto se a Bíblia diz que é impossível?" (Ecos dos Profetas) 213 mil, 10×; "Por que a feiticeira de En-Dor gritou quando viu Samuel?" (Bíblia Viva) ~4 mil views/dia. Inspiração do Short de Samuel (gancho "já estava morto", grito da mulher, aviso de morte).
+- Saturado/evitar: "Enoque e extraterrestres", "Grok/IA e o Livro de Enoque", conteúdo de "como afastar demônios".
+- Padrão: pergunta com contradição ("se a Bíblia diz que é impossível") e castigo de anjos/estrelas rendem; Shorts de 60 s ainda vencem para canal pequeno.
+
+### Desempenho (Analytics 01–22/12, dados até ~20/12; API em 23/12 2h)
+- Canal: 131 inscritos (108 em 20/12). Views por dia caindo: 1.470 (14/12) → 841 (16) → 556 (17) → 285 (19) → 137 (20/12). Inscritos: +14 a +19/dia em 11–12/12, 0 a 2/dia em 18–20/12. Recuperação no dia 22: o Short dramatizado "Lúcifer caiu na terra… e Miguel avisou" Xe0DYWa4MOU fez 1.232 views em 1 dia (API) e 4 comentários; parte 1 -fZ6uRaXmCs 147.
+- Origem 01–22/12: Shorts 10.167, busca 502, canal 102, RELATED_VIDEO 82, inscritos 64, notificação 9, tela final 2, SHORTS_CONTENT_LINKS 1. Os longos continuam quase sem visita (Ló 92, 4 anjos 15, Nefilins 12, Arca 10, Babel 8, anjos destruidores 7, Golias 5, vilões 1).
+- Inscritos por vídeo: apóstolos 6a0ZTGZgzyg +15; Ló curto MWCLkg3QxvM +13; Noé jrzORQkv1m8 +12; 4 anjos BqviWUNGTq4 +8; Golias 3YhR4izYNiU +8; Gadareno QfrD5tkPzuU +7; anjos presos fADz8m8Lc6s +6. Nenhum Short publicado depois de 18/12 trouxe inscrito até 20/12.
+- Curtos (até 30 s): d5u_FP3UF_Y 132% assistido/769 views/+2; MWCLkg3QxvM 93%/+13; yPySZJzPizM 88%/0; HQogTS-BN2s 81%/0; gU5z36xQuwA 64%/19 views. Médios (38–66 s): Noé 109%/+12, Nefilins 104%, apóstolos 88%/+15, 4 anjos 84%/+8, Golias 65%/+8, Ló médio 56%, Arca (APR9/GbkS) 53–57% com 45–69 views. Médios com número/lista trazem inscritos; os da Arca (sem número no 1º título) não pegaram.
+- Salvamentos (videosAddedToPlaylists): 4 anjos 6, Mar Vermelho 6, Noé 5, apóstolos 5, Ló curto 4; vagos 0 ou 1.
+- Melhor que a média (repetir): dramatização com fala de anjo x Lúcifer (Xe0D), pergunta concreta com número. Pior: Arca da Aliança em Shorts, quinta trombeta (gU5z 19 views), Babel.
+
+### Pendentes (para domingo 27/12)
+- Vídeo relacionado: 1s0At6iWCvc, NoytHMulJ3w, 1548qg2EG24, 2hkes-f5isg → 3GQYJTht-nU (após 23/12 18:45); gwkHPF2mkIE, vrlxGOvgePQ, LEos2qDd__0 → to9o72o4t9g (após 25/12 18:45); 3enPUb5KOj4 → I90n8MygvtQ (após 28/12); 4q9-cDbAL_A → 0N4TA-Xomto (após 30/12); h7i5IycmwQ8, UJVyxR9pu4g, 1y6zFrf1uCA → MVOkx4G_PTY (após 04/01); wgDFgaS331I → f-1J2X-KTeg (após 08/01).
+- Comentários: pergunta em 3GQYJTht-nU, Vp3a-d-XJS0, to9o72o4t9g; chamada nos Shorts kGH5Cgmwr18, gwkHPF2mkIE, vrlxGOvgePQ, 6mkBh3cpCIY, jJNCvaTgbt8, 2hkes-f5isg, NoytHMulJ3w, 1s0At6iWCvc, depois de públicos.
+- Tela final, card e thumbnail B nos longos 3GQYJTht-nU, I90n8MygvtQ, 0N4TA-Xomto; thumbnail B no _9eWfIAUb2U.
+- Grade 20h livre: 23, 24, 25 e 28/12 em diante (26 e 27 ocupados). Próximos Shorts da série: Jeremias, Ezequiel e Daniel (após 28/12, Parte 1); João Batista, Zacarias, Urias e Amós (após 30/12, Parte 3).
+- Longos: a partir de 01/01 a grade de longos tem só 04, 08, 12, 15 e 19/01 (faltam sex 01/01, qua 06/01, seg 11/01, qua 13/01, sex 15/01 já tem, seg 18/01).
+- Pendentes de upload: nenhum desta execução. Main voltou para 0d331c5 (arquivos da fila Windsor/Sodoma, u03, continuam lá de propósito).
+- Pendentes de redes: Reels de jJNCvaTgbt8 e 2hkes-f5isg não foram para Instagram/Facebook (arquivos em /home/claude/fe-em-fatos/shorts/ da sessão na nuvem; o Business Suite precisa do arquivo no computador do Leandro).

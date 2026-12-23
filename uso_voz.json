@@ -1,5 +1,5 @@
 {
- "2026-12": 68085,
+ "2026-12": 69199,
  "log": [
   {
    "mes": "2026-12",
@@ -2244,6 +2244,138 @@
    "chars": 20,
    "item": "s16-cavaleiro-morte-f10",
    "quando": "2026-12-20T02:30:37"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 35,
+   "item": "s17-samuel-f00",
+   "quando": "2026-12-23T02:16:30"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 122,
+   "item": "s17-samuel-f01",
+   "quando": "2026-12-23T02:16:31"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 74,
+   "item": "s17-samuel-f02",
+   "quando": "2026-12-23T02:16:32"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s17-samuel-f03",
+   "quando": "2026-12-23T02:16:33"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 26,
+   "item": "s17-samuel-f04",
+   "quando": "2026-12-23T02:16:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 57,
+   "item": "s17-samuel-f05",
+   "quando": "2026-12-23T02:16:34"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 40,
+   "item": "s17-samuel-f06",
+   "quando": "2026-12-23T02:16:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 25,
+   "item": "s17-samuel-f07",
+   "quando": "2026-12-23T02:16:36"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 24,
+   "item": "s17-samuel-f08",
+   "quando": "2026-12-23T02:16:37"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 24,
+   "item": "s17-samuel-f09",
+   "quando": "2026-12-23T02:16:37"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 64,
+   "item": "s18-enoque-estrelas-f00",
+   "quando": "2026-12-23T02:34:10"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 51,
+   "item": "s18-enoque-estrelas-f01",
+   "quando": "2026-12-23T02:34:11"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 46,
+   "item": "s18-enoque-estrelas-f02",
+   "quando": "2026-12-23T02:34:12"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 59,
+   "item": "s18-enoque-estrelas-f03",
+   "quando": "2026-12-23T02:34:12"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 40,
+   "item": "s18-enoque-estrelas-f04",
+   "quando": "2026-12-23T02:34:13"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 95,
+   "item": "s18-enoque-estrelas-f05",
+   "quando": "2026-12-23T02:34:14"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s18-enoque-estrelas-f06",
+   "quando": "2026-12-23T02:34:15"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 39,
+   "item": "s18-enoque-estrelas-f07",
+   "quando": "2026-12-23T02:34:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 104,
+   "item": "s18-enoque-estrelas-f08",
+   "quando": "2026-12-23T02:34:17"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 82,
+   "item": "s18-enoque-estrelas-f09",
+   "quando": "2026-12-23T02:34:18"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s18-enoque-estrelas-f10",
+   "quando": "2026-12-23T02:34:19"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 22,
+   "item": "s18-enoque-estrelas-f11",
+   "quando": "2026-12-23T02:34:20"
   }
  ]
 }

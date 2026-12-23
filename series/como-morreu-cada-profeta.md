@@ -41,14 +41,15 @@ Ordem de produção: pela força do gancho e pelo foco do canal (anjos/sobrenatu
 Marcar aqui ID e data de cada vídeo agendado.
 | # | Tipo | ID | Publicação (BRT) | Curto/médio | Vídeo relacionado |
 |---|---|---|---|---|---|
-| P2 | longo | 3GQYJTht-nU | 25/12 18:45 | — | — |
-| 4 Moisés | short | 1548qg2EG24 | 26/12 20:00 | médio | pendente |
+| P2 | longo | 3GQYJTht-nU | 23/12 18:45 (antecipado fora do pipeline) | — | — |
+| 4 Moisés | short | 1548qg2EG24 | 23/01 12:00 (movido) | médio | pendente |
 | 3 Eliseu | short | NoytHMulJ3w | 27/12 12:00 | curto | pendente |
 | 7 Elias | short | 1s0At6iWCvc | 28/12 12:00 | médio | pendente |
 | P1 | longo | I90n8MygvtQ | 28/12 18:45 | — | — |
 | P3 | longo | 0N4TA-Xomto | 30/12 18:45 | — | — |
 | 1 Isaías | short | 3enPUb5KOj4 | 29/12 12:00 | curto | — |
 | 2 Leão | short | 4q9-cDbAL_A | 31/12 12:00 | médio | — |
+| 9 Samuel | short | 2hkes-f5isg | 27/12 20:00 | curto (34 s) | pendente (após 23/12 18:45) |
 |---|---|---|---|---|---|
 
 ## Clipes Dreamina gerados em 13/12/2026 (conta "Historias Bíblica" no Chrome do Leandro; sobraram 235 créditos)

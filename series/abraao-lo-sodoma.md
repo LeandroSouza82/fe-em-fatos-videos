@@ -45,6 +45,6 @@ Produção: imagens e clipes no Canva (grátis), narração ElevenLabs voz Nassi
 | Parte 1 (ep17) "Por que Ló escolheu Sodoma?" | VKKEw_VXLvg | 19/01 18h45 |
 | Short 1 (u01) Ló podia escolher qualquer terra | r_4sjOVo6XE | 19/01 12h |
 | Short 2 (u02) Correia de sandália | RZsWyuBtqeU (Windsor) | 20/01 12h |
-| Short 3 (u03) Quatro reis | ainda não enviado | 21/01 12h |
+| Short 3 (u03) Quatro reis | eDHC6tgXLZ8 (Windsor) | 21/01 12h |
 
 Produção da Parte 1 (19/12/2026): imagens ElevenLabs seedream-5-lite (9 × 212 créditos; o Canva ficou sem créditos de IA e a prévia do generate-image do Canva sai com 198 px, sem jeito de baixar em tamanho cheio sem gastar outro crédito no create-design), narração Nassif eleven_v4 (1.683 créditos; Shorts ~275 cada). Metadados na fila `pipeline/fila_uploads_soldados.json` (chaves ep17, u01–u03; playlist Histórias do AT).

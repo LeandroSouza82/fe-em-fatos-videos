@@ -339,3 +339,4 @@ Dados: `analise/analise_enoque-samuel_2026-12-23.csv` (50 vídeos).
 - Longos: a partir de 01/01 a grade de longos tem só 04, 08, 12, 15 e 19/01 (faltam sex 01/01, qua 06/01, seg 11/01, qua 13/01, sex 15/01 já tem, seg 18/01).
 - Pendentes de upload: nenhum desta execução. Main voltou para 0d331c5 (arquivos da fila Windsor/Sodoma, u03, continuam lá de propósito).
 - Pendentes de redes: Reels de jJNCvaTgbt8 e 2hkes-f5isg não foram para Instagram/Facebook (arquivos em /home/claude/fe-em-fatos/shorts/ da sessão na nuvem; o Business Suite precisa do arquivo no computador do Leandro).
+- 23/12 08:10 UTC: Sodoma u03 eDHC6tgXLZ8 via Windsor (21/01 12h) + playlist Histórias do AT. Fila inteira enviada; main limpo (reset 1d0fde0 + push -f).

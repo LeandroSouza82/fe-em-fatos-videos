@@ -47,3 +47,11 @@ Instagram e Facebook não verificados nesta execução: conexões do Windsor ina
 | YouTube | Lúcifer caiu na terra… e Miguel avisou: seu tempo é curto #shorts (Xe0DYWa4MOU) | UgxJ5_dweQVXdTr2J914AaABAg | "Só Deus, amém" | Só Deus, amém! 🙏 Até o dragão caiu diante dEle, e por isso Apocalipse 12:12 diz que o inimigo sabe que tem pouco tempo. Obrigado por acompanhar a história de Miguel por aqui! |
 
 Instagram e Facebook não verificados nesta execução: conexões do Windsor continuam inativas (feemfatos.br: sign_in_again; página Fé em Fatos: password_changed).
+
+## 2026-12-25 03:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| Instagram | Reel "Lúcifer caiu na terra… e Miguel avisou: seu tempo é curto (Parte 2)" (https://www.instagram.com/reel/DhWTFAehk0O/) | 18122717327017444 | "Amém 🙏 🙏 🙌" (@mauricio.rosadasilva.77) | Amém! 🙌 Feliz Natal para você e sua família! Miguel venceu o dragão em Apocalipse 12, e a parte 1 dessa história está no YouTube do Fé em Fatos (link na bio). Você já assistiu? |
+
+YouTube e Facebook: nenhum comentário novo pendente.

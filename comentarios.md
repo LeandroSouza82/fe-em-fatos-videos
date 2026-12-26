@@ -55,3 +55,11 @@ Instagram e Facebook não verificados nesta execução: conexões do Windsor con
 | Instagram | Reel "Lúcifer caiu na terra… e Miguel avisou: seu tempo é curto (Parte 2)" (https://www.instagram.com/reel/DhWTFAehk0O/) | 18122717327017444 | "Amém 🙏 🙏 🙌" (@mauricio.rosadasilva.77) | Amém! 🙌 Feliz Natal para você e sua família! Miguel venceu o dragão em Apocalipse 12, e a parte 1 dessa história está no YouTube do Fé em Fatos (link na bio). Você já assistiu? |
 
 YouTube e Facebook: nenhum comentário novo pendente.
+
+## 2026-12-26 18:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugzcq6rhpPSrZcsJa814AaABAg | "❤️" | Obrigado pelo carinho! ❤️ Que lindo lembrar do Salmo 91:11: Deus manda seus anjos guardarem quem confia nEle. A parte 5 vem aí, o que você acha que vai acontecer? |
+
+Instagram e Facebook: nenhum comentário novo pendente.

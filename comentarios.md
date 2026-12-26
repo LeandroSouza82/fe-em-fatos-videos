@@ -63,3 +63,11 @@ YouTube e Facebook: nenhum comentário novo pendente.
 | YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugzcq6rhpPSrZcsJa814AaABAg | "❤️" | Obrigado pelo carinho! ❤️ Que lindo lembrar do Salmo 91:11: Deus manda seus anjos guardarem quem confia nEle. A parte 5 vem aí, o que você acha que vai acontecer? |
 
 Instagram e Facebook: nenhum comentário novo pendente.
+
+## 2026-12-26 21:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugzcq6rhpPSrZcsJa814AaABAg (réplica de 19:17 UTC) | Abençoou o projeto e contou que começou uma série sobre a Bíblia no próprio canal, pela criação | Amém, muito obrigado pelas bênçãos! 🙏 Que Deus abençoe também a sua série: começar pela criação é lindo, Gênesis 1:1 já abre tudo com "No princípio, criou Deus os céus e a terra". |
+
+Instagram e Facebook: nenhum comentário novo pendente.

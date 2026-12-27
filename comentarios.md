@@ -71,3 +71,15 @@ Instagram e Facebook: nenhum comentário novo pendente.
 | YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugzcq6rhpPSrZcsJa814AaABAg (réplica de 19:17 UTC) | Abençoou o projeto e contou que começou uma série sobre a Bíblia no próprio canal, pela criação | Amém, muito obrigado pelas bênçãos! 🙏 Que Deus abençoe também a sua série: começar pela criação é lindo, Gênesis 1:1 já abre tudo com "No princípio, criou Deus os céus e a terra". |
 
 Instagram e Facebook: nenhum comentário novo pendente.
+
+## 2026-12-27 00:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugw1UugQ1HXQQNaOTUx4AaABAg | "Amen" | Amém! 🙏 Que bom ter você por aqui. Nesta parte, Miguel desce para proteger quem orava, lembrando Daniel 10:13. Já viu as partes anteriores da história? |
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | UgzkRlKBxIy3L4tR-BZ4AaABAg | "Amén Jesús gracias por todo lo bueno" (espanhol) | Amém, gratidão por tudo de bom que Ele faz! 😇 Como diz Tiago 1:17, toda boa dádiva vem do alto. Muito obrigado por assistir e que Deus te abençoe! |
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | UgzyaSzwm25mqBWVBml4AaABAg | Disse que reza a Deus e ama muito Jesus, "meu favorito" | Que lindo esse amor por Jesus! ❤️ Ele mesmo disse: "Eu sou o caminho, a verdade e a vida" (João 14:6). Qual história de Jesus você mais gostaria de ver aqui no canal? |
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugzcq6rhpPSrZcsJa814AaABAg (réplicas de 22:42 e 22:43 UTC) | Agradeceu e contou que pensa em fazer a série da Bíblia inteira, pedindo graça e sabedoria | Que projeto bonito, a Bíblia inteira! 😊 Para a sabedoria, fica a promessa de Tiago 1:5: quem pede a Deus recebe, e Ele dá a todos com generosidade. Que Deus te fortaleça em cada episódio! |
+| Facebook | Reel "Um demônio atacou um homem que orava… e Miguel desceu (Parte 4)" (https://www.facebook.com/reel/2076851402972261/) | 122099046051592890_2119870955339624 | "Amém" | Avisado ao Leandro. Resposta sugerida: Amém! 🙏 Que alegria ver você na parte 4. Essa história se apoia no Salmo 91:11, a promessa de que os anjos guardam quem confia em Deus. O que você espera da parte 5? |
+
+Pulado no YouTube: UgxYamIowQF9NKFK4Dp4AaABAg ("Gente ir", sem conteúdo para responder). Instagram: nenhum comentário novo pendente.

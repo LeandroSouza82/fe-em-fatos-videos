@@ -83,3 +83,11 @@ Instagram e Facebook: nenhum comentário novo pendente.
 | Facebook | Reel "Um demônio atacou um homem que orava… e Miguel desceu (Parte 4)" (https://www.facebook.com/reel/2076851402972261/) | 122099046051592890_2119870955339624 | "Amém" | Avisado ao Leandro. Resposta sugerida: Amém! 🙏 Que alegria ver você na parte 4. Essa história se apoia no Salmo 91:11, a promessa de que os anjos guardam quem confia em Deus. O que você espera da parte 5? |
 
 Pulado no YouTube: UgxYamIowQF9NKFK4Dp4AaABAg ("Gente ir", sem conteúdo para responder). Instagram: nenhum comentário novo pendente.
+
+## 2026-12-27 03:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugzcq6rhpPSrZcsJa814AaABAg (réplica de 02:06 UTC) | "Amém, amigo! ❤🎉" | Amém! 🎉 Foi uma alegria conversar com você por aqui. Sucesso na sua série e até o próximo vídeo! ❤️ |
+
+Pulado no YouTube: UgxYamIowQF9NKFK4Dp4AaABAg ("Gente ir", sem conteúdo). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~21 h).

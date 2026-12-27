@@ -91,3 +91,11 @@ Pulado no YouTube: UgxYamIowQF9NKFK4Dp4AaABAg ("Gente ir", sem conteúdo para re
 | YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugzcq6rhpPSrZcsJa814AaABAg (réplica de 02:06 UTC) | "Amém, amigo! ❤🎉" | Amém! 🎉 Foi uma alegria conversar com você por aqui. Sucesso na sua série e até o próximo vídeo! ❤️ |
 
 Pulado no YouTube: UgxYamIowQF9NKFK4Dp4AaABAg ("Gente ir", sem conteúdo). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~21 h).
+
+## 2026-12-27 06:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | UgxJx7Heb-6an03iNVB4AaABAg | "amémmm" | Amém! 🙌 Que bom que essa história tocou você. A Bíblia mostra que Miguel luta pelo povo de Deus (Daniel 12:1), e a guerra no céu completa está aqui: https://youtu.be/KccYQtGkagc |
+
+Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (réplica de 05:33 UTC, "Digo o mesmo, querido ❤🎉", despedida que encerra a conversa) e UgxYamIowQF9NKFK4Dp4AaABAg ("Gente ir", sem conteúdo). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~21 h).

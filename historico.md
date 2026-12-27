@@ -386,5 +386,5 @@ Dados: `analise/analise_profetas-p1p3-lucifer_2026-12-27.csv` (67 vídeos).
 - Tela final, card e thumbnail B (Teste A/B) nos longos 3GQYJTht-nU, I90n8MygvtQ, 0N4TA-Xomto; thumbnail B no _9eWfIAUb2U.
 - Série profetas: faltam 3 Shorts (12 Amós e 10 Urias → P3; 13 Daniel → P1). Grade 20h livre a partir de 02/01.
 - Longos: grade de longos vazia em sex 01/01, qua 06/01, seg 11/01, qua 13/01, seg 18/01 (há 04, 08, 12, 15 e 19/01). A próxima execução (quarta) cobre até seg 04/01, que já tem longo; produzir longo novo do foco temático para 06/01.
-- Choque na grade: 21/01 12:00 tem 2 Shorts (eDHC6tgXLZ8 e vn09lbvO3hk) — mover vn09lbvO3hk para 21/01 20:00 na próxima execução.
+- Choque na grade corrigido: vn09lbvO3hk estava em 21/01 12:00 junto com eDHC6tgXLZ8; passou para 21/01 20:00 (2027-01-21T23:00:00Z).
 - Pendentes de upload: nenhum. Pendentes de redes: Reels de 5oLF, X4_u, hqlz, j9P- e UdGu não foram para Instagram/Facebook (arquivos só na sessão na nuvem).

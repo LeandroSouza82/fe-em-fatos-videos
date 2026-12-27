@@ -107,3 +107,11 @@ Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (réplica de 05:33 UTC, "Digo o me
 | YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugz9wO7uG6IvNnORDn14AaABAg | "❤❤❤❤❤" | Cinco corações, que presente! ❤️ Muito obrigado. Judas 1:9 é um dos poucos versículos que chamam Miguel de arcanjo, e ele inspirou essa parte da história. Qual personagem da Bíblia você quer ver na próxima série? |
 
 Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (última réplica, de 05:33 UTC, é despedida) e UgxYamIowQF9NKFK4Dp4AaABAg (já respondido pelo canal às 09:53 UTC). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~9–12 h).
+
+## 2026-12-27 18:42 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Livro de Enoque: estrelas presas por 10 mil anos #shorts (jJNCvaTgbt8) | Ugy2mZ6FhvUeW3M9Sat4AaABAg | "❤❤❤❤❤❤❤" | Sete corações, obrigado pelo carinho! 😊 Vale lembrar que essas estrelas presas vêm do Livro de Enoque, que fica fora da Bíblia da maioria das igrejas. A visita de Enoque com o anjo Uriel completa está aqui: https://youtu.be/CYoC2ENUjOw |
+
+Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~15–18 h).

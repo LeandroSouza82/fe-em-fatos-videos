@@ -99,3 +99,11 @@ Pulado no YouTube: UgxYamIowQF9NKFK4Dp4AaABAg ("Gente ir", sem conteúdo). Insta
 | YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | UgxJx7Heb-6an03iNVB4AaABAg | "amémmm" | Amém! 🙌 Que bom que essa história tocou você. A Bíblia mostra que Miguel luta pelo povo de Deus (Daniel 12:1), e a guerra no céu completa está aqui: https://youtu.be/KccYQtGkagc |
 
 Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (réplica de 05:33 UTC, "Digo o mesmo, querido ❤🎉", despedida que encerra a conversa) e UgxYamIowQF9NKFK4Dp4AaABAg ("Gente ir", sem conteúdo). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~21 h).
+
+## 2026-12-27 12:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Um demônio atacou um homem que orava… e Miguel desceu #shorts (6mkBh3cpCIY) | Ugz9wO7uG6IvNnORDn14AaABAg | "❤❤❤❤❤" | Cinco corações, que presente! ❤️ Muito obrigado. Judas 1:9 é um dos poucos versículos que chamam Miguel de arcanjo, e ele inspirou essa parte da história. Qual personagem da Bíblia você quer ver na próxima série? |
+
+Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (última réplica, de 05:33 UTC, é despedida) e UgxYamIowQF9NKFK4Dp4AaABAg (já respondido pelo canal às 09:53 UTC). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~9–12 h).

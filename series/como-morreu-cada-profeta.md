@@ -42,14 +42,18 @@ Marcar aqui ID e data de cada vídeo agendado.
 | # | Tipo | ID | Publicação (BRT) | Curto/médio | Vídeo relacionado |
 |---|---|---|---|---|---|
 | P2 | longo | 3GQYJTht-nU | 23/12 18:45 (antecipado fora do pipeline) | — | — |
-| 4 Moisés | short | 1548qg2EG24 | 23/01 12:00 (movido) | médio | pendente |
-| 3 Eliseu | short | NoytHMulJ3w | 27/12 12:00 | curto | pendente |
-| 7 Elias | short | 1s0At6iWCvc | 28/12 12:00 | médio | pendente |
+| 4 Moisés | short | 1548qg2EG24 | 23/01 12:00 (movido) | médio | 3GQYJTht-nU (ligado 27/12) |
+| 3 Eliseu | short | NoytHMulJ3w | 26/01 12:00 (movido) | curto | 3GQYJTht-nU (ligado 27/12) |
+| 7 Elias | short | 1s0At6iWCvc | 27/01 12:00 (movido) | médio | 3GQYJTht-nU (ligado 27/12) |
 | P1 | longo | I90n8MygvtQ | 28/12 18:45 | — | — |
 | P3 | longo | 0N4TA-Xomto | 30/12 18:45 | — | — |
-| 1 Isaías | short | 3enPUb5KOj4 | 29/12 12:00 | curto | — |
-| 2 Leão | short | 4q9-cDbAL_A | 31/12 12:00 | médio | — |
-| 9 Samuel | short | 2hkes-f5isg | 27/12 20:00 | curto (34 s) | pendente (após 23/12 18:45) |
+| 1 Isaías | short | 3enPUb5KOj4 | 28/01 12:00 (movido) | curto | pendente (após 28/12) |
+| 2 Leão | short | 4q9-cDbAL_A | 30/01 12:00 (movido) | médio | pendente (após 30/12) |
+| 9 Samuel | short | 2hkes-f5isg | 27/12 20:00 | curto (34 s) | 3GQYJTht-nU (ligado 27/12) |
+| 8 Jeremias | short | 5oLFwsh1O5w | 28/12 20:00 | médio (46 s) | pendente (após 28/12 18:45) |
+| 11 Ezequiel | short | X4_u-P0At0Y | 29/12 20:00 | curto (23 s) | pendente (após 28/12 18:45) |
+| 5 João Batista | short | hqlzYC14X3U | 30/12 20:00 | médio (48 s) | pendente (após 30/12 18:45) |
+| 6 Zacarias | short | j9P-MVpU5DU | 31/12 20:00 | curto (29 s) | pendente (após 30/12 18:45) |
 |---|---|---|---|---|---|
 
 ## Clipes Dreamina gerados em 13/12/2026 (conta "Historias Bíblica" no Chrome do Leandro; sobraram 235 créditos)
@@ -79,3 +83,5 @@ Arquivos em `series/profetas-shorts/<pasta>/<pasta>.mp4` (+ spec.json). Clipes c
 | p05-elias | Elias não morreu | médio | 42 s | 2 |
 Aprendizado: com `loop: true`, o último plano é trocado pelo inverso do primeiro; em Short só de 2 clipes, acrescente um 3º plano repetindo o clipA, senão o clipB (o desfecho) some.
 Próximo: produzir os 3 longos (partes 1, 2 e 3), publicar antes dos Shorts e só então agendar estes Shorts (12h/20h), com link do longo na descrição e "Vídeo relacionado".
+
+Andamento em 27/12/2026: 3/3 longos agendados (P2 público, P1 28/12, P3 30/12) e 10/13 Shorts agendados. Faltam: 10 Urias, 12 Amós (P3) e 13 Daniel (P1).

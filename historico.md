@@ -340,3 +340,51 @@ Dados: `analise/analise_enoque-samuel_2026-12-23.csv` (50 vídeos).
 - Pendentes de upload: nenhum desta execução. Main voltou para 0d331c5 (arquivos da fila Windsor/Sodoma, u03, continuam lá de propósito).
 - Pendentes de redes: Reels de jJNCvaTgbt8 e 2hkes-f5isg não foram para Instagram/Facebook (arquivos em /home/claude/fe-em-fatos/shorts/ da sessão na nuvem; o Business Suite precisa do arquivo no computador do Leandro).
 - 23/12 08:10 UTC: Sodoma u03 eDHC6tgXLZ8 via Windsor (21/01 12h) + playlist Histórias do AT. Fila inteira enviada; main limpo (reset 1d0fde0 + push -f).
+
+## Execução de 2026-12-27 (domingo, 2h)
+Calendário já coberto: Short das 12h todo dia até 31/01 e longos em 28 (P1) e 30/12 (P3). Fora do pipeline (outra sessão, 24–26/12) entraram mais Shorts da série Lúcifer x Miguel (apXf6GJ8eSE 28/12, X8OL2GzTSx0 29/12, Gq5lHSFoWg8 30/12, z9q_opoES8c 31/12, todos 12h), FtDYKB4WhwQ (diabo tentou Jesus, 27/12 12h) e 8vqHJs7WmPk (Daniel recusou a comida do rei, 02/01 12h); a série dos profetas foi para o fim de janeiro (1548qg2EG24 23/01, NoytHMulJ3w 26/01, 1s0At6iWCvc 27/01, 3enPUb5KOj4 28/01, 4q9-cDbAL_A 30/01). Mantido. Feito: 4 Shorts da série nas 20h (28 a 31/12), ressurreição de "Lúcifer caiu" + 1 Short, Vídeos relacionados, comentários, títulos vagos, revisão e análise.
+| Data (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2026-12-28 20:00 | Short médio (46 s, 2 clipes Canva h3max em 8 planos + Fenrir, loop; série profetas #8) | Jeremias foi levado à força para o Egito… e sumiu da Bíblia | 5oLFwsh1O5w | link do longo I90n8MygvtQ; playlist Profetas; spec em exemplos/s19-jeremias |
+| 2026-12-29 20:00 | Short curto (23 s, 1 clipe em 4 planos, loop; série #11) | Ezequiel viu ossos voltarem à vida… mas como ele morreu? | X4_u-P0At0Y | link I90n8MygvtQ; playlist Profetas; exemplos/s20-ezequiel |
+| 2026-12-30 20:00 | Short médio (48 s, 2 clipes, loop; série #5) | Herodes jurou dar metade do reino… e ela pediu uma cabeça | hqlzYC14X3U | link 0N4TA-Xomto; playlist Profetas; exemplos/s21-joao-batista |
+| 2026-12-31 20:00 | Short curto (29 s, 1 clipe, loop; série #6) | Zacarias foi apedrejado no templo pelo rei que o pai dele salvou | j9P-MVpU5DU | link 0N4TA-Xomto; playlist Profetas; exemplos/s22-zacarias |
+| 2027-01-01 20:00 | Short médio (46 s, 2 clipes, loop; ressurreição) | Lúcifer antes da queda: um querubim coberto de 9 pedras preciosas (Ez 28) | UdGuB3AhC0U | link KccYQtGkagc; Vídeo relacionado ligado; playlist Anjos e Mistérios; exemplos/s23-lucifer-querubim |
+- Upload pelo YouTube Studio no navegador do app (fetch do raw → input do diálogo → fechar → metadados e publishAt pela API). Conferido: private, publishAt certo, madeForKids false, processed. Main limpo (reset 1d0fde0 + push -f).
+- Canva h3max: 1 clipe a cada ~5–6 min nesta execução (8 clipes em ~45 min). generate-image falhou (sem jobId): thumbnail feita com quadro do clipe.
+- Playlist Profetas: faltavam os Shorts 1548qg2EG24, NoytHMulJ3w, 1s0At6iWCvc, 3enPUb5KOj4, 4q9-cDbAL_A; adicionados.
+- Vídeo relacionado ligado hoje: 1s0At6iWCvc, NoytHMulJ3w, 1548qg2EG24, 2hkes-f5isg → 3GQYJTht-nU; gwkHPF2mkIE, vrlxGOvgePQ, LEos2qDd__0 → to9o72o4t9g; apXf6GJ8eSE, X8OL2GzTSx0, Gq5lHSFoWg8, z9q_opoES8c, UdGuB3AhC0U → KccYQtGkagc.
+- Aprendizado (Studio, painel oculto): o resultado da busca do "Choose specific video" só aparece depois de um screenshot; e o clique em Save (918,98) só pega se antes houver um zoom/screenshot com o diálogo já fechado. Sequência que funciona: selecionar → esperar 5 s → screenshot → esperar 2 s → zoom → Save → esperar 6 s → zoom para conferir (Undo/Save cinza).
+- Comentários do canal: pergunta em KccYQtGkagc, 3GQYJTht-nU, Vp3a-d-XJS0, to9o72o4t9g; chamada para o longo em kGH5Cgmwr18, gwkHPF2mkIE, vrlxGOvgePQ, 6mkBh3cpCIY, jJNCvaTgbt8. Não fixados.
+- Títulos vagos reescritos: LoIOw-PxiOk "Obrigado a carregar a cruz de Jesus" → "Simão de Cirene foi obrigado a carregar a cruz de Jesus"; kql83ttGnRM "O rei que foi comido por vermes" → "Herodes aceitou ser chamado de deus… e foi comido por vermes".
+
+### Ressurreição de 27/12
+| Data | ID | Título antigo | Título novo | O que foi feito |
+|---|---|---|---|---|
+| 2026-12-27 | KccYQtGkagc | A batalha no Céu! Porque Lúcifer caiu? | Guerra no céu: por que Lúcifer caiu? Miguel contra o dragão | descrição nova (Ap 12:7-9, Is 14, Ez 28, Lc 10:18; Bíblia x interpretação), tags limpas (tirei "damares/batalha do arcanjo ao vivo"), thumbnail "POR QUE LÚCIFER CAIU?" com círculo nas pedras do querubim (API, aceitou), comentário com pergunta. Short UdGuB3AhC0U em 01/01 20h |
+Fila de ressurreição: ZrKpK5FiS14, eVYMN7ziY2k, 9Cu9giRR_O0, ed_dhI4T3X0 e DxLjpXXEKKY liberados a partir de 09/01; rejD4I7fkLQ a partir de 15/01; plFrl4s5-Ik 19/01; CYoC2ENUjOw 22/01. Próxima livre agora: OTgdh3CbZ_M (Davi e Golias, título ainda vago).
+
+### Análise do nicho: Jeremias, Ezequiel/Daniel, João Batista, Zacarias, Lúcifer/Ezequiel 28 (2026-12-27)
+Dados: `analise/analise_profetas-p1p3-lucifer_2026-12-27.csv` (67 vídeos).
+- Jeremias: "O FIM TRÁGICO DE JEREMIAS: o que aconteceu com o profeta depois da queda de Jerusalém?" (Bíblia Viva) 408 mil; "Por que Deus permitiu que Jeremias fosse levado ao Egito?" (Épico Divino, 2,5 mil inscritos) 13 mil = 5×. Inspiração do Short s19 (fim no Egito, Bíblia x tradição).
+- "Como morreu cada profeta" segue forte: Sr. Origem 372 mil em 22 dias (23×); cópias novas com o mesmo título surgindo (Sombras da Bíblia, Kharox) — nicho esquentando, não copiar o título.
+- Lúcifer: "Lúcifer caiu por um trono e Jesus fez o contrário | Isaías 14" (Vi na Bíblia, 16 mil inscritos) 58 mil, 3,6×, 12% de engajamento; "Quem era Lúcifer antes da queda? O que Ezequiel 28 revela sobre o querubim perfeito" (Bíblia Viva) 12,7 mil views/dia. Inspiração do Short s23 (antes da queda + número concreto: 9 pedras) e do título da ressurreição.
+- João Batista: demanda pequena em pt (Brasil Simples, "A dança que custou a cabeça de João Batista", 1,7 mil = 4,9×); o título planejado no arquivo da série era igual ao dele, então usei outro ângulo (o juramento "até a metade do reino"). Zacarias: só "ZACARIAS: o profeta morto dentro do templo" (Arquivo Bíblico). Ezequiel/Daniel: quase sem oferta em pt (lacuna).
+- Saturado/evitar: "Ezequiel 28 não fala de Satanás" (debate de cortes ao vivo) e filmes completos de Lúcifer em espanhol.
+
+### Desempenho (Analytics 01–26/12, dados até ~24/12; API em 27/12 2h)
+- Canal: views por dia voltaram a subir com os Shorts dramatizados: 79 (21/12) → 1.387 (22/12) → 336 → 483 (24/12). Inscritos: +20 em 22/12 (todos do Short Xe0DYWa4MOU).
+- Origem 01–26/12: Shorts 12.196, busca 637, canal 145, inscritos 105, RELATED_VIDEO 92 (era 82), URL externa 25, notificação 11, playlist 7, SHORTS_CONTENT_LINKS 3, tela final 2. Os longos continuam quase sem visita (Ló 92, 4 anjos 22, Natal 18, Arca 15, Nefilins 12, Babel 9).
+- Inscritos por vídeo: Xe0DYWa4MOU (Lúcifer caiu na terra, 31 s) +20 (1.538 views, 72%, 11 compartilhamentos); apóstolos +15; Ló curto +13; Noé +12; 4 anjos +8; Golias +8; Gadareno +7; anjos presos +6; magos gwkHPF2mkIE +4 (383 views).
+- Curtos x médios (Shorts com 30+ views): curtos (até 35 s, 10 vídeos) 5.736 views, 50 inscritos = 8,7 por mil, % assistido mediano 89%, 3,8 salvamentos por mil; médios (38–66 s, 11 vídeos) 7.276 views, 59 inscritos = 8,1 por mil, % assistido 64%, 5,6 salvamentos por mil. Empate em inscritos por mil; o curto segura mais, o médio é mais salvo e tem mediana de views maior (524 x 319). Proposta: manter a mistura, com curto para cena única dramatizada (fala de anjo/diabo) e médio para lista/número.
+- Melhor que a média (repetir): dramatização Lúcifer x Miguel com fala (Xe0D), magos (gwkH, vrlx 832 views). Pior: Lúcifer parte 3 kGH5Cgmwr18 (70 views, 0 inscritos), Arca (APR9, GbkS), quinta trombeta (gU5z 35).
+- Aba "canais que seu público assiste": não conferida nesta execução (fazer na quarta 30/12).
+
+### Pendentes (para quarta 30/12)
+- Vídeo relacionado: 5oLFwsh1O5w, X4_u-P0At0Y, 3enPUb5KOj4, 8vqHJs7WmPk (Daniel) → I90n8MygvtQ (após 28/12 18:45); hqlzYC14X3U, j9P-MVpU5DU, 4q9-cDbAL_A → 0N4TA-Xomto (após 30/12 18:45); h7i5IycmwQ8, UJVyxR9pu4g, 1y6zFrf1uCA → MVOkx4G_PTY (após 04/01); wgDFgaS331I → f-1J2X-KTeg (após 08/01). FtDYKB4WhwQ (tentação de Jesus) não tem longo do tema.
+- Comentários: chamada nos Shorts FtDYKB4WhwQ, 2hkes-f5isg, apXf6GJ8eSE, X8OL2GzTSx0, 5oLFwsh1O5w, X4_u-P0At0Y, hqlzYC14X3U depois de públicos; pergunta em I90n8MygvtQ (28/12) e 0N4TA-Xomto (30/12).
+- Tela final, card e thumbnail B (Teste A/B) nos longos 3GQYJTht-nU, I90n8MygvtQ, 0N4TA-Xomto; thumbnail B no _9eWfIAUb2U.
+- Série profetas: faltam 3 Shorts (12 Amós e 10 Urias → P3; 13 Daniel → P1). Grade 20h livre a partir de 02/01.
+- Longos: grade de longos vazia em sex 01/01, qua 06/01, seg 11/01, qua 13/01, seg 18/01 (há 04, 08, 12, 15 e 19/01). A próxima execução (quarta) cobre até seg 04/01, que já tem longo; produzir longo novo do foco temático para 06/01.
+- Choque na grade: 21/01 12:00 tem 2 Shorts (eDHC6tgXLZ8 e vn09lbvO3hk) — mover vn09lbvO3hk para 21/01 20:00 na próxima execução.
+- Pendentes de upload: nenhum. Pendentes de redes: Reels de 5oLF, X4_u, hqlz, j9P- e UdGu não foram para Instagram/Facebook (arquivos só na sessão na nuvem).

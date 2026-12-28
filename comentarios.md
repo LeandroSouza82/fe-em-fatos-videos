@@ -115,3 +115,11 @@ Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (última réplica, de 05:33 UTC, �
 | YouTube | Livro de Enoque: estrelas presas por 10 mil anos #shorts (jJNCvaTgbt8) | Ugy2mZ6FhvUeW3M9Sat4AaABAg | "❤❤❤❤❤❤❤" | Sete corações, obrigado pelo carinho! 😊 Vale lembrar que essas estrelas presas vêm do Livro de Enoque, que fica fora da Bíblia da maioria das igrejas. A visita de Enoque com o anjo Uriel completa está aqui: https://youtu.be/CYoC2ENUjOw |
 
 Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~15–18 h).
+
+## 2026-12-28 15:42 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | O diabo tentou Jesus no deserto… e perdeu #shorts (FtDYKB4WhwQ) | UgxksPPKMwkPHmrnBiJ4AaABAg | "❤❤❤…" (muitos corações) | Que chuva de corações, muito obrigado! ❤️ Repare que Jesus venceu cada tentação respondendo com a Palavra: "Está escrito" (Mateus 4:4). A parte 6, sobre o fim de Lúcifer, vem aí. O que você acha que vai acontecer? |
+
+Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC de 27/12). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~12–15 h).

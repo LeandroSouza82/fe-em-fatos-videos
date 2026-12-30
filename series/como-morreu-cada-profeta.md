@@ -47,13 +47,16 @@ Marcar aqui ID e data de cada vídeo agendado.
 | 7 Elias | short | 1s0At6iWCvc | 27/01 12:00 (movido) | médio | 3GQYJTht-nU (ligado 27/12) |
 | P1 | longo | I90n8MygvtQ | 28/12 18:45 | — | — |
 | P3 | longo | 0N4TA-Xomto | 30/12 18:45 | — | — |
-| 1 Isaías | short | 3enPUb5KOj4 | 28/01 12:00 (movido) | curto | pendente (após 28/12) |
+| 1 Isaías | short | 3enPUb5KOj4 | 28/01 12:00 (movido) | curto | I90n8MygvtQ (ligado 30/12) |
 | 2 Leão | short | 4q9-cDbAL_A | 30/01 12:00 (movido) | médio | pendente (após 30/12) |
 | 9 Samuel | short | 2hkes-f5isg | 27/12 20:00 | curto (34 s) | 3GQYJTht-nU (ligado 27/12) |
-| 8 Jeremias | short | 5oLFwsh1O5w | 28/12 20:00 | médio (46 s) | pendente (após 28/12 18:45) |
-| 11 Ezequiel | short | X4_u-P0At0Y | 29/12 20:00 | curto (23 s) | pendente (após 28/12 18:45) |
+| 8 Jeremias | short | 5oLFwsh1O5w | 28/12 20:00 | médio (46 s) | I90n8MygvtQ (ligado 30/12) |
+| 11 Ezequiel | short | X4_u-P0At0Y | 29/12 20:00 | curto (23 s) | I90n8MygvtQ (ligado 30/12) |
 | 5 João Batista | short | hqlzYC14X3U | 30/12 20:00 | médio (48 s) | pendente (após 30/12 18:45) |
 | 6 Zacarias | short | j9P-MVpU5DU | 31/12 20:00 | curto (29 s) | pendente (após 30/12 18:45) |
+| 10 Urias | short | fJp2DexBQCk | 02/01 20:00 | curto (32 s) | pendente (0N4TA-Xomto) |
+| 12 Amós | short | bitr8v5bIPQ | 03/01 20:00 | médio (49 s) | pendente (0N4TA-Xomto) |
+| 13 Daniel | short | j-59mrb_NHc | 04/01 20:00 | curto (34 s) | I90n8MygvtQ (ligado 30/12) |
 |---|---|---|---|---|---|
 
 ## Clipes Dreamina gerados em 13/12/2026 (conta "Historias Bíblica" no Chrome do Leandro; sobraram 235 créditos)
@@ -85,3 +88,5 @@ Aprendizado: com `loop: true`, o último plano é trocado pelo inverso do primei
 Próximo: produzir os 3 longos (partes 1, 2 e 3), publicar antes dos Shorts e só então agendar estes Shorts (12h/20h), com link do longo na descrição e "Vídeo relacionado".
 
 Andamento em 27/12/2026: 3/3 longos agendados (P2 público, P1 28/12, P3 30/12) e 10/13 Shorts agendados. Faltam: 10 Urias, 12 Amós (P3) e 13 Daniel (P1).
+
+Andamento em 30/12/2026: SÉRIE COMPLETA. 3/3 longos e 13/13 Shorts agendados ou públicos. Faltam só os Vídeos relacionados dos Shorts da Parte 3 (0N4TA-Xomto, público desde 30/12 18:45).

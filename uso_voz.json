@@ -1,5 +1,5 @@
 {
- "2026-12": 71749,
+ "2026-12": 78418,
  "log": [
   {
    "mes": "2026-12",
@@ -2664,6 +2664,390 @@
    "chars": 79,
    "item": "s23-lucifer-querubim-f08",
    "quando": "2026-12-27T03:00:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 355,
+   "item": "ep18-marca-besta cena 1",
+   "quando": "2026-12-30T02:12:48"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 332,
+   "item": "ep18-marca-besta cena 2",
+   "quando": "2026-12-30T02:12:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 374,
+   "item": "ep18-marca-besta cena 3",
+   "quando": "2026-12-30T02:12:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 361,
+   "item": "ep18-marca-besta cena 4",
+   "quando": "2026-12-30T02:13:03"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 318,
+   "item": "ep18-marca-besta cena 5",
+   "quando": "2026-12-30T02:13:07"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 351,
+   "item": "ep18-marca-besta cena 6",
+   "quando": "2026-12-30T02:13:11"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 420,
+   "item": "ep18-marca-besta cena 7",
+   "quando": "2026-12-30T02:13:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 372,
+   "item": "ep18-marca-besta cena 8",
+   "quando": "2026-12-30T02:13:21"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 459,
+   "item": "ep18-marca-besta cena 9",
+   "quando": "2026-12-30T02:13:26"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 370,
+   "item": "ep18-marca-besta cena 10",
+   "quando": "2026-12-30T02:13:31"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 349,
+   "item": "ep18-marca-besta cena 11",
+   "quando": "2026-12-30T02:13:35"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 42,
+   "item": "s24-urias-f00",
+   "quando": "2026-12-30T02:20:49"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 103,
+   "item": "s24-urias-f01",
+   "quando": "2026-12-30T02:20:50"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 26,
+   "item": "s24-urias-f02",
+   "quando": "2026-12-30T02:20:52"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s24-urias-f03",
+   "quando": "2026-12-30T02:20:52"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s24-urias-f04",
+   "quando": "2026-12-30T02:20:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 56,
+   "item": "s24-urias-f05",
+   "quando": "2026-12-30T02:20:54"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 23,
+   "item": "s24-urias-f06",
+   "quando": "2026-12-30T02:20:55"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s24-urias-f07",
+   "quando": "2026-12-30T02:20:56"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 44,
+   "item": "s24-urias-f08",
+   "quando": "2026-12-30T02:20:56"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 8,
+   "item": "s24-urias-f09",
+   "quando": "2026-12-30T02:20:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 20,
+   "item": "s25-amos-f00",
+   "quando": "2026-12-30T02:37:09"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 26,
+   "item": "s25-amos-f01",
+   "quando": "2026-12-30T02:37:10"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 107,
+   "item": "s25-amos-f02",
+   "quando": "2026-12-30T02:37:11"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 61,
+   "item": "s25-amos-f03",
+   "quando": "2026-12-30T02:37:12"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s25-amos-f04",
+   "quando": "2026-12-30T02:37:13"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 101,
+   "item": "s25-amos-f05",
+   "quando": "2026-12-30T02:37:14"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 77,
+   "item": "s25-amos-f06",
+   "quando": "2026-12-30T02:37:15"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 17,
+   "item": "s25-amos-f07",
+   "quando": "2026-12-30T02:37:16"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 103,
+   "item": "s25-amos-f08",
+   "quando": "2026-12-30T02:37:17"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 22,
+   "item": "s25-amos-f09",
+   "quando": "2026-12-30T02:37:18"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s25-amos-f10",
+   "quando": "2026-12-30T02:37:19"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 22,
+   "item": "s25-amos-f11",
+   "quando": "2026-12-30T02:37:20"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 43,
+   "item": "s26-daniel-f00",
+   "quando": "2026-12-30T02:41:20"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 107,
+   "item": "s26-daniel-f01",
+   "quando": "2026-12-30T02:41:21"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 139,
+   "item": "s26-daniel-f02",
+   "quando": "2026-12-30T02:41:22"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s26-daniel-f03",
+   "quando": "2026-12-30T02:41:24"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 37,
+   "item": "s26-daniel-f04",
+   "quando": "2026-12-30T02:41:25"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 44,
+   "item": "s26-daniel-f05",
+   "quando": "2026-12-30T02:41:25"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s26-daniel-f06",
+   "quando": "2026-12-30T02:41:26"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 15,
+   "item": "s26-daniel-f07",
+   "quando": "2026-12-30T02:41:27"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 107,
+   "item": "s28-besta-616-f00",
+   "quando": "2026-12-30T02:54:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 64,
+   "item": "s28-besta-616-f01",
+   "quando": "2026-12-30T02:54:49"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 86,
+   "item": "s28-besta-616-f02",
+   "quando": "2026-12-30T02:54:50"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s28-besta-616-f03",
+   "quando": "2026-12-30T02:54:51"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 70,
+   "item": "s28-besta-616-f04",
+   "quando": "2026-12-30T02:54:52"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 76,
+   "item": "s28-besta-616-f05",
+   "quando": "2026-12-30T02:54:53"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 87,
+   "item": "s28-besta-616-f06",
+   "quando": "2026-12-30T02:54:54"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 53,
+   "item": "s28-besta-616-f07",
+   "quando": "2026-12-30T02:54:55"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s28-besta-616-f08",
+   "quando": "2026-12-30T02:54:56"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 22,
+   "item": "s28-besta-616-f09",
+   "quando": "2026-12-30T02:54:57"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 52,
+   "item": "s27-golias-pedras-f00",
+   "quando": "2026-12-30T02:58:39"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 99,
+   "item": "s27-golias-pedras-f01",
+   "quando": "2026-12-30T02:58:40"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 19,
+   "item": "s27-golias-pedras-f02",
+   "quando": "2026-12-30T02:58:41"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 45,
+   "item": "s27-golias-pedras-f03",
+   "quando": "2026-12-30T02:58:41"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 27,
+   "item": "s27-golias-pedras-f04",
+   "quando": "2026-12-30T02:58:42"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 21,
+   "item": "s27-golias-pedras-f05",
+   "quando": "2026-12-30T02:58:43"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 21,
+   "item": "s27-golias-pedras-f06",
+   "quando": "2026-12-30T02:58:43"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 84,
+   "item": "s27-golias-pedras-f07",
+   "quando": "2026-12-30T02:58:44"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 29,
+   "item": "s27-golias-pedras-f08",
+   "quando": "2026-12-30T02:58:45"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 44,
+   "item": "s27-golias-pedras-f09",
+   "quando": "2026-12-30T02:58:46"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 44,
+   "item": "s27-golias-pedras-f10",
+   "quando": "2026-12-30T02:58:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 31,
+   "item": "s27-golias-pedras-f11",
+   "quando": "2026-12-30T02:58:47"
+  },
+  {
+   "mes": "2026-12",
+   "chars": 21,
+   "item": "s27-golias-pedras-f12",
+   "quando": "2026-12-30T02:58:48"
   }
  ]
 }

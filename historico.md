@@ -388,3 +388,47 @@ Dados: `analise/analise_profetas-p1p3-lucifer_2026-12-27.csv` (67 vídeos).
 - Longos: grade de longos vazia em sex 01/01, qua 06/01, seg 11/01, qua 13/01, seg 18/01 (há 04, 08, 12, 15 e 19/01). A próxima execução (quarta) cobre até seg 04/01, que já tem longo; produzir longo novo do foco temático para 06/01.
 - Choque na grade corrigido: vn09lbvO3hk estava em 21/01 12:00 junto com eDHC6tgXLZ8; passou para 21/01 20:00 (2027-01-21T23:00:00Z).
 - Pendentes de upload: nenhum. Pendentes de redes: Reels de 5oLF, X4_u, hqlz, j9P- e UdGu não foram para Instagram/Facebook (arquivos só na sessão na nuvem).
+
+## Execução de 2026-12-30 (quarta, 2h)
+Janela desta execução: até seg 04/01. Faltava só o longo de sex 01/01 (Shorts das 12h já cobertos até 04/02 por outra sessão, que também agendou 4 Shorts de Daniel/Caim: AIs8n8tkT-c 03/01, WCWU98_E8YA 04/01, CXRF2ZYXhcA 05/01, gV-3ynLC9rI 04/02). Feito: longo do Apocalipse, os 3 últimos Shorts da série dos profetas (série completa), ressurreição de Davi e Golias + Short, Short do longo novo, Vídeos relacionados, comentários, revisão e análise.
+| Data (BRT) | Tipo | Tema | ID | Extras |
+|---|---|---|---|---|
+| 2027-01-01 18:45 | Longo (5:13, 11 cenas, Fenrir, 12 imagens ElevenLabs seedream-4.5) | 666 ou 616? O que é a marca da besta em Apocalipse 13 | JoEWhNzA4A4 | thumbnail A "666 OU 616?" (API); thumbnail B "SEM A MARCA NÃO COMPRA" em /home/claude/fe-em-fatos/ep18-marca-besta/thumbB.jpg (Teste A/B só depois de público); capítulos; playlist Apocalipse e Fim dos Tempos; exemplos/ep18-marca-besta |
+| 2027-01-02 20:00 | Short curto (32 s, 1 clipe h3max em 3 planos, loop; série #10) | Urias fugiu para o Egito… e o rei mandou buscá-lo para matá-lo | fJp2DexBQCk | link 0N4TA-Xomto; playlist Profetas; exemplos/s24-urias |
+| 2027-01-03 20:00 | Short médio (49 s, 2 clipes, loop; série #12) | Amós era pastor de ovelhas… e foi expulso por um sacerdote | bitr8v5bIPQ | link 0N4TA-Xomto; playlist Profetas; exemplos/s25-amos (o 1º plano do clipe B tinha cruz cristã no sacerdote: cortado) |
+| 2027-01-04 20:00 | Short curto (34 s, 1 clipe, loop; série #13) | Deus contou a Daniel como seria o fim dele (Daniel 12:13) | j-59mrb_NHc | link I90n8MygvtQ; Vídeo relacionado ligado; playlist Profetas; exemplos/s26-daniel |
+| 2027-01-05 20:00 | Short médio (46 s, 1 clipe + 3 imagens do ep18, loop) | 666 ou 616? O número da besta muda nos manuscritos antigos | x3oQf-L2zKs | link JoEWhNzA4A4; playlist Apocalipse; Vídeo relacionado só depois de 01/01 18:45; exemplos/s28-besta-616 |
+| 2027-01-06 20:00 | Short médio (40 s, 2 clipes, loop; ressurreição) | Davi pegou 5 pedras, mas só usou 1. Por quê? | GNkCvvwE_T8 | link OTgdh3CbZ_M; Vídeo relacionado ligado; playlist Gigantes; exemplos/s27-golias-pedras |
+- Upload pelo YouTube Studio no navegador do app (fetch do raw → input do diálogo → esperar "Upload complete" → fechar no X (948,77) → achar o ID com search?forMine=true&order=date → metadados e publishAt pela API). Conferido: todos private, publishAt certo, madeForKids false, processados. Main limpo (reset 1d0fde0 + push -f).
+- Aprendizados: (1) Canva generate-image falhou de novo (só a 1ª chamada deu jobId); imagens do longo feitas no ElevenLabs (bytedance-seedream-4.5, 16:9, 121 créditos cada com o desconto; restam 3 vagas com desconto). (2) Canva h3max: 1 clipe a cada ~5 min; uma cena com o gigante caindo foi recusada pela moderação (refeita sem queda). (3) Baixar sempre o download_url do Canva (768x1344); o preview_url é 366x640. (4) ElevenLabs desenhou um símbolo parecido com estrela de Davi na "marca" do mercado: descartado e refeito sem símbolos; nunca desenhar a marca da besta como símbolo religioso real. (5) No seletor "Choose specific video", digitar a busca por JS no input do diálogo (value + evento input) é confiável e deixa o vídeo certo no 1º quadro (147,250). (6) O body da API do Zapier não aceita referência a arquivo: mandar o JSON inteiro.
+- Vídeo relacionado ligado hoje: 5oLFwsh1O5w, X4_u-P0At0Y, 3enPUb5KOj4, 8vqHJs7WmPk, j-59mrb_NHc, AIs8n8tkT-c, WCWU98_E8YA, CXRF2ZYXhcA → I90n8MygvtQ; GNkCvvwE_T8 → OTgdh3CbZ_M (todos conferidos com Save cinza).
+- Comentários do canal: pergunta em I90n8MygvtQ e OTgdh3CbZ_M; chamada para o longo em 5oLFwsh1O5w, X4_u-P0At0Y, 2hkes-f5isg, apXf6GJ8eSE, X8OL2GzTSx0. Não fixados.
+
+### Ressurreição de 30/12
+| Data | ID | Título antigo | Título novo | O que foi feito |
+|---|---|---|---|---|
+| 2026-12-30 | OTgdh3CbZ_M | A Lenda de Davi e Golias O Que Não Te Contaram | Davi e Golias: o irmão mais novo que ninguém levou a sério | descrição nova com referências (1 Sm 16–17, 17:28, 17:40, 2 Sm 21:15-22), tags limpas, categoria/idiomas mantidos, thumbnail "O IRMÃO QUE NINGUÉM LEVOU A SÉRIO" com círculo na funda (Studio; encerrou o Teste A/B antigo), comentário com pergunta. Short GNkCvvwE_T8 em 06/01 20h |
+Fila de ressurreição: ZrKpK5FiS14, eVYMN7ziY2k, 9Cu9giRR_O0, ed_dhI4T3X0 e DxLjpXXEKKY liberados a partir de 09/01; rejD4I7fkLQ 15/01; plFrl4s5-Ik 19/01; CYoC2ENUjOw 22/01; KccYQtGkagc 26/01. Na próxima (domingo 03/01) não há nenhum liberado: pegar o de pior desempenho fora da lista (ex.: 0FX6HRMwRxg Gadareno, 5 views em dezembro; ou iImWCOgl8WU Azazel, 6 views).
+
+### Análise do nicho: marca da besta/666, 7 selos, Urias/Amós/Daniel, Davi e Golias (2026-12-30)
+Dados: `analise/analise_selos-besta-profetas-golias_2026-12-30.csv` (78 vídeos).
+- Marca da besta/666 tem demanda forte em vertical curto para canal pequeno: "O número da Besta não é 666 é o número 12" (A Graça Cast, 1,2 mil inscritos) 177 mil = 142×; "A Marca da Besta" (Bluecat Animações, 681 inscritos) 80 mil = 118×; "A marca da BESTA | O que a Bíblia diz?" (Lucas | Bíblia em Cena, 6,6 mil) 517 mil = 78×. Foi a inspiração do longo ep18 e do Short 616 (fórmula "o que a Bíblia diz" + número surpreendente; texto e título próprios).
+- 7 selos: só pregação longa e alarmismo ("já foram abertos?", "estamos no último selo"); deixar para depois, com ângulo de curiosidade, nunca de previsão.
+- Urias, Amós e Daniel: quase sem oferta em pt (lacuna, como Ezequiel). "Como morreu cada profeta" do Senhor Mitologia (99 inscritos) fez 22 mil = 225×: o formato continua forte.
+- Davi e Golias: a busca é dominada por conteúdo infantil e musical (Turminha do Criador, Mimi & Boni); o ângulo "por que 5 pedras" não aparece nos mais vistos: Short próprio.
+
+### Desempenho (Analytics 01–29/12, dados até ~27/12; API em 30/12 2h)
+- Canal: views por dia subindo de novo: 482 (24/12) → 861 → 745 → 1.468 (27/12). Inscritos: +22 em 26/12 e +30 em 27/12 (recorde).
+- Origem 01–29/12: Shorts 15.031, busca 767, canal 153, inscritos 137, RELATED_VIDEO 104 (era 92), playlist 38, URL externa 30, notificação 14, SHORTS_CONTENT_LINKS 5, tela final 2. Os longos continuam quase sem visita (Ló 95, Natal 48, 4 anjos 31, Arca 15).
+- Inscritos por vídeo: 6mkBh3cpCIY (demônio atacou um homem que orava… e Miguel desceu, 44 s) +39 com 859 views e 18 salvamentos (o melhor Short do canal em inscritos por view); Xe0DYWa4MOU +21; apóstolos +15; Ló curto +13; Noé +12; Samuel 2hkes-f5isg +8 (727 views, 93% assistido).
+- Curtos x médios (Shorts com 30+ views em dezembro): curtos (até 35 s, 12 vídeos) 7.500 views, 64 inscritos = 8,5 por mil, % assistido mediano 89%, 3,5 salvamentos por mil; médios (38–66 s, 14 vídeos) 8.515 views, 102 inscritos = 12,0 por mil, % assistido 64%, 7,0 salvamentos por mil. O médio passou à frente em inscritos e salvamentos; o curto segura mais. Proposta ao Leandro: priorizar o médio com anjo/demônio dramatizado ou número, e usar o curto só para cena única.
+- Melhor que a média (repetir): anjo x demônio dramatizado (6mkB, Xe0D), Samuel/En-Dor. Pior: FtDYKB4WhwQ (tentação, 146), kGH5Cgmwr18, quinta trombeta.
+- Aba "canais que seu público assiste": não conferida (o navegador ficou ocupado com uploads); fazer no domingo 03/01.
+
+### Pendentes (para domingo 03/01)
+- Vídeo relacionado: hqlzYC14X3U, j9P-MVpU5DU, 4q9-cDbAL_A, fJp2DexBQCk, bitr8v5bIPQ → 0N4TA-Xomto (público desde 30/12 18:45); x3oQf-L2zKs → JoEWhNzA4A4 (após 01/01 18:45); h7i5IycmwQ8, UJVyxR9pu4g, 1y6zFrf1uCA → MVOkx4G_PTY (após 04/01 18:45); wgDFgaS331I → f-1J2X-KTeg (após 08/01).
+- Comentários: pergunta em 0N4TA-Xomto e JoEWhNzA4A4 (após 01/01); chamada nos Shorts hqlzYC14X3U, j9P-MVpU5DU, UdGuB3AhC0U, fJp2DexBQCk depois de públicos.
+- Teste A/B, tela final e card: JoEWhNzA4A4 (thumb B pronta, acima), 0N4TA-Xomto, I90n8MygvtQ, 3GQYJTht-nU; thumbnail B no _9eWfIAUb2U.
+- Longos faltando na grade: qua 06/01, seg 11/01, qua 13/01, seg 18/01 (há 04, 08, 12, 15 e 19/01). A próxima execução cobre até qui 07/01: produzir o longo de 06/01 (foco temático; sugestão pela análise: "Os 7 selos" com ângulo de curiosidade, ou anjos com fala dramatizada).
+- Shorts de 20h livres: 07/01 em diante. Mais Shorts para o longo da besta (2º Short: "a imagem da besta falava" / Daniel 3) depois de 01/01.
+- Pendentes de upload: nenhum. Pendentes de redes: Reels de s24–s28 não foram para Instagram/Facebook (arquivos só na sessão na nuvem).

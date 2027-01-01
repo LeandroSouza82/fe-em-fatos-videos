@@ -147,3 +147,9 @@ Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedi
 | YouTube | Lúcifer perdeu… e Deus fez tudo novo #shorts (z9q_opoES8c) | Ugx9JJn9yXzQHJ3nX-N4AaABAg (réplica) | Sugeriu começar a série de parábolas pelo evangelho de Marcos, o primeiro escrito, seguindo a ordem cronológica | Ótima sugestão! 🙌 A maioria dos estudiosos considera Marcos o primeiro evangelho escrito, e ele já traz parábolas marcantes como a do semeador (Marcos 4:1-20), a da semente que cresce sozinha (Marcos 4:26-29) e a do grão de mostarda (Marcos 4:30-32). Seguir essa ordem e ver o que cada evangelho acrescenta ficaria muito rico! |
 
 Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC de 27/12).
+
+## 2027-01-01 16:52 UTC (pedido manual do Leandro)
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | 6mkBh3cpCIY | Ugzcq6rhpPSrZcsJa814AaABAg (réplica) | Despedida carinhosa ("Digo o mesmo, querido ❤🎉") do criador que está fazendo uma série sobre a Bíblia | Que carinho! ❤️ Feliz 2027, e que sua série pela Bíblia cresça muito neste ano novo. "Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos" (Provérbios 16:3). 🙏 |

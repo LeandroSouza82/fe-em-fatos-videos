@@ -159,3 +159,9 @@ Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedi
 | Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
 |---|---|---|---|---|
 | YouTube | 6mkBh3cpCIY (Um demônio atacou um homem que orava… e Miguel desceu #shorts) | Ugzcq6rhpPSrZcsJa814AaABAg (réplica) | "Amém, amigo! Desejo o mesmo pra vc e seu canal. Que seja tudo pra Glória de Deus" | Amém! 🙌 Tudo para a glória dEle, como diz 1 Coríntios 10:31. Um 2027 abençoado para você e até o próximo vídeo! 🕊️ |
+
+## 2027-01-01 21:41 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | 6mkBh3cpCIY (Um demônio atacou um homem que orava… e Miguel desceu #shorts) | Ugzcq6rhpPSrZcsJa814AaABAg (réplica) | Despedida final: "Amém🙌🕊 ❤🎉" | 🕊️❤️ Que a paz de Deus te acompanhe em cada dia deste ano. Um abraço, irmão! |

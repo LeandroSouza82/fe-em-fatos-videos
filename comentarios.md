@@ -123,3 +123,11 @@ Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedi
 | YouTube | O diabo tentou Jesus no deserto… e perdeu #shorts (FtDYKB4WhwQ) | UgxksPPKMwkPHmrnBiJ4AaABAg | "❤❤❤…" (muitos corações) | Que chuva de corações, muito obrigado! ❤️ Repare que Jesus venceu cada tentação respondendo com a Palavra: "Está escrito" (Mateus 4:4). A parte 6, sobre o fim de Lúcifer, vem aí. O que você acha que vai acontecer? |
 
 Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC de 27/12). Instagram e Facebook: nenhum comentário novo pendente (dados do Windsor em cache de ~12–15 h).
+
+## 2027-01-01 00:45 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Lúcifer perdeu… e Deus fez tudo novo #shorts (z9q_opoES8c) | Ugx9JJn9yXzQHJ3nX-N4AaABAg | "Glorioso! ❤❤" | Glorioso mesmo! ❤️ Que promessa linda para fechar a série: Deus enxugará toda lágrima e fará novas todas as coisas (Apocalipse 21:4-5). Feliz Ano Novo! Qual história você quer ver na próxima série? |
+
+Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC de 27/12).

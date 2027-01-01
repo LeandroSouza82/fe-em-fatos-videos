@@ -139,3 +139,11 @@ Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedi
 | YouTube | Lúcifer perdeu… e Deus fez tudo novo #shorts (z9q_opoES8c) | Ugx9JJn9yXzQHJ3nX-N4AaABAg (réplica) | Desejou feliz ano novo e sugeriu uma série só das parábolas de Jesus | Feliz 2027 pra você também! 🎉 Adorei a ideia: as parábolas ainda não têm série aqui, e histórias como a do filho pródigo (Lucas 15:11-32) e a do bom samaritano (Lucas 10:25-37) renderiam episódios lindos. Qual parábola você mais gostaria de ver primeiro? |
 
 Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC de 27/12).
+
+## 01/01/2027 06:41 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Lúcifer perdeu… e Deus fez tudo novo #shorts (z9q_opoES8c) | Ugx9JJn9yXzQHJ3nX-N4AaABAg (réplica) | Sugeriu começar a série de parábolas pelo evangelho de Marcos, o primeiro escrito, seguindo a ordem cronológica | Ótima sugestão! 🙌 A maioria dos estudiosos considera Marcos o primeiro evangelho escrito, e ele já traz parábolas marcantes como a do semeador (Marcos 4:1-20), a da semente que cresce sozinha (Marcos 4:26-29) e a do grão de mostarda (Marcos 4:30-32). Seguir essa ordem e ver o que cada evangelho acrescenta ficaria muito rico! |
+
+Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC de 27/12).

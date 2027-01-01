@@ -131,3 +131,11 @@ Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedi
 | YouTube | Lúcifer perdeu… e Deus fez tudo novo #shorts (z9q_opoES8c) | Ugx9JJn9yXzQHJ3nX-N4AaABAg | "Glorioso! ❤❤" | Glorioso mesmo! ❤️ Que promessa linda para fechar a série: Deus enxugará toda lágrima e fará novas todas as coisas (Apocalipse 21:4-5). Feliz Ano Novo! Qual história você quer ver na próxima série? |
 
 Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC de 27/12).
+
+## 01/01/2027 03:41 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | Lúcifer perdeu… e Deus fez tudo novo #shorts (z9q_opoES8c) | Ugx9JJn9yXzQHJ3nX-N4AaABAg (réplica) | Desejou feliz ano novo e sugeriu uma série só das parábolas de Jesus | Feliz 2027 pra você também! 🎉 Adorei a ideia: as parábolas ainda não têm série aqui, e histórias como a do filho pródigo (Lucas 15:11-32) e a do bom samaritano (Lucas 10:25-37) renderiam episódios lindos. Qual parábola você mais gostaria de ver primeiro? |
+
+Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedida de 05:33 UTC de 27/12).

@@ -153,3 +153,9 @@ Pulado no YouTube: Ugzcq6rhpPSrZcsJa814AaABAg (sem réplica nova desde a despedi
 | Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
 |---|---|---|---|---|
 | YouTube | 6mkBh3cpCIY | Ugzcq6rhpPSrZcsJa814AaABAg (réplica) | Despedida carinhosa ("Digo o mesmo, querido ❤🎉") do criador que está fazendo uma série sobre a Bíblia | Que carinho! ❤️ Feliz 2027, e que sua série pela Bíblia cresça muito neste ano novo. "Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos" (Provérbios 16:3). 🙏 |
+
+## 2027-01-01 18:41 UTC
+
+| Rede | Publicação | Id do comentário | Comentário (resumo) | Resposta |
+|---|---|---|---|---|
+| YouTube | 6mkBh3cpCIY (Um demônio atacou um homem que orava… e Miguel desceu #shorts) | Ugzcq6rhpPSrZcsJa814AaABAg (réplica) | "Amém, amigo! Desejo o mesmo pra vc e seu canal. Que seja tudo pra Glória de Deus" | Amém! 🙌 Tudo para a glória dEle, como diz 1 Coríntios 10:31. Um 2027 abençoado para você e até o próximo vídeo! 🕊️ |
